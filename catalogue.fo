@@ -1252,7 +1252,8 @@
             <fo:block>(Juel-Jensen 1)</fo:block>
             <fo:block/>
          </fo:block>
-         <fo:block text-align="center" space-before="2mm" space-after="3mm"/>
+         <fo:block text-align="center" space-before="2mm" space-after="3mm">
+            <fo:inline font-style="italic">Malkǝʾ</fo:inline>-hymn to St Michael</fo:block>
          <fo:block space-before="2mm" space-after="3mm" white-space-collapse="true">Parchment codex, 105×75 mm, 84g, 16 fols, 3 quires, nineteenth–mid-twentieth century.</fo:block>
          <fo:block space-before="2mm" white-space-collapse="true">
             <fo:block font-style="italic"
@@ -1262,11 +1263,11 @@
             <fo:block hyphenate="true"
                       font-family="Ludolfus"
                       space-after="3mm"
-                      id="d1e264LIT2835RepCh119">
+                      id="d1e266LIT2835RepCh119">
                <fo:inline>I) Fols 2r–15v: <fo:inline xml:lang="en" hyphenate="true">‘Malkǝʾ-hymn to St Michael’ (​መል​ክአ፡ ​ሚካ​ኤል፡ ), CAe 2835.</fo:inline>
                </fo:inline>
                <fo:block start-indent="10mm">The hymn comprises 47 stanzas.</fo:block>
-               <fo:block start-indent="10mm">Incipit: <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em"><!-- I would provide only the first stanza in the printed catalogue.-->
+               <fo:block start-indent="10mm">Incipit (fols 2r–2v): <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">
                                 ​ሰላ​ም፡ ​ለዝ​ክረ፡ ​ስም​ከ፡ ​ምስ​ለ፡ ​ስመ፡ ​ልዑ​ል፡ ​ዘተ ​ሳተ​ፈ፡ ​ወል​ደ፡
                                 ​ያሬ​ድ፡ ​ሄኖክ ፨  ​በከ​መ፡ ​ጸሐ​ፈ፡ ​ረዳ​ኤ፡ ​ምን​ዱባ​ን፡  ​ሚካ​ኤል፡  ​ዘከ​መ፡ ​ታለ​ምድ፡ ​ዘልፈ<fo:inline>[፡]</fo:inline> ​ለረ​ዲኦ​ትየ፡ ​ሰፊ​ሐከ፡ ​ክን​ፈ፡
 <!--                                <hi rend="rubric">ሰላም<supplied resp="DR" reason="omitted"
@@ -1277,14 +1278,14 @@
                                 እንበለ፡ ጊዜ፡ <sic>ወ</sic>ላህ፡ ኢይርሳዕ፡-->
                                 ​ወሬ​ዛ፡</fo:inline>
                </fo:block>
-               <fo:block start-indent="10mm">Explicit: <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em"><!-- I would provide only the last stanza in the printed catalogue.-->
+               <fo:block start-indent="10mm">Explicit (fols 15r–15v): <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">
 <!--                                <hi rend="rubric">ሰላም</hi>፡ ሰላም፡ ለመልክእከ፡ ኵሎን፡ በበአስማቲሆን፡ <hi
                                     rend="rubric">ሚካኤል፡</hi> ስርግው፡ በልብሰ፡ ብርሃን፡ ሠናይ፡ ተአርኮትከ፡ በኵሉ፡
                                 ዘመን። ሰራ<sic resp="JK">የ</sic>፡ ኃጢ<supplied reason="omitted" resp="SH">አ</supplied>ት፡
                                 አንተ፡ አርከ፡ ነፍሰ፡ ምዕመን<supplied reason="omitted" resp="DR">፡</supplied>-->
                                 ​አምኃ ፡ ​ሰላ​ም፡ ​አቅ​ረብ​ኩ፡ ​ለመ​ልክ​ዕከ፡ ​ኵሉ፡ ​ለለ​፩፩ ​ዘበ​በክ​ፍሉ፡
                                      ​ሚካ​ኤል፡  ​ክቡ​ር፡ ​ለል​ዑል፡ ​መል​አከ፡ ​ኃይ​ሉ፡ ​ተወ​ኪፈ​ከ፡
-                                ​አም​ኃየ፡ እ  (fol. 15v)  ​ምኖ​ኃ፡
+                                ​አም​ኃየ፡ እ<fo:inline font-family="Ludolfus" font-size="10.5pt"> (fol. 15v) </fo:inline>​ምኖ​ኃ፡
                                 ​ሰማ​ያት፡ ​ዘላ​እሉ፡ ​ዕሤ​ተ፡ ​ጸሎ​ትየ፡ ​ፈኑ፡ ​ወአ​ስብ​የ፡ ​ድሉ፡ ​ለገ​ብር​ከ፡  ​ወል​ደ፡
                                         <fo:inline>[...]</fo:inline>
                   </fo:inline>
@@ -1307,7 +1308,7 @@
                   <fo:list-item-body start-indent="body-start()">
                      <fo:block> Several lines with names of
                                         individuals, who were probably related to the production or ownership of the
-                                        manuscript, have been erased on fol. 15v. </fo:block>
+                                        manuscript, have been erased on fol. 15v . </fo:block>
                   </fo:list-item-body>
                </fo:list-item>
                <fo:list-item>
@@ -1357,12 +1358,10 @@
                                       while the signs left by the working tool are visible on the inner sides.
                                     
                                       The original sewing was a chainstitch on two sewing stations. It has been repaired with a different type of thread and
-                                      in this occasion fol. q3 has been re-sewn on four sewing stations. Nevertheless the sewing
+                                      in this occasion quire 2 has been re-sewn on four sewing stations. Nevertheless the sewing
                                       is still in a bad state of conservation.
                                     
                                       The small holes close to the head and tail of the quires are probably what remains of quire tackets.
-                                    
-                                      A red <fo:inline id="d1e575">leaf string marker</fo:inline> is attached to the upper outer prick of fol. 8
                                     </fo:block>
          <fo:block space-before="2mm" white-space-collapse="true">
             <fo:block font-style="italic"
@@ -1393,17 +1392,17 @@
                      <fo:block>Fols 2r–15v: 1
                                     column (13 written lines)</fo:block>
                      <fo:block start-indent="10mm" space-before="3mm" space-after="3mm">Data on text area and margin
-                                        dimensions taken from fol. 9r.The characters per line are 10–12.</fo:block>
+                                        dimensions taken from fol. 9r .The characters per line are 10–12.</fo:block>
                      <fo:block page-break-after="avoid"
                                start-indent="10mm"
                                space-before="3mm"
                                space-after="3mm">Text area:
-                                            80 × 57 mm (fol. 9r)</fo:block>
+                                            80 × 57 mm (fol. 9r )</fo:block>
                      <fo:block page-break-after="avoid"
                                start-indent="10mm"
                                space-before="3mm"
                                space-after="3mm">Margins: 
-                                            top: 4 mm, bottom: 22 mm, right: 8 mm, left: 4 mm (fol. 9r).
+                                            top: 4 mm, bottom: 22 mm, right: 8 mm, left: 4 mm (fol. 9r ).
                                             </fo:block>
                   </fo:list-item-body>
                </fo:list-item>
@@ -1413,8 +1412,8 @@
             <fo:block page-break-after="avoid" font-style="italic" space-after="3mm">Ruling and pricking</fo:block>
             <fo:block provisional-label-separation="1em"
                       provisional-distance-between-starts="2em">
-               <fo:inline>Ruling and pricking are barely visible. Horizontal lines are visible at the bottom of fol. 3v and
-                                    6r, but most folios seem to have no ruled lines. Primary pricks are visible, ruling pricks are not.</fo:inline>
+               <fo:inline>Ruling and pricking are barely visible. Horizontal lines are visible at the bottom of fol. 3v  and
+                                    6r , but most folios seem to have no ruled lines. Primary pricks are visible, ruling pricks are not.</fo:inline>
             </fo:block>
          </fo:block>
          <fo:block space-before="2mm" white-space-collapse="true">
@@ -1450,10 +1449,6 @@
                    space-before="2mm"
                    page-break-inside="avoid"
                    page-break-after="avoid">Decoration</fo:block>
-         <fo:block space-after="3mm"
-                   space-before="2mm"
-                   page-break-inside="avoid"
-                   page-break-after="avoid">Miniatures</fo:block>
          <fo:block provisional-label-separation="1em"
                    provisional-distance-between-starts="2em"/>
          <fo:block space-after="3mm"
@@ -1462,21 +1457,13 @@
                    page-break-after="avoid">Headpieces</fo:block>
          <fo:block provisional-label-separation="1em"
                    provisional-distance-between-starts="2em">
-            <fo:inline>(1) Fol. 1r: <fo:inline>The manuscript contains a single interlace band on   fol. 1r. The interlace pattern appears to be coeval with the production of the manuscript
+            <fo:inline>(1) Fol. 1r: <fo:inline>The manuscript contains a single interlace band on   fol. 1r . The interlace pattern appears to be coeval with the production of the manuscript
                                     and features eyes in the intersection of the twists comparable to examples found in manuscripts from the eighteenth and nineteenth centuries 
                                    (see Zanotti Eman 1992,  478).</fo:inline>
             </fo:inline>
          </fo:block>
-         <fo:block space-after="3mm"
-                   space-before="2mm"
-                   page-break-inside="avoid"
-                   page-break-after="avoid">Drawings</fo:block>
          <fo:block provisional-label-separation="1em"
                    provisional-distance-between-starts="2em"/>
-         <fo:block space-after="3mm"
-                   space-before="2mm"
-                   page-break-inside="avoid"
-                   page-break-after="avoid">Other</fo:block>
          <fo:block provisional-label-separation="1em"
                    provisional-distance-between-starts="2em"/>
          <fo:block space-before="2mm" white-space-collapse="true">
@@ -1484,7 +1471,7 @@
                       space-after="3mm"
                       page-break-inside="avoid"
                       page-break-after="avoid">Other details</fo:block>
-                                      A red <fo:inline id="d1e575">leaf string marker</fo:inline> is attached to the upper outer prick of fol. 8
+                                      A red <fo:inline id="d1e576">leaf string marker</fo:inline> is attached to the upper outer prick of fol. 8 .
                                     <fo:block/>
             <fo:block/>
             <fo:block/>
@@ -1511,9 +1498,9 @@
                             individuals who were probably related to the production or ownership of the
                             manuscript have been erased (see Varia note 1). </fo:block>
             <fo:block>It is not known how
-                            and when the manuscript came into the possession of <fo:inline id="d1e597PRS5782JuelJen">Bent Juel-Jensen</fo:inline>.</fo:block>
+                            and when the manuscript came into the possession of <fo:inline id="d1e598PRS5782JuelJen">Bent Juel-Jensen</fo:inline>.</fo:block>
             <fo:block>The manuscript entered the Bodleian Libraries as part of the
-                            bequest of <fo:inline id="d1e602PRS5782JuelJen">Bent Juel-Jensen</fo:inline> after his death in 2006.</fo:block>
+                            bequest of <fo:inline id="d1e603PRS5782JuelJen">Bent Juel-Jensen</fo:inline> after his death in 2006.</fo:block>
          </fo:block>
          <fo:block space-before="2mm"
                    space-after="3mm"
@@ -1697,8 +1684,8 @@
                   </fo:basic-link>
                </fo:block>
                <fo:block start-indent="5mm">CAe 2835:
-                                                        <fo:basic-link internal-destination="d1e264LIT2835RepCh119">
-                     <fo:page-number-citation ref-id="d1e264LIT2835RepCh119"/>
+                                                        <fo:basic-link internal-destination="d1e266LIT2835RepCh119">
+                     <fo:page-number-citation ref-id="d1e266LIT2835RepCh119"/>
                   </fo:basic-link>
                </fo:block>
             </fo:block>

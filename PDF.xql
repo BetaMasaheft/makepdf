@@ -496,11 +496,12 @@ declare function fo:cb($node) {
 
 declare function fo:pb($node) {
      let $n := string($node/@n)
-     return 
-     if (string($node/following-sibling::tei:cb[1]/@n) = 'a')
+     return
+    if (string($node/following-sibling::tei:cb[1]/@n) = 'a')
      then
-          ' (fol. ' || string($node/@n) || 'a' ||') '        
-           else ' (fol. ' || string($node/@n) ||') ' 
+          <fo:inline font-family="Ludolfus" font-size="10.5pt">{' (fol. ' || $n || 'a' || ') '}</fo:inline>
+     else
+          <fo:inline font-family="Ludolfus" font-size="10.5pt">{' (fol. ' || $n || ') '}</fo:inline>
 };
 
 declare function fo:tei2foSinRef($nodes as node()*) {
@@ -938,6 +939,7 @@ if it does not fit to the page set the width attribute in the source file, as th
                 ()
             return
                 <fo:list-block
+                   provisional-distance-between-starts="6mm"
                     provisional-label-separation="6mm"
                 >
                     {attribute start-indent {((0.43 * (1 + count($node/ancestor::tei:list))) + $par) || "cm"}}
@@ -986,6 +988,7 @@ if it does not fit to the page set the width attribute in the source file, as th
                     }
                 </fo:block>
             </fo:list-item-label>
+                 <fo:list-item-body
                 start-indent="body-start()">
                 <fo:block
                     hyphenate="true">{
@@ -1430,7 +1433,8 @@ case element(tei:locus)
                                 '. '
                             else
                                 ' ')))
-                        || substring-after(string($node/@target), '#'))
+                        || substring-after(string($node/@target), '#')
+                        || (if ($node/following-sibling::node()[1][self::text() and normalize-space() != '']) then ' ' else ()))
                     let $cutlistoftargets := if (count($targets) ge 3) then
                         (subsequence($targets, 1, 3), 'etc.')
                     else
@@ -1520,11 +1524,17 @@ case element(tei:msItem)
                     ()
             }
             {
-                if ($node/tei:incipit) then
+      if ($node/tei:incipit) then
                     <fo:block
                         start-indent="10mm">
                         {
-                            'Incipit: ',
+                            let $loc := $node/tei:incipit[1]/tei:locus
+                            return
+                                if ($loc/@from and $loc/@to)
+                                then 'Incipit (fols ' || $loc/@from || '–' || $loc/@to || '): '
+                                else if ($loc/@target)
+                                then 'Incipit (fol. ' || substring-after($loc/@target, '#') || '): '
+                                else 'Incipit: ',
                             for $i in $node/tei:incipit
                             return
                                 fo:tei2fo($i)
@@ -1533,11 +1543,17 @@ case element(tei:msItem)
                     ()
             }
                  {
-                if ($node/tei:explicit) then
+                  if ($node/tei:explicit) then
                     <fo:block
                         start-indent="10mm">
                         {
-                            'Explicit: ',
+                            let $loc := $node/tei:explicit[1]/tei:locus
+                            return
+                                if ($loc/@from and $loc/@to)
+                                then 'Explicit (fols ' || $loc/@from || '–' || $loc/@to || '): '
+                                else if ($loc/@target)
+                                then 'Explicit (fol. ' || substring-after($loc/@target, '#') || '): '
+                                else 'Explicit: ',
                             for $i in $node/tei:explicit
                             return
                                 fo:tei2fo($i)
@@ -2720,7 +2736,9 @@ declare function fo:deco($decos as element(tei:decoDesc), $lang) {
         else
             ()),
  let $deconoteMin := $decos/tei:decoNote[@type='miniature']   return
-  <fo:block space-after="3mm"  space-before="2mm"  page-break-inside="avoid" page-break-after="avoid">Miniatures</fo:block>,
+  if ($deconoteMin) then
+  <fo:block space-after="3mm"  space-before="2mm"  page-break-inside="avoid" page-break-after="avoid">Miniatures</fo:block>
+  else (),
     <fo:block
         provisional-label-separation="1em"
         provisional-distance-between-starts="2em">
@@ -2756,8 +2774,10 @@ declare function fo:deco($decos as element(tei:decoDesc), $lang) {
     
     </fo:block>,
     
-    let $deconoteOrn := $decos/tei:decoNote[@type='ornamentation' or @type='frame' or @type='headpiece' or @type='headpieceBand' or @type='headpieceFrame' or @type='band']   return
-    <fo:block space-after="3mm"  space-before="2mm"  page-break-inside="avoid" page-break-after="avoid">Headpieces</fo:block>,
+       let $deconoteOrn := $decos/tei:decoNote[@type='ornamentation' or @type='frame' or @type='headpiece' or @type='headpieceBand' or @type='headpieceFrame' or @type='band']   return
+    if ($deconoteOrn) then
+    <fo:block space-after="3mm"  space-before="2mm"  page-break-inside="avoid" page-break-after="avoid">Headpieces</fo:block>
+    else (),
   <fo:block
         provisional-label-separation="1em"
         provisional-distance-between-starts="2em">
@@ -2790,8 +2810,10 @@ declare function fo:deco($decos as element(tei:decoDesc), $lang) {
     
     </fo:block>,
     
-     let $deconoteMin := $decos/tei:decoNote[@type='drawing']   return
-      <fo:block space-after="3mm"  space-before="2mm"  page-break-inside="avoid" page-break-after="avoid">Drawings</fo:block>,
+          let $deconoteMin := $decos/tei:decoNote[@type='drawing']   return
+      if ($deconoteMin) then
+      <fo:block space-after="3mm"  space-before="2mm"  page-break-inside="avoid" page-break-after="avoid">Drawings</fo:block>
+      else (),
   <fo:block
         provisional-label-separation="1em"
         provisional-distance-between-starts="2em">
@@ -2825,7 +2847,9 @@ declare function fo:deco($decos as element(tei:decoDesc), $lang) {
     </fo:block>,
 
  let $deconoteMin := $decos/tei:decoNote[not(@type='miniature') and not(@type='ornamentation') and not(@type='frame') and not(@type='headpiece') and not (@type='headpieceBand') and not(@type='headpieceFrame') and not(@type='band') and not(@type='drawing')]   return
-      <fo:block space-after="3mm"  space-before="2mm"  page-break-inside="avoid" page-break-after="avoid">Other</fo:block>,
+      if ($deconoteMin) then
+      <fo:block space-after="3mm"  space-before="2mm"  page-break-inside="avoid" page-break-after="avoid">Other</fo:block>
+      else (),
   <fo:block
         provisional-label-separation="1em"
         provisional-distance-between-starts="2em">
@@ -3451,9 +3475,9 @@ declare function fo:binding($binding as element(tei:binding)) {
                 page-break-inside="avoid"
                 page-break-after="avoid">Binding</fo:block>
             {
-                for $bindingNote in $binding//tei:decoNote[not(@type="SewingStations")]
-                return
-                    fo:tei2fo($bindingNote)
+                 for $bindingNote in $binding//tei:decoNote[not(@type="SewingStations")][not(@type="other" and position() = last())]
+                    return
+                        fo:tei2fo($bindingNote)
             }
         </fo:block>
     else

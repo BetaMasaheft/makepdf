@@ -144,16 +144,14 @@
       You can have as many as you want, here there is one simple example
    -->
    
-<!--   <xi:include 
+<!--<xi:include 
       xmlns:xi="http://www.w3.org/2001/XInclude" 
       href="C:\Users\theam\Desktop\BetMas\Manuscripts\OxfordBodleian\Juel-Jensen\ExampleSimple.xml">
-      <!-\- C:\Users\HLC\OneDrive - Universität Hamburg\Desktop\BetaMasaheft\Manuscripts\OxfordBodleian\Juel-Jensen\BDLaethc14.xml-\->
-      <!-\-  C:\Users\theam\Desktop\BetMas\Manuscripts\OxfordBodleian\Juel-Jensen\BDLaethc14.xml-\->
       <xi:fallback>
          <p>ExampleSimple</p>
       </xi:fallback>
-   </xi:include>
-   
+   </xi:include>-->
+   <!--   
    <xi:include 
       xmlns:xi="http://www.w3.org/2001/XInclude" 
       href="C:\Users\theam\Desktop\BetMas\Manuscripts\OxfordBodleian\Juel-Jensen\ExampleComposite.xml">
@@ -174,7 +172,7 @@
       </xi:fallback>
    </xi:include>-->
    
-   
+    
    <xi:include 
       xmlns:xi="http://www.w3.org/2001/XInclude" 
       href="C:\Users\theam\Desktop\BetMas\Manuscripts\OxfordBodleian\Juel-Jensen\BDLaethg28.xml">
@@ -183,7 +181,7 @@
       </xi:fallback>
    </xi:include>
 
-   <!--  
+   <!--   
    <xi:include 
       xmlns:xi="http://www.w3.org/2001/XInclude" 
       href="C:\Users\theam\Desktop\BetMas\Manuscripts\OxfordBodleian\Juel-Jensen\BDLaethf26.xml">
