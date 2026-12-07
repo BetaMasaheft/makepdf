@@ -3114,7 +3114,14 @@ declare function fo:paleo($handDesc as element(tei:handDesc)) {
                                         else
                                             ()
                                     }
-                                    {'. ' || fo:tei2fo($handnote/tei:desc)}
+                                    {
+    (if (ends-with(
+            normalize-space(string-join(fo:tei2fo($handnote/tei:date))),
+            '.'))
+     then ' '
+     else '. ')
+    || fo:tei2fo($handnote/tei:desc)
+}
                                     {
                                     if ($handnote/tei:seg[@type = 'script']/node()) then
                                         <fo:inline>{fo:tei2fo($handnote/tei:seg[@type = 'script']/node())}</fo:inline>
@@ -3772,10 +3779,10 @@ declare function fo:history($h) {
                 page-break-after="avoid">History</fo:block>
                 
 
-             {if ($h/tei:origin) then 
-             <fo:block>{fo:tei2fo($h/tei:origin[not(@xml:lang = "ar")])}
-             </fo:block>
-                    else ()
+            {if ($h/tei:origin) then 
+    <fo:block>{fo:tei2fo($h/tei:origin[not(@xml:lang = "ar")]/node()[not(self::tei:origDate)])}
+    </fo:block>
+else ()
              
               }          
             {if ($h/tei:provenance) then 

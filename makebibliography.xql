@@ -14,8 +14,11 @@ declare namespace file = "http://exist-db.org/xquery/file";
 declare namespace functx = "http://www.functx.com";
 declare namespace s = "local.print";
 
+declare namespace xi = "http://www.w3.org/2001/XInclude";
 declare variable $local:catalogue := doc('driver.xml')/tei:teiCorpus;
-declare variable $local:mss := $local:catalogue//tei:TEI;
+declare variable $local:mss :=
+    for $inc in $local:catalogue//xi:include
+    return doc($inc/@href)//tei:TEI;
 declare variable $local:settings := doc('settings.xml')/s:settings;
 declare variable $local:Z := if($local:settings/s:zotero/text()) then $local:settings/s:zotero/text() else 'https://api.zotero.org/groups/358366/items' ;
 declare variable $local:zstyle := if($local:settings/s:zstyle/text()) then $local:settings/s:zstyle/text() else 'hiob-ludolf-centre-for-ethiopian-studies' ;
@@ -58,9 +61,13 @@ declare function local:tei2fo($nodes as node()*) {
                 <fo:inline
                 vertical-align="sup" padding-left="-3pt" baseline-shift="5pt" font-size="8pt"
                 >{local:tei2fo($node/node())}</fo:inline>
-            case element(html:span)
-                return
-                    <fo:inline>{if($node/@style[.="font-style:normal;"]) then attribute font-style {'normal'} else ()}{$node/text()}</fo:inline>
+         case element(html:span)
+    return
+        <fo:inline>{
+            if(contains($node/@style, 'font-style:italic')) then attribute font-style {'italic'}
+            else if(contains($node/@style, 'font-style:normal')) then attribute font-style {'normal'}
+            else ()
+        }{local:tei2fo($node/node())}</fo:inline>
                     case element()
         return
             local:tei2fo($node/node())

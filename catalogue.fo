@@ -1432,7 +1432,7 @@
                         </fo:block>
                      </fo:table-cell>
                      <fo:table-cell>
-                        <fo:block hyphenate="true"><!-- {fo:tei2fo($handnote/tei:seg[@type='script'])}{' '}-->Nineteenth–mid-twentieth century.. Mediocre hand with angular script.<fo:block>Ink: Black, red.</fo:block>
+                        <fo:block hyphenate="true"><!-- {fo:tei2fo($handnote/tei:seg[@type='script'])}{' '}-->Nineteenth–mid-twentieth century. Mediocre hand with angular script.<fo:block>Ink: Black, red.</fo:block>
                            <fo:block>Rubrication: Initial two lines on the incipit page of
                                     <fo:inline font-style="italic">Malkǝʾ</fo:inline>-hymn to St Michael; the first word of each stanza; the name
                                     of St Michael, erased names of individuals related
@@ -1492,7 +1492,7 @@
                       page-break-inside="avoid"
                       page-break-after="avoid">History</fo:block>
             <fo:block>
-               <fo:inline>nineteenth–mid-twentieth century</fo:inline>
+                            
                             The earliest date of production—taking into account the handwriting—can
                             be set to the nineteenth, the latest to the mid-twentieth century. Several lines with names of
                             individuals who were probably related to the production or ownership of the
