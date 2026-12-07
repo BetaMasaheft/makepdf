@@ -181,7 +181,7 @@
       </xi:fallback>
    </xi:include>
 
-   <!--   
+   
    <xi:include 
       xmlns:xi="http://www.w3.org/2001/XInclude" 
       href="C:\Users\theam\Desktop\BetMas\Manuscripts\OxfordBodleian\Juel-Jensen\BDLaethf26.xml">
@@ -198,6 +198,7 @@
       </xi:fallback>
    </xi:include>
    
+
 <xi:include 
       xmlns:xi="http://www.w3.org/2001/XInclude" 
       href="C:\Users\theam\Desktop\BetMas\Manuscripts\OxfordBodleian\Juel-Jensen\BDLaethf30.xml">
@@ -206,6 +207,7 @@
       </xi:fallback>
    </xi:include>
    
+   <!-- 
    <xi:include 
       xmlns:xi="http://www.w3.org/2001/XInclude" 
       href="C:\Users\theam\Desktop\BetMas\Manuscripts\OxfordBodleian\Juel-Jensen\BDLaethf24.xml">
@@ -213,6 +215,8 @@
          <p>Bodleian Aeth. f. 24</p>
       </xi:fallback>
    </xi:include>
+   
+ 
    
    <xi:include 
       xmlns:xi="http://www.w3.org/2001/XInclude" 
@@ -230,6 +234,7 @@
       </xi:fallback>
    </xi:include>
    
+
    <xi:include 
       xmlns:xi="http://www.w3.org/2001/XInclude" 
       href="C:\Users\theam\Desktop\BetMas\Manuscripts\OxfordBodleian\Juel-Jensen\BDLaethg28.xml">
@@ -254,6 +259,7 @@
       </xi:fallback>
    </xi:include>
    
+  
    <xi:include 
       xmlns:xi="http://www.w3.org/2001/XInclude" 
       href="C:\Users\theam\Desktop\BetMas\Manuscripts\OxfordBodleian\Juel-Jensen\BDLaethe34.xml">

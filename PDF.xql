@@ -1433,8 +1433,7 @@ case element(tei:locus)
                                 '. '
                             else
                                 ' ')))
-                        || substring-after(string($node/@target), '#')
-                        || (if ($node/following-sibling::node()[1][self::text() and normalize-space() != '']) then ' ' else ()))
+                         || substring-after(string($node/@target), '#'))
                     let $cutlistoftargets := if (count($targets) ge 3) then
                         (subsequence($targets, 1, 3), 'etc.')
                     else
@@ -3539,9 +3538,11 @@ declare function fo:layout($layoutDesc as element(tei:layoutDesc)) {
                         space-before="3mm"
                         space-after="3mm">
                         {
-                            for $i in $l/tei:note
-                            return
-                                fo:tei2fo($i/node())
+                         for $i at $pos in $l/tei:note
+return (
+    fo:tei2fo($i/node()),
+    if ($pos lt count($l/tei:note)) then ' ' else ()
+)
                         }</fo:block>
                 else
                     ()
@@ -3606,7 +3607,8 @@ return
                                             {
                                                 let $dimID := string($l/tei:dimensions[not(@type)]/@xml:id)
                                                 return
-                                                    ' (' || lower-case(fo:tei2fo($l/tei:note[matches(@corresp, $dimID)]/tei:locus)) || ')'
+                                                    ' (' ||
+                                                    lower-case(fo:tei2fo($l/tei:note[matches(@corresp, $dimID)]/tei:locus)) || ').'
                                             }</fo:block>
                                     else
                                         ()
