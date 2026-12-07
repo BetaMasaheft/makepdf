@@ -156,12 +156,6 @@
       <fo:bookmark internal-destination="BDLaethg28">
          <fo:bookmark-title>Bodleian Aeth. g. 28</fo:bookmark-title>
       </fo:bookmark>
-      <fo:bookmark internal-destination="BDLaethf26">
-         <fo:bookmark-title>Bodleian Aeth. f. 26</fo:bookmark-title>
-      </fo:bookmark>
-      <fo:bookmark internal-destination="BDLaethe36">
-         <fo:bookmark-title>Bodleian Aeth. e. 36</fo:bookmark-title>
-      </fo:bookmark>
    </fo:bookmark-tree>
    <fo:page-sequence master-reference="Aethiopica-master">
       <fo:flow flow-name="xsl-region-body" font-family="Ludolfus">
@@ -180,7 +174,14 @@
                    font-family="Ludolfus"
                    font-weight="700"
                    text-align="center"
-                   display-align="center">Dorothea Reule, Massimo Villa, Eliana Dal Sasso, Jacopo Gnisci, Jonas Karlsson</fo:block>
+                   display-align="center">Dorothea Reule, Massimo Villa, Eliana Dal Sasso, Jacopo Gnisci, Jonas Karlsson</fo:block>,
+            <fo:block font-size="12pt"
+                   space-before="25.2pt"
+                   space-after="12.24pt"
+                   font-family="Ludolfus"
+                   font-weight="700"
+                   text-align="center"
+                   display-align="center">Contributions by Susanne Hummel and Solomon Gebreyes Beyene</fo:block>
          <fo:block text-align="center"
                    font-size="20pt"
                    font-style="italic"
@@ -404,28 +405,6 @@
                <fo:page-number-citation ref-id="BDLaethg28"/>
             </fo:basic-link>
          </fo:block>
-         <fo:block text-align-last="justify"
-                   space-after="1pt"
-                   font-size="10.5pt"
-                   margin-left="1cm"
-                   font-family="Ludolfus">
-            <fo:inline font-weight="800">Bodleian Aeth. f. 26</fo:inline>
-            <fo:leader leader-pattern="dots"/>
-            <fo:basic-link internal-destination="BDLaethf26">
-               <fo:page-number-citation ref-id="BDLaethf26"/>
-            </fo:basic-link>
-         </fo:block>
-         <fo:block text-align-last="justify"
-                   space-after="1pt"
-                   font-size="10.5pt"
-                   margin-left="1cm"
-                   font-family="Ludolfus">
-            <fo:inline font-weight="800">Bodleian Aeth. e. 36</fo:inline>
-            <fo:leader leader-pattern="dots"/>
-            <fo:basic-link internal-destination="BDLaethe36">
-               <fo:page-number-citation ref-id="BDLaethe36"/>
-            </fo:basic-link>
-         </fo:block>
          <fo:block margin-top="0.5cm"/>
          <fo:block text-align-last="justify"
                    space-after="1pt"
@@ -644,11 +623,11 @@
                hyphenate="true">
          <fo:block-container id="Acknowledgement">
             <fo:block hyphenate="true">
-               <fo:block hyphenate="true" page-break-after="avoid" id="d1e101">Acknowledgements</fo:block>
+               <fo:block hyphenate="true" page-break-after="avoid" id="d1e106">Acknowledgements</fo:block>
                <fo:block xml:lang="en" hyphenate="true">Acknowledgements text</fo:block>
             </fo:block>
             <fo:block>This output is based on collaboratively edited data from the project Beta maṣāḥǝft: Manuscripts of Ethiopia and Eritrea (Schriftkultur des christlichen Äthiopiens und Eritreas: eine multimediale Forschungsumgebung). </fo:block>
-            <fo:block>Contributors to the files directly included are: Dorothea Reule, Jacopo Gnisci, Massimo Villa, Susanne Hummel, Jonas Karlsson, Solomon Gebreyes. This list does not include contributors to other related entities. Please follow links to the source data where contributions are listed and versioned.</fo:block>
+            <fo:block>Contributors to the files directly included are: Dorothea Reule, Jacopo Gnisci, Massimo Villa, Susanne Hummel, Jonas Karlsson. This list does not include contributors to other related entities. Please follow links to the source data where contributions are listed and versioned.</fo:block>
          </fo:block-container>
       </fo:flow>
    </fo:page-sequence>
@@ -742,8 +721,8 @@
             <fo:inline font-weight="bold">Fig. 1 </fo:inline>
             <fo:inline>Caption of my image on the left</fo:inline>
             <fo:leader leader-pattern="dots"/>
-            <fo:basic-link internal-destination="d1e151">
-               <fo:page-number-citation ref-id="d1e151"/>
+            <fo:basic-link internal-destination="d1e156">
+               <fo:page-number-citation ref-id="d1e156"/>
             </fo:basic-link>
          </fo:block>
          <fo:block text-align-last="justify"
@@ -755,8 +734,8 @@
             <fo:inline font-weight="bold">Fig. 2 </fo:inline>
             <fo:inline>Caption of my image on the right</fo:inline>
             <fo:leader leader-pattern="dots"/>
-            <fo:basic-link internal-destination="d1e160">
-               <fo:page-number-citation ref-id="d1e160"/>
+            <fo:basic-link internal-destination="d1e165">
+               <fo:page-number-citation ref-id="d1e165"/>
             </fo:basic-link>
          </fo:block>
          <fo:block text-align-last="justify"
@@ -768,8 +747,8 @@
             <fo:inline font-weight="bold">Fig. 3 </fo:inline>
             <fo:inline>Caption of my image</fo:inline>
             <fo:leader leader-pattern="dots"/>
-            <fo:basic-link internal-destination="d1e171">
-               <fo:page-number-citation ref-id="d1e171"/>
+            <fo:basic-link internal-destination="d1e176">
+               <fo:page-number-citation ref-id="d1e176"/>
             </fo:basic-link>
          </fo:block>
       </fo:flow>
@@ -918,12 +897,12 @@
                hyphenate="true"><!-- INTRODUCTION     -->
          <fo:block id="introduction">
             <fo:block hyphenate="true">
-               <fo:block hyphenate="true" page-break-after="avoid" id="d1e111">Intro</fo:block>
+               <fo:block hyphenate="true" page-break-after="avoid" id="d1e116">Intro</fo:block>
                <fo:block xml:lang="en" hyphenate="true"> your introduction!</fo:block>
                <fo:block hyphenate="true">
                   <fo:block hyphenate="true"
                             page-break-after="avoid"
-                            id="d1e117"
+                            id="d1e122"
                             font-weight="700"
                             font-size="12pt"
                             text-align="center"
@@ -947,7 +926,7 @@
                   <fo:block hyphenate="true">
                      <fo:block hyphenate="true"
                                page-break-after="avoid"
-                               id="d1e125"
+                               id="d1e130"
                                font-weight="700"
                                margin-top="12.5pt"
                                margin-bottom="6.25pt">1.1.1 section head</fo:block>
@@ -1112,78 +1091,6 @@
                    page-break-before="always"
                    font-weight="700"
                    margin-bottom="6.25pt">Bibliography</fo:block>
-         <fo:block id="bm_TasfaGiyorgis1956Taammera"
-                   margin-bottom="2pt"
-                   start-indent="0.5cm"
-                   text-indent="-0.5cm">[Tasfā Gabra Śǝllāse], ed., 1963. ተአምረ፡ ማርያም። ንባቡ፡ በግዕዝ፡ ትርጓሜው፡ በአማርኛ። (Taʾammǝra Māryām: nǝbābu ba-gǝʿz tǝrgwāmew ba-ʾamārǝññā , ‘Miracles of Mary: Its reading in Gǝʿǝz and its translation in Amharic’) (ʾAddis ʾAbabā: Tasfā Gabra Śǝllāse māttamiyā bet, 1963).</fo:block>
-         <fo:block id="bm_Budge1923Miracles"
-                   margin-bottom="2pt"
-                   start-indent="0.5cm"
-                   text-indent="-0.5cm">Budge, E. A. [Thompson] W. 1923. One hundred and ten miracles of Our Lady Mary (London: Medici Society, 1923).</fo:block>
-         <fo:block id="bm_Bassano1922BiluyKidan"
-                   margin-bottom="2pt"
-                   start-indent="0.5cm"
-                   text-indent="-0.5cm">Da Bassano, F., ed., 1923–1926. ብሉይ፡ ኪዳን። ዘተሰናአወ፡ ምስለ፡ መጻሕፍት፡ ቀደምት፡ ዘብራና፡ ወምስለ፡ መጻሕፍተ፡ ሶርያ፡ ወጽርእ፡ ወዓረብ ። (Bǝluy kidān. Zatasanāʾawa mǝsla maṣāḥǝft qaddamt zabǝrānnā wamǝsla maṣāḥǝfta soryā waṣǝrʾ waʿārab), I–IV (Asmarae: Typis missionis catholicae, 1923–1926).</fo:block>
-         <fo:block id="bm_DegeMueller2015Psalter"
-                   margin-bottom="2pt"
-                   start-indent="0.5cm"
-                   text-indent="-0.5cm">Dege-Müller, S. 2015. ‘The Ethiopic Psalter manuscripts: scribal practices and text arrangement’, in A. Bausi, A. Gori, D. Nosnitsin, and E. Sokolinski, eds, Essays in Ethiopian Manuscript Studies: Proceedings of the International Conference Manuscripts and Texts, Languages and Contexts: the Transmission of Knowledge in the Horn of Africa, Hamburg, 17–19 July 2014, Supplement to Aethiopica, 4 (Wiesbaden: Harrassowitz Verlag, 2015), 59–74.</fo:block>
-         <fo:block id="bm_2019GnisciGospel"
-                   margin-bottom="2pt"
-                   start-indent="0.5cm"
-                   text-indent="-0.5cm">Delamarter, S. and J. Gnisci 2019. ‘The Psalter in Geʿez’, in J. Gnisci, ed., Treasure of Ethiopia and Eritrea in the Bodleian Library, Oxford (Oxford: Manar al-Athar, University of Oxford, 2019), 37–51.Gnisci, J. 2019. ‘The Gospel in Geʿez’, in J. Gnisci, ed., Treasures of Ethiopia and Eritrea in the Bodleian Library, Oxford, Manar al-Athar Monograph, 5 (Oxford: Manar al-Athar, University of Oxford, 2019), 29–36.</fo:block>
-         <fo:block id="bm_Devens2007Mahaleya"
-                   margin-bottom="2pt"
-                   start-indent="0.5cm"
-                   text-indent="-0.5cm">Devens, M. 2007. ‘Mäḥalǝyä näbiyat’, in S. Uhlig, ed., Encyclopaedia Aethiopica, III (Wiesbaden: Harrassowitz Verlag, 2007), 646a-b.</fo:block>
-         <fo:block id="bm_Fries1892Weddase"
-                   margin-bottom="2pt"
-                   start-indent="0.5cm"
-                   text-indent="-0.5cm">Fries, K. 1892. ውዳሴ፡ ማርያማ፡ Weddâsê Mârjâm. Ein äthiopischer Lobgesang an Maria, nach mehreren Handschriften herausgegeben und übersetzt. Inaugural-Dissertation zur Erlangung der Doktorwürde bei der Hohen Philosophischen Fakultät der Königlichen Universität Upsala (Leipzig: Gustav Fock, 1892).</fo:block>
-         <fo:block id="bm_Getatchew2003Anqasa"
-                   margin-bottom="2pt"
-                   start-indent="0.5cm"
-                   text-indent="-0.5cm">Getatchew Haile 2003. ‘Anqäṣä bǝrhan’, in S. Uhlig, ed., Encyclopaedia Aethiopica, I (Wiesbaden: Harrassowitz Verlag, 2003), 278b–279b.</fo:block>
-         <fo:block id="bm_Gleave1951Songof"
-                   margin-bottom="2pt"
-                   start-indent="0.5cm"
-                   text-indent="-0.5cm">Gleave, H. C. 1951. The Ethiopic Version of the Song of Songs, ed., tr. H. C. Gleave (London: Taylor’s Foreign Press, 1951).</fo:block>
-         <fo:block id="bm_Grohmann1919Marien"
-                   margin-bottom="2pt"
-                   start-indent="0.5cm"
-                   text-indent="-0.5cm">Grohmann, A. 1919. Aethiopische Marienhymnen, ed., tr. A. Grohmann, Abhandlungen der Sächsischen Akademie der Wissenschaften, 68, Abhandlungen der philologisch-historischen Klasse der Sächsischen Akademie der Wissenschaften, 33/4 (Leipzig: Bei B. G. Teubner, 1919).</fo:block>
-         <fo:block id="bm_Heldman2010Psalter"
-                   margin-bottom="2pt"
-                   start-indent="0.5cm"
-                   text-indent="-0.5cm">Heldman, M. E. 2010. ‘Psalter’, in S. Uhlig and A. Bausi, eds, Encyclopaedia Aethiopica, IV (Wiesbaden: Harrassowitz Verlag, 2010), 231a–233a.</fo:block>
-         <fo:block id="bm_2017HeldmanYared"
-                   margin-bottom="2pt"
-                   start-indent="0.5cm"
-                   text-indent="-0.5cm">Heldman, M. E. and K. K. Shelemay 2017. ‘Concerning Saint Yared’, in A. C. McCollum, ed., Studies in Ethiopian Languages, Literature, and History: Festschrift for Getatchew Haile Presented by his Friends and Colleagues, Aethiopistische Forschungen, 83 (Wiesbaden: Harrassowitz Verlag, 2017), 65–93.</fo:block>
-         <fo:block id="bm_JuelJensen1996MikaelZata"
-                   margin-bottom="2pt"
-                   start-indent="0.5cm"
-                   text-indent="-0.5cm">Juel-Jensen, B. 1996. ‘The Mikael Zata Gospels: A Late Fifteenth Century Ethiopian Manuscript with Miniatures by Nicolo Brancaleone’, The Book Collector, 45/1 (1996), 29–45.</fo:block>
-         <fo:block id="bm_Knibb2000Psalms"
-                   margin-bottom="2pt"
-                   start-indent="0.5cm"
-                   text-indent="-0.5cm">Knibb, M. A. 2000. ‘The Ethiopic Translation of the Psalms’, in A. Q. Aejmelaeus, ed., Der Septuaginta-Psalter und seine Tochterübersetzungen (Göttingen: Vandenhoeck &amp; Ruprecht, 2000), 107–122.</fo:block>
-         <fo:block id="bm_Lash1972Gateof"
-                   margin-bottom="2pt"
-                   start-indent="0.5cm"
-                   text-indent="-0.5cm">Lash, C. 1972. ‘“Gate of Light”: an Ethiopian Hymn to the Blessed Virgin’, Eastern Church Review, 4; 5 (1972), 36–46; 143–156.</fo:block>
-         <fo:block id="bm_Ludolf1701Psalterium"
-                   margin-bottom="2pt"
-                   start-indent="0.5cm"
-                   text-indent="-0.5cm">Ludolf, H. 1701. መጽሐፈ፡ መዝሙራት፡ ዘዳዊት — Psalterium Davidis aethiopice et latine cum duobus impressis &amp; tribus MSStis codicibus diligenter collatum &amp; emendatum, nec non variis lectionibus &amp; notis philologicis illustratum, ut in præfatione pluribus dicetur. Accedunt Æthiopicè tantùm Hymni et Orationes aliquot Vet. et Novi Testamenti, item Canticum Canticorum, cum variis lectionibus &amp; notis (Francofurti ad Moenum: prostat apud Johannem David Zunner et Nicolaum Wilhelmum Helwig, 1701).</fo:block>
-         <fo:block id="bm_Tasfa1966Dawit"
-                   margin-bottom="2pt"
-                   start-indent="0.5cm"
-                   text-indent="-0.5cm">Täsfa Gäbrä Śǝllase 1966. መዝሙረ፡ ዳዊት፡ ወጸሎታት፡ ዘነቢያት፡ (Mäzmurä Dawit wäṣälotat zänäbiyat, ‘Songs of David and the prayers of the Prophets’) (Addis Abäba: n.pub., 1966).</fo:block>
-         <fo:block id="bm_Weninger2010EAEWeddaseMaryam"
-                   margin-bottom="2pt"
-                   start-indent="0.5cm"
-                   text-indent="-0.5cm">Weninger, S. 2010. ‘Wǝddase Maryam’, in S. Uhlig and A. Bausi, eds, Encyclopaedia Aethiopica, IV (Wiesbaden: Harrassowitz Verlag, 2010), 1173a–74a.</fo:block>
          <!--  break  before Catalogue -->
          <fo:block page-break-after="always"/>
       </fo:flow>
@@ -1346,7 +1253,7 @@
             <fo:block/>
          </fo:block>
          <fo:block text-align="center" space-before="2mm" space-after="3mm"/>
-         <fo:block space-before="2mm" space-after="3mm" white-space-collapse="true">Parchment codex105×75 mm (weight: 84g), 16 fols, 3 quires, nineteenth–mid-twentieth century.</fo:block>
+         <fo:block space-before="2mm" space-after="3mm" white-space-collapse="true">Parchment codex, 105×75 mm, 84g, 16 fols, 3 quires, nineteenth–mid-twentieth century.</fo:block>
          <fo:block space-before="2mm" white-space-collapse="true">
             <fo:block font-style="italic"
                       space-after="3mm"
@@ -1355,7 +1262,7 @@
             <fo:block hyphenate="true"
                       font-family="Ludolfus"
                       space-after="3mm"
-                      id="d1e259LIT2835RepCh119">
+                      id="d1e264LIT2835RepCh119">
                <fo:inline>I) Fols 2r–15v: <fo:inline xml:lang="en" hyphenate="true">‘Malkǝʾ-hymn to St Michael’ (​መል​ክአ፡ ​ሚካ​ኤል፡ ), CAe 2835.</fo:inline>
                </fo:inline>
                <fo:block start-indent="10mm">The hymn comprises 47 stanzas.</fo:block>
@@ -1427,7 +1334,7 @@
                      <fo:block>4)</fo:block>
                   </fo:list-item-label>
                   <fo:list-item-body start-indent="body-start()">
-                     <fo:block>A white sticker with the name of <fo:inline id="d1e532PRS5782JuelJen">Bent Juel-Jensen</fo:inline> printed (<fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">​ቤን​ት፡ ​ዩው​ል፡ ​የን​ሰን።</fo:inline>), and the signatures ‘Ms.
+                     <fo:block>A white sticker with the name of <fo:inline id="d1e537PRS5782JuelJen">Bent Juel-Jensen</fo:inline> printed (<fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">​ቤን​ት፡ ​ዩው​ል፡ ​የን​ሰን።</fo:inline>), and the signatures ‘Ms.
                                         Aeth. g. 28’ and ‘Ms. Et 1’ written in pencil is glued onto
                                         the inner side of the front board. Another sticker
                                         with the signature ‘Ms 1’ is glued below it.
@@ -1455,7 +1362,7 @@
                                     
                                       The small holes close to the head and tail of the quires are probably what remains of quire tackets.
                                     
-                                      A red <fo:inline id="d1e570">leaf string marker</fo:inline> is attached to the upper outer prick of fol. 8
+                                      A red <fo:inline id="d1e575">leaf string marker</fo:inline> is attached to the upper outer prick of fol. 8
                                     </fo:block>
          <fo:block space-before="2mm" white-space-collapse="true">
             <fo:block font-style="italic"
@@ -1577,7 +1484,7 @@
                       space-after="3mm"
                       page-break-inside="avoid"
                       page-break-after="avoid">Other details</fo:block>
-                                      A red <fo:inline id="d1e570">leaf string marker</fo:inline> is attached to the upper outer prick of fol. 8
+                                      A red <fo:inline id="d1e575">leaf string marker</fo:inline> is attached to the upper outer prick of fol. 8
                                     <fo:block/>
             <fo:block/>
             <fo:block/>
@@ -1604,1195 +1511,14 @@
                             individuals who were probably related to the production or ownership of the
                             manuscript have been erased (see Varia note 1). </fo:block>
             <fo:block>It is not known how
-                            and when the manuscript came into the possession of <fo:inline id="d1e592PRS5782JuelJen">Bent Juel-Jensen</fo:inline>.</fo:block>
+                            and when the manuscript came into the possession of <fo:inline id="d1e597PRS5782JuelJen">Bent Juel-Jensen</fo:inline>.</fo:block>
             <fo:block>The manuscript entered the Bodleian Libraries as part of the
-                            bequest of <fo:inline id="d1e597PRS5782JuelJen">Bent Juel-Jensen</fo:inline> after his death in 2006.</fo:block>
+                            bequest of <fo:inline id="d1e602PRS5782JuelJen">Bent Juel-Jensen</fo:inline> after his death in 2006.</fo:block>
          </fo:block>
          <fo:block space-before="2mm"
                    space-after="3mm"
                    margin-bottom="16.25pt"
                    page-break-before="avoid">URL: <fo:basic-link external-destination="https://betamasaheft.eu/BDLaethg28">https://betamasaheft.eu/BDLaethg28</fo:basic-link>
-         </fo:block>
-         <!--  break  after Catalogue -->
-         <fo:block page-break-after="always"/>
-      </fo:flow>
-   </fo:page-sequence>
-   <fo:page-sequence initial-page-number="auto-odd" master-reference="Aethiopica-master">
-      <fo:static-content flow-name="rest-region-before-odd">
-         <fo:block-container height="100%" display-align="center">
-            <fo:table>
-               <fo:table-column column-width="30%"/>
-               <fo:table-column column-width="40%"/>
-               <fo:table-column column-width="30%"/>
-               <fo:table-body>
-                  <fo:table-row>
-                     <fo:table-cell>
-                        <fo:block text-align="right"/>
-                     </fo:table-cell>
-                     <fo:table-cell>
-                        <fo:block text-align="center" font-size="9pt" font-family="Ludolfus">Bodleian Aeth. f. 26</fo:block>
-                     </fo:table-cell>
-                     <fo:table-cell>
-                        <fo:block font-size="9pt" font-family="Ludolfus" text-align="right">
-                           <fo:page-number/>
-                        </fo:block>
-                     </fo:table-cell>
-                  </fo:table-row>
-               </fo:table-body>
-            </fo:table>
-         </fo:block-container>
-      </fo:static-content>
-      <fo:static-content flow-name="rest-region-before-even">
-         <fo:block-container height="100%" display-align="center">
-            <fo:table>
-               <fo:table-column column-width="30%"/>
-               <fo:table-column column-width="40%"/>
-               <fo:table-column column-width="30%"/>
-               <fo:table-body>
-                  <fo:table-row>
-                     <fo:table-cell>
-                        <fo:block font-size="9pt" font-family="Ludolfus" text-align="left">
-                           <fo:page-number/>
-                        </fo:block>
-                     </fo:table-cell>
-                     <fo:table-cell>
-                        <fo:block text-align="center" font-size="9pt" font-family="Ludolfus">
-                           <fo:inline>Dorothea</fo:inline>
-                           <fo:inline>Reule</fo:inline>, <fo:inline>Massimo</fo:inline>
-                           <fo:inline>Villa</fo:inline>, <fo:inline>Eliana</fo:inline>
-                           <fo:inline>Dal</fo:inline>
-                           <fo:inline>Sasso</fo:inline>, <fo:inline>Jacopo</fo:inline>
-                           <fo:inline>Gnisci</fo:inline>, <fo:inline>Jonas</fo:inline>
-                           <fo:inline>Karlsson</fo:inline>
-                        </fo:block>
-                     </fo:table-cell>
-                     <fo:table-cell>
-                        <fo:block font-size="9pt" font-family="Ludolfus" text-align="right"/>
-                     </fo:table-cell>
-                  </fo:table-row>
-               </fo:table-body>
-            </fo:table>
-         </fo:block-container>
-      </fo:static-content>
-      <fo:static-content flow-name="rest-region-after-first">
-         <fo:table>
-            <fo:table-column column-width="30%"/>
-            <fo:table-column column-width="40%"/>
-            <fo:table-column column-width="30%"/>
-            <fo:table-body>
-               <fo:table-row>
-                  <fo:table-cell>
-                     <fo:block font-size="9pt" font-family="Ludolfus" text-align="left"/>
-                  </fo:table-cell>
-                  <fo:table-cell>
-                     <fo:block text-align="center" font-size="9pt" font-family="Ludolfus"/>
-                  </fo:table-cell>
-                  <fo:table-cell>
-                     <fo:block text-align="right" font-size="9pt" font-family="Ludolfus"/>
-                  </fo:table-cell>
-               </fo:table-row>
-            </fo:table-body>
-         </fo:table>
-      </fo:static-content>
-      <fo:static-content flow-name="rest-region-after-odd">
-         <fo:table>
-            <fo:table-column column-width="30%"/>
-            <fo:table-column column-width="40%"/>
-            <fo:table-column column-width="30%"/>
-            <fo:table-body>
-               <fo:table-row>
-                  <fo:table-cell>
-                     <fo:block text-align="right"/>
-                  </fo:table-cell>
-                  <fo:table-cell>
-                     <fo:block text-align="center" font-size="9pt" font-family="Ludolfus"><!--<fo:page-number/>--></fo:block>
-                  </fo:table-cell>
-                  <fo:table-cell>
-                     <fo:block font-size="9pt" font-family="Ludolfus" text-align="right"/>
-                  </fo:table-cell>
-               </fo:table-row>
-            </fo:table-body>
-         </fo:table>
-      </fo:static-content>
-      <fo:static-content flow-name="rest-region-after-even">
-         <fo:table>
-            <fo:table-column column-width="30%"/>
-            <fo:table-column column-width="40%"/>
-            <fo:table-column column-width="30%"/>
-            <fo:table-body>
-               <fo:table-row>
-                  <fo:table-cell>
-                     <fo:block font-size="9pt" font-family="Ludolfus" text-align="left"/>
-                  </fo:table-cell>
-                  <fo:table-cell>
-                     <fo:block font-size="9pt" font-family="Ludolfus" text-align="center"><!--<fo:page-number/>--></fo:block>
-                  </fo:table-cell>
-                  <fo:table-cell>
-                     <fo:block text-align="left"/>
-                  </fo:table-cell>
-               </fo:table-row>
-            </fo:table-body>
-         </fo:table>
-      </fo:static-content>
-      <fo:static-content flow-name="rest-region-before-first">
-         <fo:table>
-            <fo:table-column column-width="30%"/>
-            <fo:table-column column-width="40%"/>
-            <fo:table-column column-width="30%"/>
-            <fo:table-body>
-               <fo:table-row>
-                  <fo:table-cell>
-                     <fo:block text-align="right"/>
-                  </fo:table-cell>
-                  <fo:table-cell>
-                     <fo:block text-align="center" font-size="9pt" font-family="Ludolfus"/>
-                  </fo:table-cell>
-                  <fo:table-cell>
-                     <fo:block font-size="9pt" font-family="Ludolfus" text-align="right"/>
-                  </fo:table-cell>
-               </fo:table-row>
-            </fo:table-body>
-         </fo:table>
-      </fo:static-content>
-      <fo:static-content flow-name="xsl-footnote-separator">
-         <fo:block space-before="5mm" space-after="5mm">
-            <fo:leader leader-length="30%" rule-thickness="0pt"/>
-         </fo:block>
-      </fo:static-content>
-      <fo:flow flow-name="xsl-region-body"
-               font-size="10.5pt"
-               line-height="12.5pt"
-               font-family="Ludolfus"
-               text-align="justify"
-               hyphenate="true"><!-- CATALOGUE     -->
-         <fo:block id="BDLaethf26"
-                   text-align="center"
-                   page-break-inside="avoid"
-                   page-break-after="avoid"
-                   space-before="3mm">
-            <fo:block font-weight="800">Bodleian Aeth. f. 26</fo:block>
-            <fo:block>(Juel-Jensen 2, Juel-Jensen 3)</fo:block>
-            <fo:block/>
-         </fo:block>
-         <fo:block text-align="center" space-before="2mm" space-after="3mm"/>
-         <fo:block space-before="2mm" space-after="3mm" white-space-collapse="true">Parchment codex, composite135×110 mm (weight: 282g), 24 fols, 3 quires.  Unit 1:  eighteenth–nineteenth century. Unit 2:  1930–1970.</fo:block>
-         <fo:block space-before="2mm" white-space-collapse="true">
-            <fo:block font-style="italic"
-                      space-after="3mm"
-                      page-break-inside="avoid"
-                      page-break-after="avoid">Binding</fo:block>
-                                The book is bound in thick wooden boards.
-                              
-                                The boards are flush with the bookblock without bevels.
-                                The grain runs vertically. The outer surface and the head edge of both boards are polished and a finishing layer of dark colour has been added.
-                                The boards show signs of reuse as an additional hole is located along the cut of the tail edge of the upper board.
-                              
-                                  Tackets placed at the head and the tail of each quire hold the folios together. The quires have been then stitched through the inner margin
-                                   with two loops of thread connecting them to the boards. Although there are two sets of holes for the traditional attachment of
-                                   the bookblock to the boards, each loop passes only through one of the holes drilled in the thickness of the boards.
-                            </fo:block>
-         <fo:block space-before="2mm" white-space-collapse="true">
-            <fo:block font-style="italic"
-                      space-after="3mm"
-                      page-break-inside="avoid"
-                      page-break-after="avoid">Foliation</fo:block>
-            <fo:block>Pencil foliation in the upper right corner carried out by the Bodleian Library
-                                        in January 2020 (1–24).</fo:block>
-         </fo:block>
-         <fo:block space-before="2mm" white-space-collapse="true">
-            <fo:block font-style="italic"
-                      space-after="3mm"
-                      page-break-inside="avoid"
-                      page-break-after="avoid">History</fo:block>
-            <fo:block>It is not known how and when <fo:inline id="d1e960PRS5782JuelJen">Bent Juel-Jensen</fo:inline> acquired the manuscript. He assigned a shelfmark to each
-                        unit of production, Juel-Jensen 2 and Juel-Jensen 3 respectively. This might
-                        indicate that the two units were not bound together
-                        in the moment of acquisition. Traces of a former sewing can be observed in Unit 2.</fo:block>
-            <fo:block>The manuscript entered the Bodleian Libraries as part of the
-                            bequest of <fo:inline id="d1e968PRS5782JuelJen">Bent Juel-Jensen</fo:inline> after his death in 2006.</fo:block>
-         </fo:block>
-         <fo:block font-style="italic"
-                   space-after="3mm"
-                   space-before="2mm"
-                   page-break-inside="avoid"
-                   page-break-after="avoid">Quire structure</fo:block>
-         <fo:block>3 quires. A<fo:inline font-size="7pt" vertical-align="text-top">2 (Fols 1r–2v)</fo:inline> – I<fo:inline font-size="7pt" vertical-align="text-top">8 (Fols 3r–10v)</fo:inline> – II<fo:inline font-size="7pt" vertical-align="text-top">12+2 (Fols 11r–24v)</fo:inline>
-         </fo:block>
-         <fo:block space-before="2mm" space-after="3mm" white-space-collapse="true"/>
-         <fo:block space-before="2mm" space-after="3mm">Unit 1</fo:block>
-         <fo:block>Parchment, 10 fols (fols 1r–10v fols 1r, 1v, 10v), eighteenth–nineteenth century.</fo:block>
-         <fo:block space-before="2mm" white-space-collapse="true">
-            <fo:block font-style="italic"
-                      space-after="3mm"
-                      page-break-inside="avoid"
-                      page-break-after="avoid">Main Contents</fo:block>
-            <fo:block hyphenate="true"
-                      font-family="Ludolfus"
-                      space-after="3mm"
-                      id="d1e998LIT2809RepCh93">
-               <fo:inline>I) Fols 2r–4v: <fo:inline xml:lang="en" hyphenate="true">‘Malkǝʾ-hymn to the Church’ (​መል​ክአ፡ ​ቤተ፡ ​ክር​ስቲ​ያን፡), CAe 2809.</fo:inline>
-               </fo:inline>
-               <fo:block start-indent="10mm">Incipit: <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">
-                                    ​ሰላ​ም፡ ​ለኪ፡  ​ቤተ፡ ​ክር​ስቲ​ያን፡ ​ቅድ​ስት፡
-                                     ​ሰላ​ም፡ ​ለኪ፡  ​ቤተ፡ <fo:inline>[...]</fo:inline> ​ክር​ስቲ​ያን፡
-                                    ​ቤተ፡ ​ጸሎት ፨  ​በደ​መ፡ ​መለ​ኮት፡ ​ጥል​ልት ፨
-<!--                                    <hi rend="rubric">ሰላም፡</hi> ለኪ፡ ቤተ፡ ክርስቲያን፡ ቅድስት<hi rend="rubric" rendition="#partialRubric">፨</hi>
-                                    <hi rend="rubric">ሰላም<supplied reason="omitted">፡</supplied></hi> ለኪ፡ ቤተ፡ ክርስቲያን፡ ቤተ፡ ጸሎት<hi rend="rubric" rendition="#partialRubric">፨</hi>-->
-                                </fo:inline>
-               </fo:block>
-               <fo:block start-indent="10mm">Explicit: <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">
-                                    
-                                    ​ቤተ፡ ​ክር​ስቲ​ያን፡ ​አን​ቲ፡ ​ሐሊ​ብ፡ ​ወመ​ዓር ፨  ​እስ​መ፡ ​ዘእ​ንበ​ሌኪ፡ ​አል​ብየ፡ ​ተስ​ፋ፡ ​መም​ሕር ፨ 
-                                    ​ኦእ​ግዝ​እት​የ፡ ​ሰን​በተ፡ ​ክር​ስቲ​ያን፡ ​ቅድ​ስት፡ ​ዕቀ​ብኒ፡ ​ወሰ​ውር​ኒ፡   (fol. 4v)   ​እመ​ከራ፡ ​ሥጋ፡ ​ወነ​ፍስ፡ ​ለዓ​መት​ኪ፡
-                                    <fo:inline id="d1e1040PRS13690WalattaG">
-                        <fo:inline>[...]</fo:inline>
-                                        ​ጊዮ​ርጊ​ስ፡</fo:inline> ​ወለ​ጸሐ​ፊሁ፡ ​ሊተ​ኒ፡ ​ለገ​ብር<fo:inline>ከ (!)</fo:inline>፡
-                                    <fo:inline>[...]</fo:inline>፡ ​ሃይ​ማኖ​ት፡  ​ለዓ​ለመ፡ ​ዓለ​ም፡ ​አሜን ፨
-                                </fo:inline>
-               </fo:block>
-            </fo:block>
-            <fo:block hyphenate="true"
-                      font-family="Ludolfus"
-                      space-after="3mm"
-                      id="d1e1062LIT2934RepCh215">
-               <fo:inline>II) Fols 4v–8r: <fo:inline xml:lang="en" hyphenate="true">‘Malkǝʾ-hymn to Raphael’ (​መል​ክአ፡ ​ሩፋ​ኤል፡), CAe 2934.</fo:inline>
-               </fo:inline>
-               <fo:block start-indent="10mm">Incipit: <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">
-                                    ​ሰላ​ም፡  ​ለተ​ፈጥ​ሮት​ከ፡ ​በዕ​ለተ፡ ​እሁ​ድ፡ ​ሰን​በት፡ ​እሁ​ድ፡ ​ዘተ​ስዕ​ለ፡ ​ቅድ​መ፡ ​እም​ነፋ​ስ፡ ​ወነድ ፨
-                                    ​ሩፋ​ኤል፡  ​ሊቆ​ሙ፡ ​ለፆ​ታ፡  ፫ ቱ<fo:inline>[፡]</fo:inline>
-                                    ​ነገ​ድ፡ ​ወዓ​ዲ፡ ​ተሰ​የም​ከ፡ ​በማ​ኅፀ​ነ፡ ​ኵሉ፡ ​ትው​ልድ፡ ​በከ​መ፡
-                                    ​ይቤ፡ ​ዮሐ​ንስ፡ ​ወል​ደ፡ ​ነጐ​ድጓ​ድ፡
-                                </fo:inline>
-               </fo:block>
-               <fo:block start-indent="10mm">Explicit: <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">
-                                    
-                                    ​ቅዱ​ስ፡  ​ሩፋ​ኤል፡  ​ለእ​ግዚ​አብ​ሔር፡ ​መል​አኩ ፨  ​ዘመ​ነ፡ ​ምን​ሳዌ፡ ​ኢያ​ንጥ​የኒ፡
-                                    ​ፈራ​ህኩ ፨  ​በረ​ድኤ​ትከ፡ ​ተማ​ኅፀ​ንኩ ፨ 
-                                    ​ኀቤ​ከ፡ ​አስ​መኩ ፨  ​ኦአ​ምላ​ከ፡ <fo:inline>[...]</fo:inline>​ሩፋ​ኤል።  ​ዕቀ​በኒ፡
-                                    ​ወአ​ድኅ​ነኒ፡   (fol. 8r)   ​ሊተ፡ ​ለዓ​መት​ከ፡ <fo:inline id="d1e1113PRS13690WalattaG">
-                        <fo:inline>[...]</fo:inline>፡  ​ጊዮ​ርጊ​ስ፡</fo:inline> ​ወለ​ጸሐ​ፊሁ፡ ​ሊተ​ኒ፡ ​ለገ​ብር​ከ፡ ወ<fo:inline>[...]</fo:inline> ​ሃይ​ማኖ​ት።  
-                                    ​ለዓ​ለም፡ ​ወለ​ዓለ​መ፡ ​ዓለ​ም፡ ​አሜ​ን። ። ።
-                                </fo:inline>
-               </fo:block>
-            </fo:block>
-            <fo:block hyphenate="true"
-                      font-family="Ludolfus"
-                      space-after="3mm"
-                      id="d1e1131LIT2248salota">
-               <fo:inline>III) Fols 8r–10r: <fo:inline xml:lang="en" hyphenate="true">‘Prayer of Thanksgiving by St Basil’ (​ጸሎ​ተ፡ ​አኰ​ቴት፡ ​ዘባ​ስል​ዮስ፡), CAe 2248.</fo:inline>
-               </fo:inline>
-               <fo:block start-indent="10mm">Incipit: <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">
-                     <fo:inline>[////]</fo:inline> ​ለገ​ባሬ፡ ​ሠና​ያት፡ ​ላዕ​ሌነ፡ ​እግ​ዚአ​ብሔ​ር፡ ​መሐ​ሪ፡ ​አቡ​ሁ፡ ​ለእ​ግዚ​እነ፡ ​ወአ​ምላ​ክነ፡ ​ወመ​ድኃ​ኒነ፡ ​ኢየ​ሱስ፡ ​ክር​ስቶ​ስ፡ ​እስ​መ፡ ​ሰወ​ረነ፡ ​ወረ<fo:inline>ደ (!)</fo:inline>​አነ፡
-                                    ​ዓቀ​በነ፡ ​ወአ​ቅረ​በነ፡ ​ወተ​ወከ​ፈነ፡ ​ሀቤ​ሁ፡  ​ወተ​ማኅ​ፀነ​ነ፡ ​ወአ​ጽን​ዓነ።  ​ወአ​ብጽ​ሐነ፡ ​እስ​ከ፡ ​ዛቲ፡ ​ሰዓ​ት፡ ​ንሰ​ዓሎ፡ ​እን​ከ፡ ​ከመ፡ ​ይዕ​ቀበ​ነ፡ ​በዛ​ቲ፡ ​ዕለ​ት፡ ​ቅድ​ስት፡
-                                </fo:inline>
-               </fo:block>
-               <fo:block start-indent="10mm">Explicit: <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">
-                                    
-                                    ​ኢታ​ብአ​ነ፡ ​ውስ​ተ፡ ​መን​ሱት፡ ​አላ፡ ​አድ​ኅነ​ነ፡ ​ወባ​ልሐ​ነ፡ ​እም​ኵሉ፡ ​እኩ​ይ፡ ​በጸ​ጋ፡ ​ወበ​ሣህ​ል፡ ​ዘለ​ፍቅ​ረ፡ ​ሰብ​እ፡ ዘ  (fol. 10r)  ​ለወ​ልድ​ከ፡ ​ዋህ​ድ፡ ​እግ​ዚእ​ነ፡ ​ወአ​ምላ​ክነ፡ ​ወመ​ድኃ​ኒነ፡
-                                    ​ኢየ​ሱስ፡ ​ክር​ስቶ​ስ፡ ​ዘቦ​ቱ፡ ​ለከ፡ <fo:inline>ስብሐተ፡ (!)</fo:inline> ​ወክ​ብር፡ ​ወእ​ዘዝ፡ ​ይደ​ሉ፡ ​ምስ​ሌሁ፡ ​ወም​ስለ፡ ​መን​ፈስ፡ ​ቅዱ​ስ፡ ​ማኅ​የዊ፡ ​ዘዕ​ሩይ፡ ​ምስ​ሌከ፡ ​ይእ​ዜኒ፡ ​በል ፨
-                                </fo:inline>
-               </fo:block>
-            </fo:block>
-         </fo:block>
-         <fo:block>
-            <fo:block font-style="italic"
-                      space-after="3mm"
-                      space-before="2mm"
-                      page-break-inside="avoid"
-                      page-break-after="avoid">Varia</fo:block>
-            <fo:list-block provisional-label-separation="1em"
-                           provisional-distance-between-starts="2em"
-                           white-space-collapse="true">
-               <fo:list-item>
-                  <fo:list-item-label end-indent="label-end()">
-                     <fo:block>1)</fo:block>
-                  </fo:list-item-label>
-                  <fo:list-item-body start-indent="body-start()">
-                     <fo:block>Omitted characters have been added above the line (e.g. fols 2r, 5r, 9v);
-                                            a <fo:inline font-style="italic">tamallas</fo:inline>-sign is used on 8r.
-                                        The ink is smudged in several places (e.g. 4v, 6r).</fo:block>
-                  </fo:list-item-body>
-               </fo:list-item>
-               <fo:list-item>
-                  <fo:list-item-label end-indent="label-end()">
-                     <fo:block>2)</fo:block>
-                  </fo:list-item-label>
-                  <fo:list-item-body start-indent="body-start()">
-                     <fo:block>Fol. 4v: The first parts of the names of the original owner and scribe have been erased. However, the name of the owner
-                                            can be deciphered as <fo:inline id="d1e1355PRS13690WalattaG">Walatta Giyorgis</fo:inline>. The second part of the scribe’s name was
-                                        <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">​ሃይ​ማኖ​ት፡</fo:inline>, the first part is not decipherable, but the space it takes up makes
-                                        <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">​ወል​ደ፡ ​ተክ​ለ፡ ​ሃይ​ማኖ​ት፡</fo:inline> a likely possibility.</fo:block>
-                  </fo:list-item-body>
-               </fo:list-item>
-               <fo:list-item>
-                  <fo:list-item-label end-indent="label-end()">
-                     <fo:block>3)</fo:block>
-                  </fo:list-item-label>
-                  <fo:list-item-body start-indent="body-start()">
-                     <fo:block>Fol. 4v: Pen trial in the bottom margin.</fo:block>
-                  </fo:list-item-body>
-               </fo:list-item>
-            </fo:list-block>
-         </fo:block>
-         <fo:block space-before="2mm" white-space-collapse="true">
-            <fo:block font-style="italic"
-                      space-after="3mm"
-                      page-break-inside="avoid"
-                      page-break-after="avoid">Layout</fo:block>
-            <fo:list-block provisional-label-separation="1em"
-                           provisional-distance-between-starts="2em">
-               <fo:list-item space-after="3mm">
-                  <fo:list-item-label end-indent="label-end()">
-                     <fo:block>1)</fo:block>
-                  </fo:list-item-label>
-                  <fo:list-item-body start-indent="body-start()">
-                     <fo:block>Fols 2r–10r: 1
-                                    column (14 written lines)</fo:block>
-                     <fo:block start-indent="10mm" space-before="3mm" space-after="3mm">Data on text area and margin dimensions taken from fol. 4r. The characters per line are 16-20.The horizontal ruled lines are occasionally somewhat irregular and go beyond the
-                                        outer vertical line, e.g. on fols 5, 7.</fo:block>
-                     <fo:block page-break-after="avoid"
-                               start-indent="10mm"
-                               space-before="3mm"
-                               space-after="3mm">Text area:
-                                            103 × 86 mm (fol. 4r)</fo:block>
-                     <fo:block page-break-after="avoid"
-                               start-indent="10mm"
-                               space-before="3mm"
-                               space-after="3mm">Margins: 
-                                            top: 15 mm, bottom: 27 mm, right: 12 mm, left: 4 mm (fol. 4r).
-                                            </fo:block>
-                  </fo:list-item-body>
-               </fo:list-item>
-            </fo:list-block>
-         </fo:block>
-         <fo:block space-before="2mm">
-            <fo:block page-break-after="avoid" font-style="italic" space-after="3mm">Ruling and pricking</fo:block>
-            <fo:block provisional-label-separation="1em"
-                      provisional-distance-between-starts="2em">
-               <fo:inline>Ruling and pricking are visible. Both primary and ruling pricks are visible. The upper and bottom lines are written above the ruling.
-                                         Ruling pattern: 1A-1A/0-0/0-0/C.</fo:inline>
-            </fo:block>
-         </fo:block>
-         <fo:block space-before="2mm" white-space-collapse="true">
-            <fo:block font-style="italic"
-                      space-after="3mm"
-                      page-break-inside="avoid"
-                      page-break-after="avoid">Palaeography</fo:block>
-            <fo:table>
-               <fo:table-column column-number="1" column-width="15%"/>
-               <fo:table-column column-number="2" column-width="85%"/>
-               <fo:table-body>
-                  <fo:table-row space-after="2mm">
-                     <fo:table-cell>
-                        <fo:block>
-                           <fo:inline>Hand 1:</fo:inline>
-                        </fo:block>
-                     </fo:table-cell>
-                     <fo:table-cell>
-                        <fo:block hyphenate="true"><!-- {fo:tei2fo($handnote/tei:seg[@type='script'])}{' '}-->Fols 2r–10r. Eighteenth–nineteenth century.. Irregular hand with broadly spaced characters.
-                                        There are changes of nib on fols 4v, 5r, 8r, but the hand is probably the same.<fo:block>Ink: Black, red.</fo:block>
-                           <fo:block>Rubrication: Parts of the names of the individuals involved in the production of the manuscript; holy names;
-                                        the words <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">​ሥላ​ሴ፡</fo:inline>
-                              <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">​ሰላ​ም፡</fo:inline>; <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">​ይዲ</fo:inline>
-                              <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">​ይካ</fo:inline>,
-                                        <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">​ሕዝ</fo:inline>; elements
-                                        of the punctuation signs.</fo:block>
-                           <fo:block>Abbreviations: <fo:list-block provisional-distance-between-starts="6mm"
-                                             provisional-label-separation="6mm"
-                                             start-indent="cm">
-                                 <fo:list-item>
-                                    <fo:list-item-label end-indent="label-end()">
-                                       <fo:block>
-                                          <fo:inline>1)</fo:inline>
-                                       </fo:block>
-                                    </fo:list-item-label>
-                                    <fo:list-item-body start-indent="body-start()">
-                                       <fo:block hyphenate="true">
-                                            ​ሰላ and ሰ for ​ሰላ​ም፡ (e.g. fols 3r, 6r);
-                                            ​ይዲ and  for ​ይቤ፡ ​ዲያ​ቆን፡ (e.g. fol. 6v);
-                                            ​ይካ  for ​ይቤ፡ ​ካህ​ን፡ (e.g. fol. 6v);
-                                            ​ሕዝ and for ​ሕዝ​ብ፡ (e.g. fol. 7r);
-                                            ​ቡራ and for ​ቡራ​ኬ፡ (fol. 9v).
-                                        </fo:block>
-                                    </fo:list-item-body>
-                                 </fo:list-item>
-                              </fo:list-block>
-                           </fo:block>
-                        </fo:block>
-                     </fo:table-cell>
-                  </fo:table-row>
-               </fo:table-body>
-            </fo:table>
-         </fo:block>
-         <fo:block space-before="2mm" white-space-collapse="true">
-            <fo:block font-style="italic"
-                      space-after="3mm"
-                      page-break-inside="avoid"
-                      page-break-after="avoid">Other details</fo:block>
-            <fo:block>Hole on fol. 8 from the parchment making process.</fo:block>
-            <fo:block/>
-            <fo:block/>
-         </fo:block>
-         <fo:block space-before="2mm" white-space-collapse="true">
-            <fo:block font-style="italic"
-                      space-after="3mm"
-                      page-break-inside="avoid"
-                      page-break-after="avoid">Condition</fo:block>
-            <fo:block>The condition is good.This unit of production shows slight traces of use. The ink on a few folios is smudged (e.g. fols 6r),
-                                        6v–7r is stained by a fluid.</fo:block>
-         </fo:block>
-         <fo:block space-before="2mm" white-space-collapse="true">
-            <fo:block font-style="italic"
-                      space-after="3mm"
-                      page-break-inside="avoid"
-                      page-break-after="avoid">History</fo:block>
-            <fo:block>
-               <fo:inline>eighteenth–nineteenth century</fo:inline>
-                                Unit 1 can be dated palaeographically to the eighteenth–nineteenth century.
-                                The name of the original owner
-                                can be deciphered as <fo:inline id="d1e1382PRS13690WalattaG">Walatta Giyorgis</fo:inline>; the second part of the scribe’s name was
-                                <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">​ሃይ​ማኖ​ት፡</fo:inline>, the first part is not decipherable, but the space it takes up makes
-                                <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">​ወል​ደ፡ ​ተክ​ለ፡ ​ሃይ​ማኖ​ት፡</fo:inline> a likely possibility (see Varia note 4).
-                            </fo:block>
-         </fo:block>
-         <fo:block space-before="2mm" space-after="3mm" white-space-collapse="true"/>
-         <fo:block space-before="2mm" space-after="3mm">Unit 2</fo:block>
-         <fo:block>Parchment, 14 fols (fols 11r–24v fols 11r, 11v, 22v, 23r, 24r, 24v), 1930–1970.</fo:block>
-         <fo:block space-before="2mm" white-space-collapse="true">
-            <fo:block font-style="italic"
-                      space-after="3mm"
-                      page-break-inside="avoid"
-                      page-break-after="avoid">Main Contents</fo:block>
-            <fo:block hyphenate="true"
-                      font-family="Ludolfus"
-                      space-after="3mm"
-                      id="d1e1409LIT1841Malkea">
-               <fo:inline>I) Fols 12ra–21vb: <fo:inline xml:lang="en" hyphenate="true">‘Malkǝʾ-hymn to Emmanuel’ (​መል​ክአ፡ ​አማ​ኑኤ​ል፡), CAe 1841.</fo:inline>
-               </fo:inline>
-               <fo:block start-indent="10mm">Incipit: <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">
-                                    ​በሰ​ሌዳ፡ ​ዝን​ቱ፡ ​ልብ​የ፡ ​አም​ጣነ፡ ​ለመ​ንክ ​ር፡ ​ተጽ​ሕፈ ፤  ​ፊደ​ለ፡
-                                     ፩ ​ዱ፡ ​ፍቅ​ርከ፡ እ ​ንተ፡ ​ኢኮ​ነ፡ ​ግዱ​ፈ፤
-                                    ​አማ​ኑኤ​ል፡ ​ኰና ​ኒ፡ ​ማዕ​ከላ​ተ፡ ​ወጽ​ንፈ ፨  ​ከመ፡ ​እን​ብብ፡ ​ቅድ​መ፡ ​ጉባ​ዔ፡ ​ነገ​ረ፡ ​ሥጋ​ዊከ፡
-                                    ​ዘልፈ ፨  ​እግ​ዚአ​ብሔ​ር፡ ​ሀበ​ኒ፡ ​ጥበ​በ፡ ​ወአፈ ፨
-                                </fo:inline>
-               </fo:block>
-               <fo:block start-indent="10mm">Explicit: <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">
-                                    ​ኢየ​ሱስ፡ ​ክር​ስቶ​ስ፡  ​ተወ​ካፌ፡ ​ስቅ​ለት፡ ​መል​ዕል​ት፡ ​ጸልቦ ፨ 
-                                    ​ሥጋ​ከ፡ ​ወደ​ምከ፡ ​ምስ​ካይ፡ ​ለዘ​አጸቦ ፨  ​ረድ​ኤት​ከ፡ ​አፍ​ጥን፡ ​ፀዊ​ረከ፡
-                                    ​አስቦ ፤  ​ኦእ​ግዚ​እየ፡ ​ወአ​ምላ​ኪየ፡  ​አማ​ኑኤ​ል፡  ​ዕቀ​በኒ፡ ​ወአ​ድኅነ  (b)  ​ኒ፡
-                                    ​እመ​ከራ፡ ​ሥጋ፡ ​ወነ​ፍስ፡ ​ሊተ፡  ​ለገ​ብር​ከ፡ <fo:inline id="d1e1465PRS13688GabraS">​ገብ​ረ፡ ​ጻድ​ቅ። </fo:inline>
-                                    ​ለዓ​ለመ፡ ​ዓለ​ም፡ ​አሜን ፨ ፨
-                                </fo:inline>
-               </fo:block>
-            </fo:block>
-         </fo:block>
-         <fo:block space-before="2mm" white-space-collapse="true">
-            <fo:block font-style="italic"
-                      space-after="3mm"
-                      page-break-inside="avoid"
-                      page-break-after="avoid">Colophon</fo:block>
-            <fo:list-block provisional-label-separation="1em"
-                           provisional-distance-between-starts="2em">
-               <fo:list-item>
-                  <fo:list-item-label end-indent="label-end()">
-                     <fo:block>1)</fo:block>
-                  </fo:list-item-label>
-                  <fo:list-item-body start-indent="body-start()">
-                     <fo:block>
-                        <fo:block font-family="Ludolfus">Fol. 21vb: <fo:inline/>
-                        </fo:block>
-                        <fo:block font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">​ወጸ​ሐፊ​ሁ፡ <fo:inline id="d1e1483PRS13687WaldaA">​ወል​ደ፡ ​አማ​ኑኤ​ል፡</fo:inline> ​ዘብ​ሔረ፡
-                                    <fo:inline id="d1e1487LOC4898MuherI">​ምሑር</fo:inline>
-                        </fo:block>
-                     </fo:block>
-                  </fo:list-item-body>
-               </fo:list-item>
-            </fo:list-block>
-         </fo:block>
-         <fo:block>
-            <fo:block font-style="italic"
-                      space-after="3mm"
-                      space-before="2mm"
-                      page-break-inside="avoid"
-                      page-break-after="avoid">Additional notes</fo:block>
-            <fo:list-block provisional-label-separation="1em"
-                           provisional-distance-between-starts="2em"
-                           white-space-collapse="true">
-               <fo:list-item>
-                  <fo:list-item-label end-indent="label-end()">
-                     <fo:block>1)</fo:block>
-                  </fo:list-item-label>
-                  <fo:list-item-body start-indent="body-start()">
-                     <fo:block>Fol. 21v: Modern colophon written within the last lines of the text in pen, partly
-                                            illegible. If correct, it would point to a date of production in the 1930s or 1940s. It cannot be determined with certainty
-                                        whether the hand is identical to the main hand.</fo:block>
-                     <fo:block>
-                        <fo:inline font-family="Ludolfus">​በ፲​፱፻፴<fo:inline>&lt;...&gt;</fo:inline>ዓ<fo:inline>&lt;...&gt;</fo:inline>​ምህ<fo:inline>&lt;...&gt;</fo:inline>​ተጻፈ</fo:inline>
-                     </fo:block>
-                  </fo:list-item-body>
-               </fo:list-item>
-               <fo:list-item>
-                  <fo:list-item-label end-indent="label-end()">
-                     <fo:block>2)</fo:block>
-                  </fo:list-item-label>
-                  <fo:list-item-body start-indent="body-start()">
-                     <fo:block>Fol. 22r: Modern note.</fo:block>
-                     <fo:block>
-                        <fo:inline font-family="Ludolfus">
-                           <fo:inline>&lt;...&gt;</fo:inline>​መልካ</fo:inline>
-                     </fo:block>
-                  </fo:list-item-body>
-               </fo:list-item>
-               <fo:list-item>
-                  <fo:list-item-label end-indent="label-end()">
-                     <fo:block>3)</fo:block>
-                  </fo:list-item-label>
-                  <fo:list-item-body start-indent="body-start()">
-                     <fo:block>Fol. 22r: Modern note.</fo:block>
-                     <fo:block>
-                        <fo:inline font-family="Ludolfus">​ብር​ዳት ​ጡሮሞ ​ቤቱ፡ ​እኽድ ​የጸቺ ​ወን​ድም</fo:inline>
-                     </fo:block>
-                  </fo:list-item-body>
-               </fo:list-item>
-               <fo:list-item>
-                  <fo:list-item-label end-indent="label-end()">
-                     <fo:block>4)</fo:block>
-                  </fo:list-item-label>
-                  <fo:list-item-body start-indent="body-start()">
-                     <fo:block>Fol. 22r: Modern note.</fo:block>
-                     <fo:block>
-                        <fo:inline font-family="Ludolfus">​ህት​ዘር፡</fo:inline>
-                     </fo:block>
-                  </fo:list-item-body>
-               </fo:list-item>
-               <fo:list-item>
-                  <fo:list-item-label end-indent="label-end()">
-                     <fo:block>5)</fo:block>
-                  </fo:list-item-label>
-                  <fo:list-item-body start-indent="body-start()">
-                     <fo:block>Fol. 23v: Modern note.</fo:block>
-                     <fo:block>
-                        <fo:inline font-family="Ludolfus">​ቸር​ቤተ​ዘረር</fo:inline>
-                     </fo:block>
-                  </fo:list-item-body>
-               </fo:list-item>
-            </fo:list-block>
-            <fo:block font-style="italic"
-                      space-after="3mm"
-                      space-before="2mm"
-                      page-break-inside="avoid"
-                      page-break-after="avoid">Varia</fo:block>
-            <fo:list-block provisional-label-separation="1em"
-                           provisional-distance-between-starts="2em"
-                           white-space-collapse="true">
-               <fo:list-item>
-                  <fo:list-item-label end-indent="label-end()">
-                     <fo:block>1)</fo:block>
-                  </fo:list-item-label>
-                  <fo:list-item-body start-indent="body-start()">
-                     <fo:block>The name of the owner, mentioned in a supplication on fol. 21vb,
-                                                was   <fo:inline id="d1e1678PRS13688GabraS">Gabra Ṣādǝq</fo:inline>; the name of the scribe, mentioned in the
-                                                colophon, was  <fo:inline id="d1e1683PRS13687WaldaA">Walda ʾAmānuʾel</fo:inline>.</fo:block>
-                  </fo:list-item-body>
-               </fo:list-item>
-               <fo:list-item>
-                  <fo:list-item-label end-indent="label-end()">
-                     <fo:block>2)</fo:block>
-                  </fo:list-item-label>
-                  <fo:list-item-body start-indent="body-start()">
-                     <fo:block>There are only few scribal corrections: occasionally, omitted words have been added above the line
-                                            (e.g. fols 12rb, 18vb); erroneous characters have been erased or expunctuated
-                                        (e.g. 16vb, 20ra).</fo:block>
-                  </fo:list-item-body>
-               </fo:list-item>
-            </fo:list-block>
-         </fo:block>
-         <fo:block space-before="2mm" white-space-collapse="true">
-            <fo:block font-style="italic"
-                      space-after="3mm"
-                      page-break-inside="avoid"
-                      page-break-after="avoid">Layout</fo:block>
-            <fo:list-block provisional-label-separation="1em"
-                           provisional-distance-between-starts="2em">
-               <fo:list-item space-after="3mm">
-                  <fo:list-item-label end-indent="label-end()">
-                     <fo:block>1)</fo:block>
-                  </fo:list-item-label>
-                  <fo:list-item-body start-indent="body-start()">
-                     <fo:block>Fols 12ra–21vb: 2
-                                    columns (14 written lines)</fo:block>
-                     <fo:block start-indent="10mm" space-before="3mm" space-after="3mm">Data on text area and margin dimensions taken from fol. 12r. The characters per line per column are are 8-11.</fo:block>
-                     <fo:block page-break-after="avoid"
-                               start-indent="10mm"
-                               space-before="3mm"
-                               space-after="3mm">Text area:
-                                            98 × 77 mm (fol. 12r)</fo:block>
-                     <fo:block page-break-after="avoid"
-                               start-indent="10mm"
-                               space-before="3mm"
-                               space-after="3mm">Margins: 
-                                            top: 16 mm, bottom: 30 mm, right: 17 mm, left: 10 mm, intercolumn: 6 mm (fol. 12r).
-                                            </fo:block>
-                  </fo:list-item-body>
-               </fo:list-item>
-            </fo:list-block>
-         </fo:block>
-         <fo:block space-before="2mm">
-            <fo:block page-break-after="avoid" font-style="italic" space-after="3mm">Ruling and pricking</fo:block>
-            <fo:block provisional-label-separation="1em"
-                      provisional-distance-between-starts="2em">
-               <fo:inline>Ruling and pricking are visible. Both primary and ruling pricks are visible.  The upper line is written above the ruling. The bottom line is written above the ruling.
-                                         Ruling pattern: 1A-1A-1A1A/0-0/0-0/C.</fo:inline>
-            </fo:block>
-         </fo:block>
-         <fo:block space-before="2mm" white-space-collapse="true">
-            <fo:block font-style="italic"
-                      space-after="3mm"
-                      page-break-inside="avoid"
-                      page-break-after="avoid">Palaeography</fo:block>
-            <fo:table>
-               <fo:table-column column-number="1" column-width="15%"/>
-               <fo:table-column column-number="2" column-width="85%"/>
-               <fo:table-body>
-                  <fo:table-row space-after="2mm">
-                     <fo:table-cell>
-                        <fo:block>
-                           <fo:inline>Hand 2:</fo:inline>
-                        </fo:block>
-                     </fo:table-cell>
-                     <fo:table-cell>
-                        <fo:block hyphenate="true"><!-- {fo:tei2fo($handnote/tei:seg[@type='script'])}{' '}-->Fols 12ra–21vb. Mid-twentieth century. (scribe: Walda ʾAmānuʾel) . Trained and regular hand. Characters are tall and slender.
-                                        Walda ʾAmānuʾel is indicated as the scribe in the
-                                        colophon.<fo:block>Ink: Black, red.</fo:block>
-                           <fo:block>Rubrication: Groups of lines on the incipit page, alternating with black lines;
-                                        the word <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">​ሰላ​ም፡</fo:inline>;
-                                    elements of numerals and of the punctuation signs.</fo:block>
-                        </fo:block>
-                     </fo:table-cell>
-                  </fo:table-row>
-               </fo:table-body>
-            </fo:table>
-         </fo:block>
-         <fo:block space-before="2mm" white-space-collapse="true">
-            <fo:block font-style="italic"
-                      space-after="3mm"
-                      page-break-inside="avoid"
-                      page-break-after="avoid">Other details</fo:block>
-            <fo:block>Holes on fol. 24 from the parchment making process.</fo:block>
-            <fo:block/>
-            <fo:block/>
-         </fo:block>
-         <fo:block space-before="2mm" white-space-collapse="true">
-            <fo:block font-style="italic"
-                      space-after="3mm"
-                      page-break-inside="avoid"
-                      page-break-after="avoid">Condition</fo:block>
-            <fo:block>The condition is good.The first and last folios of this unit of production are darkened and show stronger traces of use, like creases and superficial dirt.
-                                        Overall, the state of preservation is good.</fo:block>
-         </fo:block>
-         <fo:block space-before="2mm" white-space-collapse="true">
-            <fo:block font-style="italic"
-                      space-after="3mm"
-                      page-break-inside="avoid"
-                      page-break-after="avoid">History</fo:block>
-            <fo:block>
-               <fo:inline>1930–1970</fo:inline>
-                                The name of the owner was <fo:inline id="d1e1706PRS13688GabraS">Gabra Ṣādǝq</fo:inline>.
-                               The scribe, who
-                                identifies himself as
-                                <fo:inline>
-                  <fo:inline id="d1e1709PRS13687WaldaA">Walda ʾAmānuʾel za-bǝḥera Mǝḥur</fo:inline>
-               </fo:inline>,
-                                is identical to the scribe of
-                                MS EMIP 989 (Mihur Gedam 14), which can be dated by mention of Patriarch <fo:inline id="d1e1715PRS2533Baselyos">Bāsǝlyos</fo:inline>
-                                to <fo:inline>1956–1970</fo:inline>. The colophon added above the end of the text
-                            on fol. 21v is not entirely legible, but probably points to a date of production in the
-                            1930s or 1940s. This makes it certain that the date of production of this unit falls in the mid-twentieth century, probably until the
-                            1940s. An original production around the church of
-                                <fo:inline id="d1e1722INS0794MEN">Muhǝr ʾIyasus</fo:inline>, which also holds  MS EMIP 989 (Mihur Gedam 14), seems likely.
-                            </fo:block>
-         </fo:block>
-         <fo:block space-before="2mm"
-                   space-after="3mm"
-                   margin-bottom="16.25pt"
-                   page-break-before="avoid">URL: <fo:basic-link external-destination="https://betamasaheft.eu/BDLaethf26">https://betamasaheft.eu/BDLaethf26</fo:basic-link>
-         </fo:block>
-         <!--  break  after Catalogue -->
-         <fo:block page-break-after="always"/>
-      </fo:flow>
-   </fo:page-sequence>
-   <fo:page-sequence initial-page-number="auto-odd" master-reference="Aethiopica-master">
-      <fo:static-content flow-name="rest-region-before-odd">
-         <fo:block-container height="100%" display-align="center">
-            <fo:table>
-               <fo:table-column column-width="30%"/>
-               <fo:table-column column-width="40%"/>
-               <fo:table-column column-width="30%"/>
-               <fo:table-body>
-                  <fo:table-row>
-                     <fo:table-cell>
-                        <fo:block text-align="right"/>
-                     </fo:table-cell>
-                     <fo:table-cell>
-                        <fo:block text-align="center" font-size="9pt" font-family="Ludolfus">Bodleian Aeth. e. 36</fo:block>
-                     </fo:table-cell>
-                     <fo:table-cell>
-                        <fo:block font-size="9pt" font-family="Ludolfus" text-align="right">
-                           <fo:page-number/>
-                        </fo:block>
-                     </fo:table-cell>
-                  </fo:table-row>
-               </fo:table-body>
-            </fo:table>
-         </fo:block-container>
-      </fo:static-content>
-      <fo:static-content flow-name="rest-region-before-even">
-         <fo:block-container height="100%" display-align="center">
-            <fo:table>
-               <fo:table-column column-width="30%"/>
-               <fo:table-column column-width="40%"/>
-               <fo:table-column column-width="30%"/>
-               <fo:table-body>
-                  <fo:table-row>
-                     <fo:table-cell>
-                        <fo:block font-size="9pt" font-family="Ludolfus" text-align="left">
-                           <fo:page-number/>
-                        </fo:block>
-                     </fo:table-cell>
-                     <fo:table-cell>
-                        <fo:block text-align="center" font-size="9pt" font-family="Ludolfus">
-                           <fo:inline>Dorothea</fo:inline>
-                           <fo:inline>Reule</fo:inline>, <fo:inline>Massimo</fo:inline>
-                           <fo:inline>Villa</fo:inline>, <fo:inline>Eliana</fo:inline>
-                           <fo:inline>Dal</fo:inline>
-                           <fo:inline>Sasso</fo:inline>, <fo:inline>Jacopo</fo:inline>
-                           <fo:inline>Gnisci</fo:inline>, <fo:inline>Jonas</fo:inline>
-                           <fo:inline>Karlsson</fo:inline>
-                        </fo:block>
-                     </fo:table-cell>
-                     <fo:table-cell>
-                        <fo:block font-size="9pt" font-family="Ludolfus" text-align="right"/>
-                     </fo:table-cell>
-                  </fo:table-row>
-               </fo:table-body>
-            </fo:table>
-         </fo:block-container>
-      </fo:static-content>
-      <fo:static-content flow-name="rest-region-after-first">
-         <fo:table>
-            <fo:table-column column-width="30%"/>
-            <fo:table-column column-width="40%"/>
-            <fo:table-column column-width="30%"/>
-            <fo:table-body>
-               <fo:table-row>
-                  <fo:table-cell>
-                     <fo:block font-size="9pt" font-family="Ludolfus" text-align="left"/>
-                  </fo:table-cell>
-                  <fo:table-cell>
-                     <fo:block text-align="center" font-size="9pt" font-family="Ludolfus"/>
-                  </fo:table-cell>
-                  <fo:table-cell>
-                     <fo:block text-align="right" font-size="9pt" font-family="Ludolfus"/>
-                  </fo:table-cell>
-               </fo:table-row>
-            </fo:table-body>
-         </fo:table>
-      </fo:static-content>
-      <fo:static-content flow-name="rest-region-after-odd">
-         <fo:table>
-            <fo:table-column column-width="30%"/>
-            <fo:table-column column-width="40%"/>
-            <fo:table-column column-width="30%"/>
-            <fo:table-body>
-               <fo:table-row>
-                  <fo:table-cell>
-                     <fo:block text-align="right"/>
-                  </fo:table-cell>
-                  <fo:table-cell>
-                     <fo:block text-align="center" font-size="9pt" font-family="Ludolfus"><!--<fo:page-number/>--></fo:block>
-                  </fo:table-cell>
-                  <fo:table-cell>
-                     <fo:block font-size="9pt" font-family="Ludolfus" text-align="right"/>
-                  </fo:table-cell>
-               </fo:table-row>
-            </fo:table-body>
-         </fo:table>
-      </fo:static-content>
-      <fo:static-content flow-name="rest-region-after-even">
-         <fo:table>
-            <fo:table-column column-width="30%"/>
-            <fo:table-column column-width="40%"/>
-            <fo:table-column column-width="30%"/>
-            <fo:table-body>
-               <fo:table-row>
-                  <fo:table-cell>
-                     <fo:block font-size="9pt" font-family="Ludolfus" text-align="left"/>
-                  </fo:table-cell>
-                  <fo:table-cell>
-                     <fo:block font-size="9pt" font-family="Ludolfus" text-align="center"><!--<fo:page-number/>--></fo:block>
-                  </fo:table-cell>
-                  <fo:table-cell>
-                     <fo:block text-align="left"/>
-                  </fo:table-cell>
-               </fo:table-row>
-            </fo:table-body>
-         </fo:table>
-      </fo:static-content>
-      <fo:static-content flow-name="rest-region-before-first">
-         <fo:table>
-            <fo:table-column column-width="30%"/>
-            <fo:table-column column-width="40%"/>
-            <fo:table-column column-width="30%"/>
-            <fo:table-body>
-               <fo:table-row>
-                  <fo:table-cell>
-                     <fo:block text-align="right"/>
-                  </fo:table-cell>
-                  <fo:table-cell>
-                     <fo:block text-align="center" font-size="9pt" font-family="Ludolfus"/>
-                  </fo:table-cell>
-                  <fo:table-cell>
-                     <fo:block font-size="9pt" font-family="Ludolfus" text-align="right"/>
-                  </fo:table-cell>
-               </fo:table-row>
-            </fo:table-body>
-         </fo:table>
-      </fo:static-content>
-      <fo:static-content flow-name="xsl-footnote-separator">
-         <fo:block space-before="5mm" space-after="5mm">
-            <fo:leader leader-length="30%" rule-thickness="0pt"/>
-         </fo:block>
-      </fo:static-content>
-      <fo:flow flow-name="xsl-region-body"
-               font-size="10.5pt"
-               line-height="12.5pt"
-               font-family="Ludolfus"
-               text-align="justify"
-               hyphenate="true"><!-- CATALOGUE     -->
-         <fo:block id="BDLaethe36"
-                   text-align="center"
-                   page-break-inside="avoid"
-                   page-break-after="avoid"
-                   space-before="3mm">
-            <fo:block font-weight="800">Bodleian Aeth. e. 36</fo:block>
-            <fo:block>(Juel-Jensen 4)</fo:block>
-            <fo:block/>
-         </fo:block>
-         <fo:block text-align="center" space-before="2mm" space-after="3mm"/>
-         <fo:block space-before="2mm" space-after="3mm" white-space-collapse="true">Parchment codex184×168 mm (weight: 390g), 60 fols, 6 quires, eighteenth century.</fo:block>
-         <fo:block space-before="2mm" white-space-collapse="true">
-            <fo:block font-style="italic"
-                      space-after="3mm"
-                      page-break-inside="avoid"
-                      page-break-after="avoid">Main Contents</fo:block>
-            <fo:block hyphenate="true"
-                      font-family="Ludolfus"
-                      space-after="3mm"
-                      id="d1e1961LIT2000Mazmur">
-               <fo:inline>I) Fols 1r–60v: <fo:inline xml:lang="en" hyphenate="true">Psalms of David, incomplete, CAe 2000.</fo:inline>
-               </fo:inline>
-               <fo:block start-indent="10mm">
-                                The text terminates abruptly in the middle of Ps 70:10 due to material loss.
-                            </fo:block>
-               <fo:block start-indent="10mm">Incipit: <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">
-                                ​ፍካ​ሬ፡ ​ዘጻ​ድቃ​ን፡ ​ወዘ​ኃጥ​አን። ​መዝ​ሙር፡ ​ዘዳ​ዊት።
-                                     ​ሃሌ፡ ​ሉያ።
-                                ​ብፁ​ዕ፡ ​ብእ​ሲ፡ ​ዘኢ​ሖረ፡ ​በም​ክረ፡ ​ረሲ​ዓን ፨
-                                ​ወዘ​ኢቆ​መ፡ ​ውስ​ተ፡ ​ፍኖ​ተ፡ ​ኃጥ​አን ፨
-                                ​ወዘ​ኢነ​በረ፡ ​ውስ​ተ፡ ​መን​በረ፡ ​መስ​ተሣ​ልቃን ፨
-                            </fo:inline>
-               </fo:block>
-               <fo:block start-indent="10mm">Explicit: <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">
-                                ​አን​ተ፡ ​ረዳ​እየ፡ ​ወኃ​ይልየ ፨ 
-                                ​ምላ​ዕ፡ ​አፉ​የ፡ ​ስብ​ሐተከ ፨
-                                ​ከመ፡ ​እሰ​ብሕ፡ ​አኰ​ቴተከ ፨ 
-                                ​ወኵ​ሎ፡ ​አሚ​ረ፡ ​ዕበ​የ፡ ​ስብ​ሐቲከ ፨
-                                ​ኢት​ግድ​ፈኒ፡ ​በመ​ዋዕ​ለ፡ ​ርስ​እየ ፨
-                                ​ወአ​መ፡  ​ሂ፡  ​ኃል​ቀ፡ ​ኃይ​ልየ፡ ​ኢት​ኅድ​ገኒ፡ ​አም​ላኪየ ፨
-                                ​እስ​መ፡ ​ነበ​ቡ፡ ​ላዕ​ሌየ፡ ​ጸላ​እትየ ፨
-                            </fo:inline>
-               </fo:block>
-            </fo:block>
-         </fo:block>
-         <fo:block>
-            <fo:block font-style="italic"
-                      space-after="3mm"
-                      space-before="2mm"
-                      page-break-inside="avoid"
-                      page-break-after="avoid">Additional notes</fo:block>
-            <fo:list-block provisional-label-separation="1em"
-                           provisional-distance-between-starts="2em"
-                           white-space-collapse="true">
-               <fo:list-item>
-                  <fo:list-item-label end-indent="label-end()">
-                     <fo:block>1)</fo:block>
-                  </fo:list-item-label>
-                  <fo:list-item-body start-indent="body-start()">
-                     <fo:block>Fol. 1r: ‘Come to me, David king of Israel’ (​ነዐ፡ ​ኀቤ​የ፡ ​ዳዊ​ት፡ ​ንጉ​ሠ፡ ​እስ​ራኤ​ል፡), CAe 4009.. The text, which often introduces the Psalms of David,
-                                        is written in the upper margin of the folio.
-                                        Some letters are barely readable due to faded ink.
-                                    </fo:block>
-                     <fo:block>
-                        <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">Incipit:  : ​ነዓ፡ ​ኀቤ​የ፡ ​ወዳ​ዊት፡ ​ንጉ​ሠ፡ ​እስ​ራኤ​ል፡ ​በዐ​ለ፡ ​መዝ​ሙር፡ ​ሠና​ይ፡ ​ወጥ​ዑመ፡ ​ቃል፡  ... 
-                                        </fo:inline>
-                     </fo:block>
-                  </fo:list-item-body>
-               </fo:list-item>
-            </fo:list-block>
-            <fo:block font-style="italic"
-                      space-after="3mm"
-                      space-before="2mm"
-                      page-break-inside="avoid"
-                      page-break-after="avoid">Varia</fo:block>
-            <fo:list-block provisional-label-separation="1em"
-                           provisional-distance-between-starts="2em"
-                           white-space-collapse="true">
-               <fo:list-item>
-                  <fo:list-item-label end-indent="label-end()">
-                     <fo:block>1)</fo:block>
-                  </fo:list-item-label>
-                  <fo:list-item-body start-indent="body-start()">
-                     <fo:block>
-                                        Scribal corrections are frequent throughout the text, sometimes interlineally (e.g. on fols 46r, 47v), sometimes over erasure in black ink (e.g. 17v).
-                                        Scribbles in pale or deep black ink are found, e.g. on 21v, 25v, 30r.
-                                        Pen trials in pale or deep black ink are found, e.g. on 1v, 47v, 51r.
-                                    </fo:block>
-                  </fo:list-item-body>
-               </fo:list-item>
-               <fo:list-item>
-                  <fo:list-item-label end-indent="label-end()">
-                     <fo:block>2)</fo:block>
-                  </fo:list-item-label>
-                  <fo:list-item-body start-indent="body-start()">
-                     <fo:block>
-                                        Stichometry is indicated in red ink by the word <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">​ቃሉ፡</fo:inline> followed by a numeral:
-                                        <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">​ቃሉ፡ ​፳፯</fo:inline> (Ps 59, fol. 51v),
-                                        <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">​ቃሉ፡ ​፲፯</fo:inline> (Ps 60, fol. 51v), <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">​ቃሉ፡ ፴</fo:inline> (Ps 61, fol. 52v),
-                                        <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">​ቃሉ፡ ​፳፬</fo:inline> (Ps 62, fol. 53r), <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">​ቃሉ፡ ​፳፬</fo:inline> (Ps 63, fol. 53v),
-                                        <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">​ቃሉ፡ ​፴፫</fo:inline> (Ps 64, fol. 54v), <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">​ቃሉ፡ ​፴፫</fo:inline> (Ps 65, fol. 55v),
-                                        <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">​ቃሉ፡ ​፲፭</fo:inline> (Ps 66, fol. 56r), <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">​ቃሉ፡ ​፹፯</fo:inline> (Ps 67, fol. 58r),
-                                        <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">​ቃሉ፡ ​፸፯</fo:inline> (Ps 68, fol. 60r), <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">​ቃሉ፡ ​፲፩</fo:inline> (Ps 69, fol. 60r).
-                                    </fo:block>
-                  </fo:list-item-body>
-               </fo:list-item>
-               <fo:list-item>
-                  <fo:list-item-label end-indent="label-end()">
-                     <fo:block>3)</fo:block>
-                  </fo:list-item-label>
-                  <fo:list-item-body start-indent="body-start()">
-                     <fo:block>Short titles of the psalms are written in small script in black ink on the upper margin of many folios, e.g.
-                                        <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">​ዘዳ​ዊት፡ ​ሶበ፡ ​ሰደ​ዶ፡ ​አቤ​ሴሎ​ም፡ ​ወል​ዱ፡</fo:inline> on fol. 2r (Ps 3) and
-                                        <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">​ዘዳ​ዊት፡ ​ሶበ፡ ​አበ​ሰ፡ ​በብ​እሲ​ተ፡ ​ኦር​ዮ፡</fo:inline> on fols 3v (Ps 6).
-                                        Other titles are found throughout the manuscript, e.g. on fols 4r, 5v, 8r.
-                                    </fo:block>
-                  </fo:list-item-body>
-               </fo:list-item>
-               <fo:list-item>
-                  <fo:list-item-label end-indent="label-end()">
-                     <fo:block>4)</fo:block>
-                  </fo:list-item-label>
-                  <fo:list-item-body start-indent="body-start()">
-                     <fo:block>A note <fo:inline font-family="Ludolfus">‘Bought in March 1973’</fo:inline> is written in pencil in the upper inner corner of fol. 60v,
-                                        possibly by <fo:inline id="d1e2389PRS5782JuelJen">Bent Juel-Jensen</fo:inline>.
-                                    </fo:block>
-                  </fo:list-item-body>
-               </fo:list-item>
-               <fo:list-item>
-                  <fo:list-item-label end-indent="label-end()">
-                     <fo:block>5)</fo:block>
-                  </fo:list-item-label>
-                  <fo:list-item-body start-indent="body-start()">
-                     <fo:block>A white sticker is glued to the lower margin of fol. 1r.
-                                        The name of <fo:inline id="d1e2400PRS5782JuelJen">Bent Juel-Jensen</fo:inline> is printed on it
-                                        (‘<fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">​ቤን​ት፡ ​ዩው​ል፡ ​የን​ሰን።</fo:inline>’) and the signature ‘MS. Aeth. e. 33’ is written in pencil.
-                                        An additional sticker, with the signature ‘Ms 4’ printed on it, is glued below it.</fo:block>
-                  </fo:list-item-body>
-               </fo:list-item>
-            </fo:list-block>
-         </fo:block>
-         <fo:block space-before="2mm" white-space-collapse="true">
-            <fo:block font-style="italic"
-                      space-after="3mm"
-                      page-break-inside="avoid"
-                      page-break-after="avoid">Binding</fo:block>
-                              The boards are missing. The binding consists of the sewing only.
-                            
-                             Chainstitch sewing on four sewing stations (two pairs); periodic fold pattern; Z-plied threads.
-                             Between each pair of sewing stations there are two lengths of thread.
-                            
-                              The small holes close to the head and tail of the quires presumably are what remains of quire tackets or endbands tiedowns.
-                            
-                              Crimson <fo:inline id="d1e2427">leaf tab markers</fo:inline> for navigating the text are inserted in the outer margins of
-                              fols 16, 24, 36, 45, 52.</fo:block>
-         <fo:block space-before="2mm" white-space-collapse="true">
-            <fo:block font-style="italic"
-                      space-after="3mm"
-                      page-break-inside="avoid"
-                      page-break-after="avoid">Foliation</fo:block>
-            <fo:block>Pencil foliation in the upper right corner carried out by the Bodleian Library in January 2020
-                                    (1–60).</fo:block>
-         </fo:block>
-         <fo:block font-style="italic"
-                   space-after="3mm"
-                   space-before="2mm"
-                   page-break-inside="avoid"
-                   page-break-after="avoid">Quire structure</fo:block>
-         <fo:block>6 quires. I<fo:inline font-size="7pt" vertical-align="text-top">10 (Fols 1r–10v)</fo:inline> – II<fo:inline font-size="7pt" vertical-align="text-top">10 (Fols 11r–20v)</fo:inline> – III<fo:inline font-size="7pt" vertical-align="text-top">10 (Fols 21r–30v)</fo:inline> – IV<fo:inline font-size="7pt" vertical-align="text-top">10 (Fols 31r–40v)</fo:inline> – V<fo:inline font-size="7pt" vertical-align="text-top">10 (Fols 41r–50v)</fo:inline> – VI<fo:inline font-size="7pt" vertical-align="text-top">10 (Fols 51r–60v)</fo:inline>
-         </fo:block>
-         <fo:block space-before="2mm" white-space-collapse="true">
-            <fo:block font-style="italic"
-                      space-after="3mm"
-                      page-break-inside="avoid"
-                      page-break-after="avoid">Layout</fo:block>
-            <fo:list-block provisional-label-separation="1em"
-                           provisional-distance-between-starts="2em">
-               <fo:list-item space-after="3mm">
-                  <fo:list-item-label end-indent="label-end()">
-                     <fo:block>1)</fo:block>
-                  </fo:list-item-label>
-                  <fo:list-item-body start-indent="body-start()">
-                     <fo:block>1
-                                    column (18 written lines)</fo:block>
-                     <fo:block start-indent="10mm" space-before="3mm" space-after="3mm">Data on text area and margin dimensions taken from fol. 1r.The characters per line are 10–23.</fo:block>
-                     <fo:block page-break-after="avoid"
-                               start-indent="10mm"
-                               space-before="3mm"
-                               space-after="3mm">Text area:
-                                            120 × 133 mm (fol. 1r)</fo:block>
-                     <fo:block page-break-after="avoid"
-                               start-indent="10mm"
-                               space-before="3mm"
-                               space-after="3mm">Margins: 
-                                            top: 24 mm, bottom: 40 mm, right: 27 mm, left: 8 mm (fol. 1r).
-                                            </fo:block>
-                  </fo:list-item-body>
-               </fo:list-item>
-            </fo:list-block>
-         </fo:block>
-         <fo:block space-before="2mm">
-            <fo:block page-break-after="avoid" font-style="italic" space-after="3mm">Ruling and pricking</fo:block>
-            <fo:block provisional-label-separation="1em"
-                      provisional-distance-between-starts="2em">
-               <fo:inline>Ruling and pricking are visible. Both primary and ruling pricks are visible. The upper and bottom lines are written above the ruling. Ruling pattern: 1A-1A/0-0/0-0/C.</fo:inline>
-            </fo:block>
-         </fo:block>
-         <fo:block space-before="2mm" white-space-collapse="true">
-            <fo:block font-style="italic"
-                      space-after="3mm"
-                      page-break-inside="avoid"
-                      page-break-after="avoid">Palaeography</fo:block>
-            <fo:table>
-               <fo:table-column column-number="1" column-width="15%"/>
-               <fo:table-column column-number="2" column-width="85%"/>
-               <fo:table-body>
-                  <fo:table-row space-after="2mm">
-                     <fo:table-cell>
-                        <fo:block>
-                           <fo:inline>Hand 1:</fo:inline>
-                        </fo:block>
-                     </fo:table-cell>
-                     <fo:table-cell>
-                        <fo:block hyphenate="true"><!-- {fo:tei2fo($handnote/tei:seg[@type='script'])}{' '}-->Eighteenth century.. 
-                                    Fine and trained hand. Characters are regularly spaced and slightly right-sloping. Vowel orders are clearly distinguished.
-                                    The numeral ፮ has a compressed shape and the open loop.
-                                <fo:block>Ink: Black, red.</fo:block>
-                           <fo:block>Rubrication: 
-                                    Numbers and titles of the psalms; the stichometry, indicated by the word <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">​ቃሉ፡</fo:inline>
-                                    followed by a numeral; elements of the numerals and of the punctuation signs, including text dividers.
-                                </fo:block>
-                           <fo:block>Abbreviations: <fo:list-block provisional-distance-between-starts="6mm"
-                                             provisional-label-separation="6mm"
-                                             start-indent="cm">
-                                 <fo:list-item>
-                                    <fo:list-item-label end-indent="label-end()">
-                                       <fo:block>
-                                          <fo:inline>1)</fo:inline>
-                                       </fo:block>
-                                    </fo:list-item-label>
-                                    <fo:list-item-body start-indent="body-start()">
-                                       <fo:block hyphenate="true">
-                                        ​መ፡ for ​መዝ​ሙር፡ (e.g. fols 18r, 22r, 24v);</fo:block>
-                                    </fo:list-item-body>
-                                 </fo:list-item>
-                                 <fo:list-item>
-                                    <fo:list-item-label end-indent="label-end()">
-                                       <fo:block>
-                                          <fo:inline>2)</fo:inline>
-                                       </fo:block>
-                                    </fo:list-item-label>
-                                    <fo:list-item-body start-indent="body-start()">
-                                       <fo:block hyphenate="true">
-                                        ​ዘ፡ for ​ዘዳ​ዊት፡ (e.g. fols 18r, 22r, 24v);</fo:block>
-                                    </fo:list-item-body>
-                                 </fo:list-item>
-                                 <fo:list-item>
-                                    <fo:list-item-label end-indent="label-end()">
-                                       <fo:block>
-                                          <fo:inline>3)</fo:inline>
-                                       </fo:block>
-                                    </fo:list-item-label>
-                                    <fo:list-item-body start-indent="body-start()">
-                                       <fo:block hyphenate="true">
-                                        ​ፍ፡ or  ​ፍጻ፡ for ​ፍጻ​ሜ፡ (e.g. fols 22v, 51v, 60r).
-                                    </fo:block>
-                                    </fo:list-item-body>
-                                 </fo:list-item>
-                              </fo:list-block>
-                           </fo:block>
-                        </fo:block>
-                     </fo:table-cell>
-                  </fo:table-row>
-               </fo:table-body>
-            </fo:table>
-         </fo:block>
-         <fo:block space-before="2mm" white-space-collapse="true">
-            <fo:block font-style="italic"
-                      space-after="3mm"
-                      page-break-inside="avoid"
-                      page-break-after="avoid">Other details</fo:block>
-            <fo:block>Holes from parchment making are found on fols 49, 52.</fo:block>
-            <fo:block/>
-            <fo:block/>
-         </fo:block>
-         <fo:block space-before="2mm" white-space-collapse="true">
-            <fo:block font-style="italic"
-                      space-after="3mm"
-                      page-break-inside="avoid"
-                      page-break-after="avoid">Condition</fo:block>
-            <fo:block>The condition is deficient.
-                                    The textblock is incomplete: an undetermined number of folios is missing with loss of text from Ps 70 onwards.
-                                    Humidity appears to have slightly damaged the parchment, especially towards the beginning of the manuscript. Water stains are attested in the outer or inner margins of
-                                    many folios, e.g. on fols 1r, 22r, 26v. Wax stains are visible on, e.g. 1r, 31v, 46r.
-                                    The parchment is crumpled on 17. The boards of the binding are missing. The lowermost sewing station is damaged and the sewing is broken.
-                                </fo:block>
-         </fo:block>
-         <fo:block space-before="2mm" white-space-collapse="true">
-            <fo:block font-style="italic"
-                      space-after="3mm"
-                      page-break-inside="avoid"
-                      page-break-after="avoid">History</fo:block>
-            <fo:block>
-               <fo:inline>eighteenth century</fo:inline>
-                            The manuscript can be dated palaeographically to the eighteenth century.
-                        </fo:block>
-            <fo:block>It was bought by <fo:inline id="d1e2446PRS5782JuelJen">Bent Juel-Jensen</fo:inline> in March 1973,
-                            according to Varia note 4. It cannot be excluded that this manuscript is identical to the
-                            ‘nice <fo:inline font-style="italic">Psalter</fo:inline>’ which Juel-Jensen acquired in
-                            <fo:inline id="d1e2456LOC4244Laliba">Lālibalā (town)</fo:inline> during his first
-                            visit to Ethiopia, starting in February 1973, see
-                            Juel-Jensen 1977,  63.</fo:block>
-            <fo:block>The manuscript entered the Bodleian Libraries as part of the
-                            bequest of <fo:inline id="d1e2467PRS5782JuelJen">Bent Juel-Jensen</fo:inline> after his death in 2006.</fo:block>
-         </fo:block>
-         <fo:block space-before="2mm">
-            <fo:block font-style="italic"
-                      space-after="3mm"
-                      page-break-inside="avoid"
-                      page-break-after="avoid">Bibliography</fo:block>Juel-Jensen 1977.</fo:block>
-         <fo:block space-before="2mm"
-                   space-after="3mm"
-                   margin-bottom="16.25pt"
-                   page-break-before="avoid">URL: <fo:basic-link external-destination="https://betamasaheft.eu/BDLaethe36">https://betamasaheft.eu/BDLaethe36</fo:basic-link>
          </fo:block>
          <!--  break  after Catalogue -->
          <fo:block page-break-after="always"/>
@@ -2946,53 +1672,7 @@
                       font-weight="700"
                       margin-top="6.25pt"
                       margin-bottom="6.25pt">Index of Persons</fo:block>,
-                                        <fo:block start-indent="5mm" text-indent="-5mm" margin-bottom="1mm">
-               <fo:block>
-                  <fo:basic-link external-destination="https://betamasaheft.eu/PRS2533Baselyos">
-                     <fo:inline>Bāsǝlyos, Patriarch</fo:inline>
-                  </fo:basic-link>
-               </fo:block>
-               <fo:block start-indent="3mm">PRS2533Baselyos: <fo:basic-link internal-destination="d1e1715PRS2533Baselyos">
-                     <fo:page-number-citation ref-id="d1e1715PRS2533Baselyos"/>
-                  </fo:basic-link>
-               </fo:block>
-            </fo:block>
-            <fo:block start-indent="5mm" text-indent="-5mm" margin-bottom="1mm">
-               <fo:block>
-                  <fo:basic-link external-destination="https://betamasaheft.eu/PRS13688GabraS">
-                     <fo:inline>Gabra Ṣādǝq</fo:inline>
-                  </fo:basic-link>
-               </fo:block>
-               <fo:block start-indent="3mm">PRS13688GabraS: <fo:basic-link internal-destination="d1e1706PRS13688GabraS">
-                     <fo:page-number-citation ref-id="d1e1706PRS13688GabraS"/>
-                  </fo:basic-link>
-               </fo:block>
-            </fo:block>
-            <fo:block start-indent="5mm" text-indent="-5mm" margin-bottom="1mm">
-               <fo:block>
-                  <fo:basic-link external-destination="https://betamasaheft.eu/PRS13690WalattaG">
-                     <fo:inline>Walatta Giyorgis</fo:inline>
-                  </fo:basic-link>
-               </fo:block>
-               <fo:block start-indent="3mm">PRS13690WalattaG: <fo:basic-link internal-destination="d1e1382PRS13690WalattaG">
-                     <fo:page-number-citation ref-id="d1e1382PRS13690WalattaG"/>
-                  </fo:basic-link>
-               </fo:block>
-            </fo:block>
-            <fo:block start-indent="5mm" text-indent="-5mm" margin-bottom="1mm">
-               <fo:block>
-                  <fo:basic-link external-destination="https://betamasaheft.eu/PRS13687WaldaA">
-                     <fo:inline>Walda ʾAmānuʾel</fo:inline>
-                  </fo:basic-link>
-               </fo:block>
-               <fo:block start-indent="3mm">PRS13687WaldaA: <fo:basic-link internal-destination="d1e1483PRS13687WaldaA">
-                     <fo:page-number-citation ref-id="d1e1483PRS13687WaldaA"/>
-                  </fo:basic-link>, <fo:basic-link internal-destination="d1e1709PRS13687WaldaA">
-                     <fo:page-number-citation ref-id="d1e1709PRS13687WaldaA"/>
-                  </fo:basic-link>
-               </fo:block>
-            </fo:block>
-         </fo:block-container>
+                                        </fo:block-container>
          <fo:block-container text-align="justify">
             <fo:block page-break-after="avoid"
                       page-break-before="always"
@@ -3001,19 +1681,7 @@
                       font-weight="700"
                       margin-top="6.25pt"
                       margin-bottom="6.25pt">Index of Places</fo:block>,
-                                        <fo:block start-indent="5mm" text-indent="-5mm" margin-bottom="1mm">
-               <fo:block>
-                  <fo:basic-link external-destination="https://betamasaheft.eu/LOC4898MuherI">
-                     <fo:inline>Muhǝr ʾIyasus, </fo:inline>
-                  </fo:basic-link>
-               </fo:block>
-               <fo:block>LOC4898MuherI:
-                                                            <fo:basic-link internal-destination="d1e1487LOC4898MuherI">
-                     <fo:page-number-citation ref-id="d1e1487LOC4898MuherI"/>
-                  </fo:basic-link>
-               </fo:block>
-            </fo:block>
-         </fo:block-container>
+                                        </fo:block-container>
          <fo:block-container text-align="justify">
             <fo:block page-break-after="avoid"
                       page-break-before="always"
@@ -3024,85 +1692,13 @@
                       margin-bottom="6.25pt">Index of Texts</fo:block>,
                                         <fo:block start-indent="5mm" text-indent="-5mm" margin-bottom="1mm">
                <fo:block>
-                  <fo:basic-link external-destination="LIT1841Malkea">
-                     <fo:inline font-style="italic">Malkǝʾa ʾAmānuʾel</fo:inline>
-                  </fo:basic-link>
-               </fo:block>
-               <fo:block start-indent="5mm">CAe 1841:
-                                                        <fo:basic-link internal-destination="d1e1409LIT1841Malkea">
-                     <fo:page-number-citation ref-id="d1e1409LIT1841Malkea"/>
-                  </fo:basic-link>
-               </fo:block>
-            </fo:block>
-            <fo:block start-indent="5mm" text-indent="-5mm" margin-bottom="1mm">
-               <fo:block>
-                  <fo:basic-link external-destination="LIT2809RepCh93">
-                     <fo:inline font-style="italic">Malkǝʾa beta krǝstiyān</fo:inline>
-                  </fo:basic-link>
-               </fo:block>
-               <fo:block start-indent="5mm">CAe 2809:
-                                                        <fo:basic-link internal-destination="d1e998LIT2809RepCh93">
-                     <fo:page-number-citation ref-id="d1e998LIT2809RepCh93"/>
-                  </fo:basic-link>
-               </fo:block>
-            </fo:block>
-            <fo:block start-indent="5mm" text-indent="-5mm" margin-bottom="1mm">
-               <fo:block>
                   <fo:basic-link external-destination="LIT2835RepCh119">
                      <fo:inline font-style="italic">Malkǝʾa Mikāʾel</fo:inline>
                   </fo:basic-link>
                </fo:block>
                <fo:block start-indent="5mm">CAe 2835:
-                                                        <fo:basic-link internal-destination="d1e259LIT2835RepCh119">
-                     <fo:page-number-citation ref-id="d1e259LIT2835RepCh119"/>
-                  </fo:basic-link>
-               </fo:block>
-            </fo:block>
-            <fo:block start-indent="5mm" text-indent="-5mm" margin-bottom="1mm">
-               <fo:block>
-                  <fo:basic-link external-destination="LIT2934RepCh215">
-                     <fo:inline font-style="italic">Malkǝʾa Rufāʾel</fo:inline>
-                  </fo:basic-link>
-               </fo:block>
-               <fo:block start-indent="5mm">CAe 2934:
-                                                        <fo:basic-link internal-destination="d1e1062LIT2934RepCh215">
-                     <fo:page-number-citation ref-id="d1e1062LIT2934RepCh215"/>
-                  </fo:basic-link>
-               </fo:block>
-            </fo:block>
-            <fo:block start-indent="5mm" text-indent="-5mm" margin-bottom="1mm">
-               <fo:block>
-                  <fo:basic-link external-destination="LIT2000Mazmur">
-                     <fo:inline font-style="italic">Mazmura Dāwit</fo:inline>
-                  </fo:basic-link>
-               </fo:block>
-               <fo:block start-indent="5mm">CAe 2000:
-                                                        <fo:basic-link internal-destination="d1e1961LIT2000Mazmur">
-                     <fo:page-number-citation ref-id="d1e1961LIT2000Mazmur"/>
-                  </fo:basic-link>
-               </fo:block>
-            </fo:block>
-            <fo:block start-indent="5mm" text-indent="-5mm" margin-bottom="1mm">
-               <fo:block>
-                  <fo:basic-link external-destination="LIT4009Naahab">
-                     <fo:inline font-style="italic">Naʿa ḫabeya Dāwit nǝguśa ʾƎsrāʾel</fo:inline>
-                  </fo:basic-link>
-               </fo:block>
-               <fo:block start-indent="5mm">CAe 4009:
-                                                        <fo:basic-link internal-destination="d1e2272LIT4009Naahab">
-                     <fo:page-number-citation ref-id="d1e2272LIT4009Naahab"/>
-                  </fo:basic-link>
-               </fo:block>
-            </fo:block>
-            <fo:block start-indent="5mm" text-indent="-5mm" margin-bottom="1mm">
-               <fo:block>
-                  <fo:basic-link external-destination="LIT2248salota">
-                     <fo:inline font-style="italic">Ṣalota ʾakkʷatet za-Bāsǝlyos</fo:inline>
-                  </fo:basic-link>
-               </fo:block>
-               <fo:block start-indent="5mm">CAe 2248:
-                                                        <fo:basic-link internal-destination="d1e1131LIT2248salota">
-                     <fo:page-number-citation ref-id="d1e1131LIT2248salota"/>
+                                                        <fo:basic-link internal-destination="d1e264LIT2835RepCh119">
+                     <fo:page-number-citation ref-id="d1e264LIT2835RepCh119"/>
                   </fo:basic-link>
                </fo:block>
             </fo:block>
@@ -3126,8 +1722,6 @@
                       margin-bottom="6.25pt">Index of Keywords</fo:block>,
                                         <fo:block start-indent="5mm" text-indent="-5mm" margin-bottom="1mm">
                <fo:inline>Leaf string marker</fo:inline>: <localPrefix xmlns="local.print"/>BDLaethg28</fo:block>
-            <fo:block start-indent="5mm" text-indent="-5mm" margin-bottom="1mm">
-               <fo:inline>Leaf tab marker</fo:inline>: <localPrefix xmlns="local.print"/>BDLaethe36</fo:block>
          </fo:block-container>
          <fo:block-container text-align="justify">
             <fo:block page-break-after="avoid"
@@ -3138,11 +1732,12 @@
                       margin-top="6.25pt"
                       margin-bottom="6.25pt">Index of Languages</fo:block>,
                                         <fo:block start-indent="5mm" text-indent="-5mm" margin-bottom="1mm">
-               <fo:inline>Amharic</fo:inline>: <localPrefix xmlns="local.print"/> ,  BDLaethf26</fo:block>
+               <fo:inline>Amharic</fo:inline>: <localPrefix xmlns="local.print"/>
+            </fo:block>
             <fo:block start-indent="5mm" text-indent="-5mm" margin-bottom="1mm">
-               <fo:inline>English</fo:inline>: <localPrefix xmlns="local.print"/> ,  BDLaethe36 ,  BDLaethf26 ,  BDLaethg28</fo:block>
+               <fo:inline>English</fo:inline>: <localPrefix xmlns="local.print"/> ,  BDLaethg28</fo:block>
             <fo:block start-indent="5mm" text-indent="-5mm" margin-bottom="1mm">
-               <fo:inline>Gǝʿǝz</fo:inline>: <localPrefix xmlns="local.print"/> ,  BDLaethe36 ,  BDLaethf26 ,  BDLaethg28</fo:block>
+               <fo:inline>Gǝʿǝz</fo:inline>: <localPrefix xmlns="local.print"/> ,  BDLaethg28</fo:block>
          </fo:block-container>
       </fo:flow>
    </fo:page-sequence>
@@ -3295,7 +1890,7 @@
                    text-align="center"
                    display-align="center">Plates</fo:block>
          <fo:block hyphenate="true">
-            <fo:block hyphenate="true" page-break-after="avoid" id="d1e137">Plates</fo:block>
+            <fo:block hyphenate="true" page-break-after="avoid" id="d1e142">Plates</fo:block>
             <fo:table margin-bottom="5mm"
                       margin-top="5mm"
                       inline-progression-dimension="auto"
@@ -3316,7 +1911,7 @@
                   <fo:table-row margin-bottom="3mm">
                      <fo:table-cell margin-right="2mm">
                         <fo:block>
-                           <fo:block id="d1e151">
+                           <fo:block id="d1e156">
                               <fo:block-container height="85mm">
                                  <fo:block hyphenate="true"
                                            text-align="center"
@@ -3344,7 +1939,7 @@
                      </fo:table-cell>
                      <fo:table-cell margin-right="2mm">
                         <fo:block>
-                           <fo:block id="d1e160">
+                           <fo:block id="d1e165">
                               <fo:block-container height="85mm">
                                  <fo:block hyphenate="true"
                                            text-align="center"
@@ -3373,7 +1968,7 @@
                   </fo:table-row>
                </fo:table-body>
             </fo:table>
-            <fo:block id="d1e171">
+            <fo:block id="d1e176">
                <fo:block-container height="85mm">
                   <fo:block hyphenate="true"
                             text-align="center"

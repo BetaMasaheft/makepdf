@@ -938,7 +938,6 @@ if it does not fit to the page set the width attribute in the source file, as th
                 ()
             return
                 <fo:list-block
-                    provisional-distance-between-starts="6mm"
                     provisional-label-separation="6mm"
                 >
                     {attribute start-indent {((0.43 * (1 + count($node/ancestor::tei:list))) + $par) || "cm"}}
@@ -987,7 +986,6 @@ if it does not fit to the page set the width attribute in the source file, as th
                     }
                 </fo:block>
             </fo:list-item-label>
-            <fo:list-item-body
                 start-indent="body-start()">
                 <fo:block
                     hyphenate="true">{
@@ -2121,7 +2119,15 @@ declare function fo:titlepage() {
                 font-family="Ludolfus"
                 font-weight="700"
                 text-align="center"
-                display-align="center">{string-join($local:catalogue//tei:titleStmt/tei:author, ', ')}</fo:block>
+                 display-align="center">{string-join($local:catalogue//tei:titleStmt/tei:author, ', ')}</fo:block>,
+            <fo:block
+                font-size="12pt"
+              space-before="25.2pt"
+                space-after="12.24pt"
+                font-family="Ludolfus"
+                font-weight="700"
+                text-align="center"
+              display-align="center">{string($local:catalogue//tei:titleStmt/tei:respStmt/tei:resp) || ' ' || string-join($local:catalogue//tei:titleStmt/tei:respStmt/tei:name, ' and ')}</fo:block>
             
             <fo:block
                 text-align="center"
@@ -3234,10 +3240,10 @@ declare function fo:margins($part) {
 
 declare function fo:weight($part, $lang){
 if ($part//tei:measure[@type = 'weight']) then
-                ' (weight: ' ||
-            string($part//tei:measure[@type = 'weight']/node()) || string($part//tei:measure[@type = 'weight']/@unit) || ')'
-        else
-            ()
+             ', ' ||
+         string($part//tei:measure[@type = 'weight']/node()) || string($part//tei:measure[@type = 'weight']/@unit)
+     else
+         ()
 };
 
 declare function fo:origDate($part, $lang) {
@@ -3359,7 +3365,7 @@ declare function fo:intro($part, $lang) {
         else
             ()
         return
-            $material || $form || $dimensions || $folios || $blank|| $quires || $date || '.'
+            $material || $form || ', ' || $dimensions || $folios || $blank|| $quires || $date || '.'
         )
 };
 
