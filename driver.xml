@@ -23,13 +23,13 @@
       <fileDesc>
          <titleStmt>
             <title>The Ethiopic Manuscripts of the Bodleian Library</title>
+            <author>Dorothea Reule</author>
+            <author>Massimo Villa</author>
             <author>Eliana Dal Sasso</author>
             <author>Jacopo Gnisci</author>
             <author>Jonas Karlsson</author>
-            <author>Dorothea Reule</author>
-            <author>Massimo Villa</author>
-            <!--<contributor>Susanne Hummel</contributor>
-            <contributor>Solomon Gebreyes Beyene</contributor>-->
+            <contributor>Susanne Hummel</contributor>
+            <contributor>Solomon Gebreyes Beyene</contributor>
 <!--            more authors, editors, contributors can be added here-->
          </titleStmt>
          <publicationStmt>
@@ -196,7 +196,7 @@
       </xi:fallback>
    </xi:include>
    
-   <xi:include 
+ <!--  <xi:include 
       xmlns:xi="http://www.w3.org/2001/XInclude" 
       href="C:\Users\theam\Desktop\BetMas\Manuscripts\OxfordBodleian\Juel-Jensen\BDLaethf30.xml">
       <xi:fallback>
@@ -698,6 +698,6 @@
       <xi:fallback>
          <p>Bodleian Aeth. f. 35</p>
       </xi:fallback>
-   </xi:include>
+   </xi:include>-->
    
 </teiCorpus>
