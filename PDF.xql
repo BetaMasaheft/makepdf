@@ -1471,52 +1471,61 @@ case element(tei:notatedMusic)
 
 case element(tei:msItem)
     return
-        (<fo:block
-            hyphenate="true"
-            font-family="Ludolfus"
-            space-after="3mm">
+        (<fo:list-block
+            space-after="3mm"
+            provisional-distance-between-starts="10mm">
             {
                 attribute id {string(root($node/tei:title[@ref])/tei:TEI/@xml:id) || generate-id($node/tei:title[@ref]) || string($node/tei:title/@ref)
                 }
             }
-            <fo:inline>
-                {
-                    let $number := if ($node/parent::tei:msItem)
-                    then
-                        (let $parents := for $msItem in $node/ancestor::tei:msItem
-                        return
-                            if ($msItem/parent::tei:msItem) then
-                                count($msItem/preceding-sibling::tei:msItem) + 1
+            <fo:list-item>
+                <fo:list-item-label end-indent="label-end()">
+                    <fo:block
+                        hyphenate="true"
+                        font-family="Ludolfus">
+                        {
+                            let $number := if ($node/parent::tei:msItem)
+                            then
+                                (let $parents := for $msItem in $node/ancestor::tei:msItem
+                                return
+                                    if ($msItem/parent::tei:msItem) then
+                                        count($msItem/preceding-sibling::tei:msItem) + 1
+                                    else
+                                        local:n2roman(count($msItem/preceding-sibling::tei:msItem) + 1)
+                                return
+                                    string-join($parents, '-') || '-' ||
+                                    (count($node/preceding-sibling::tei:msItem) + 1)
+                                )
                             else
-                                local:n2roman(count($msItem/preceding-sibling::tei:msItem) + 1)
-                        return
-                            string-join($parents, '-') || '-' ||
-                            (count($node/preceding-sibling::tei:msItem) + 1)
-                        )
-                    else
-                        (:                    first order msItem:)
-                        local:n2roman((count($node/preceding-sibling::tei:msItem) + 1))
-                    return
-                        $number || ') '
-                }
-                
-                {
-                    if ($node/tei:locus) then
-                        replace(concat(string-join(fo:tei2fo($node/tei:locus)), ': '), '(\S)(Fol.)', '$1, ')
-                    else
-                        ()
-                }{
-                    <fo:inline
-                        xml:lang="en"
-                        hyphenate="true">{if ($node/tei:title/@ref) then
-    fo:ContentsTitle($node/tei:title)
- else
-    fo:tei2fo($node/tei:title/node())}</fo:inline>
-                }</fo:inline>
+                                (:                    first order msItem:)
+                                local:n2roman((count($node/preceding-sibling::tei:msItem) + 1))
+                            return
+                                $number || ') '
+                        }
+                    </fo:block>
+                </fo:list-item-label>
+                <fo:list-item-body start-indent="body-start()">
+                    <fo:block
+                        hyphenate="true"
+                        font-family="Ludolfus">
+                        {
+                            if ($node/tei:locus) then
+                                replace(concat(string-join(fo:tei2fo($node/tei:locus)), ': '), '(\S)(Fol.)', '$1, ')
+                            else
+                                ()
+                        }{
+                            <fo:inline
+                                xml:lang="en"
+                                hyphenate="true">{if ($node/tei:title/@ref) then
+        fo:ContentsTitle($node/tei:title)
+     else
+        fo:tei2fo($node/tei:title/node())}</fo:inline>
+                        }
+                    </fo:block>
             {
                 if ($node/tei:note) then
                     <fo:block
-                        start-indent="10mm">
+                        start-indent="0mm">
                         {
                             for $i in $node/tei:note
                             return
@@ -1574,8 +1583,10 @@ case element(tei:msItem)
                         }</fo:block>
                 else
                     ()
-            }            
-        </fo:block>,
+            }
+        </fo:list-item-body>
+                </fo:list-item>
+        </fo:list-block>,
         for $m in $node/tei:msItem
             order by count($m/preceding-sibling::tei:msItem)
         return
