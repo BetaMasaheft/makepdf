@@ -144,13 +144,13 @@
       You can have as many as you want, here there is one simple example
    -->
    
-<!--<xi:include 
+<xi:include 
       xmlns:xi="http://www.w3.org/2001/XInclude" 
       href="C:\Users\theam\Desktop\BetMas\Manuscripts\OxfordBodleian\Juel-Jensen\ExampleSimple.xml">
       <xi:fallback>
          <p>ExampleSimple</p>
       </xi:fallback>
-   </xi:include>-->
+   </xi:include>
    <!--   
    <xi:include 
       xmlns:xi="http://www.w3.org/2001/XInclude" 
@@ -173,7 +173,7 @@
    </xi:include>-->
    
     
-   <xi:include 
+<!--   <xi:include 
       xmlns:xi="http://www.w3.org/2001/XInclude" 
       href="C:\Users\theam\Desktop\BetMas\Manuscripts\OxfordBodleian\Juel-Jensen\BDLaethg28.xml">
       <xi:fallback>
@@ -196,16 +196,16 @@
       <xi:fallback>
          <p>Bodleian Aeth. e. 36</p>
       </xi:fallback>
-   </xi:include>
+   </xi:include>-->
    
 
-<xi:include 
+<!--<xi:include 
       xmlns:xi="http://www.w3.org/2001/XInclude" 
       href="C:\Users\theam\Desktop\BetMas\Manuscripts\OxfordBodleian\Juel-Jensen\BDLaethf30.xml">
       <xi:fallback>
          <p>Bodleian Aeth. f. 30</p>
       </xi:fallback>
-   </xi:include>
+   </xi:include>-->
    
    <!-- 
    <xi:include 

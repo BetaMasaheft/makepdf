@@ -1508,7 +1508,10 @@ case element(tei:msItem)
                 }{
                     <fo:inline
                         xml:lang="en"
-                        hyphenate="true">{fo:ContentsTitle($node/tei:title)}</fo:inline>
+                        hyphenate="true">{if ($node/tei:title/@ref) then
+    fo:ContentsTitle($node/tei:title)
+ else
+    fo:tei2fo($node/tei:title/node())}</fo:inline>
                 }</fo:inline>
             {
                 if ($node/tei:note) then
