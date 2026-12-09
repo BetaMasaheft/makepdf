@@ -1,10 +1,4 @@
 xquery version "3.1";
-(:~
- : This module based on the one provided in the shakespare example app
- : produces a xslfo temporary object and passes it to FOP to produce a PDF
- : @author Pietro Liuzzo 
- :)
-
 
 declare namespace http = "http://expath.org/ns/http-client";
 declare namespace fo = "http://www.w3.org/1999/XSL/Format";
@@ -18,6 +12,15 @@ declare namespace d = "betmas.domlib";
 
 declare variable $local:BMappUrl := 'https://betamasaheft.eu/';
 declare variable $local:settings := doc('settings.xml')/s:settings;
+declare variable $local:mode :=
+    if (normalize-space($local:settings/s:mode) != '') then
+        lower-case(normalize-space($local:settings/s:mode))
+    else
+        'catalogue';
+
+declare function fo:is-edition-mode() as xs:boolean {
+    $local:mode = ('edition', 'editions', 'text-edition')
+};
 declare variable $local:catalogue := doc('driver.xml')/tei:teiCorpus;
 declare variable $local:bibliography := doc('data/bibliography.xml');
 declare variable $local:entries := $local:catalogue//tei:TEI;
@@ -32,7 +35,8 @@ declare variable $local:zstyle := if ($local:settings/s:zstyle/text()) then
 else
     'hiob-ludolf-centre-for-ethiopian-studies';
 declare variable $local:bibtype := $local:settings/s:bibSettings/s:bibliographygeneration/text();
-
+declare variable $fo:appBetweenStarts   := '12pt';
+declare variable $fo:appLabelSeparation := '3pt';
 (:the basis of transformation is a series of strings for components:)
 declare variable $local:values as element(value)+ := (
 <value
@@ -614,6 +618,28 @@ declare function fo:tei2foSinRef($nodes as node()*) {
     case element(tei:title)
         return
             fo:tei2foSinRef($node/node())
+            
+            
+case element(tei:app)
+    return fo:appInline($node)
+
+case element(tei:lg)
+    return fo:lg($node)
+
+case element(tei:l)
+    return fo:l($node)
+
+case element(tei:div)
+    return
+        if ($node[@type = 'edition']) then
+            fo:edition($node)
+        else
+            <fo:block hyphenate="true">{
+                if ($node/@xml:id) then
+                    attribute id {string(root($node)/tei:TEI/@xml:id) || '#' || string($node/@xml:id)}
+                else
+                    ()
+            }{fo:tei2fo($node/node())}</fo:block>            
     case element()
         return
             fo:tei2fo($node/node())
@@ -1006,6 +1032,7 @@ case element(tei:witness)
     return
         
         <fo:block
+        id="{if ($node/@xml:id) then string(root($node)/tei:TEI/@xml:id) || generate-id($node) || 'wit' else ()}"
             margin-bottom="2mm">{
                 if ($node/@xml:id) then
                     <fo:inline
@@ -2395,48 +2422,71 @@ declare function fo:table-of-contents() {
                                                 ref-id="introduction"/>
                                         </fo:basic-link>
                                     </fo:block>
-                            case 'catalogue'
-                                return
-                                    (<fo:block
-                                        text-align-last="justify"
-                                        space-after="1pt"
-                                        font-size="10.5pt"
-                                        font-family="Ludolfus"
-                                        margin-bottom="0.5cm">
-                                        <fo:inline>Catalogue</fo:inline>
-                                        <fo:leader
-                                            leader-pattern="dots"/>
-                                    
-                                    </fo:block>
-                                    ,
-                                    for $r in $local:entries
-                                    let $msID := string($r/@xml:id)
-                                    let $signature := $r//tei:msDesc/tei:msIdentifier/tei:idno[not(@xml:lang)]
-                                    let $msmainid := number(substring-after(normalize-space($signature/text()), $local:prefix))
-                                    let $pointer := if ($r/@xml:id) then
-                                        string($r/@xml:id)
-                                    else
-                                        $r//tei:idno[@type = 'filename']/text()
-                                        order by $msmainid
-                                    return
-                                        <fo:block
-                                            text-align-last="justify"
-                                            space-after="1pt"
-                                            font-size="10.5pt"
-                                            margin-left="1cm"
-                                            font-family="Ludolfus">
-                                            <fo:inline
-                                                font-weight="800">{$signature/text()}</fo:inline>
-                                            <fo:leader
-                                                leader-pattern="dots"/>
-                                            <fo:basic-link
-                                                internal-destination="{$pointer}">
-                                                <fo:page-number-citation
-                                                    ref-id="{$pointer}"/>
-                                            </fo:basic-link>
-                                        
-                                        </fo:block>
-                                    )
+case 'catalogue'
+    return
+        if (fo:is-edition-mode()) then (
+            <fo:block
+                text-align-last="justify"
+                space-after="1pt"
+                font-size="10.5pt"
+                font-family="Ludolfus"
+                margin-bottom="0.5cm">
+                <fo:inline>Editions</fo:inline>
+                <fo:leader leader-pattern="dots"/>
+            </fo:block>,
+            let $editionWorks := $local:entries[
+                @type = 'work' or tei:text/tei:body/tei:div[@type = 'edition']
+            ]
+            for $w in $editionWorks
+            let $wid := if ($w/@xml:id) then string($w/@xml:id) else generate-id($w)
+            let $wtitle := ($w/tei:teiHeader/tei:fileDesc/tei:titleStmt/tei:title[1], $w//tei:titleStmt/tei:title[1])[1]
+            let $wlabel := if ($wtitle) then normalize-space(string-join(fo:tei2fo($wtitle), '')) else $wid
+                order by fo:sortingkey($wlabel)
+            return
+                <fo:block
+                    text-align-last="justify"
+                    space-after="1pt"
+                    margin-left="1cm"
+                    font-size="10.5pt"
+                    font-family="Ludolfus">
+                    <fo:inline font-weight="800">{$wlabel}</fo:inline>
+                    <fo:leader leader-pattern="dots"/>
+                    <fo:basic-link internal-destination="{$wid}">
+                        <fo:page-number-citation ref-id="{$wid}"/>
+                    </fo:basic-link>
+                </fo:block>
+        ) else (
+            <fo:block
+                text-align-last="justify"
+                space-after="1pt"
+                font-size="10.5pt"
+                font-family="Ludolfus"
+                margin-bottom="0.5cm">
+                <fo:inline>Catalogue</fo:inline>
+                <fo:leader leader-pattern="dots"/>
+            </fo:block>,
+            for $r in $local:entries[tei:teiHeader//tei:msDesc]
+            let $signature := $r//tei:msDesc/tei:msIdentifier/tei:idno[not(@xml:lang)]
+            let $msmainid := number(substring-after(normalize-space($signature/text()), $local:prefix))
+            let $pointer := if ($r/@xml:id) then
+                string($r/@xml:id)
+            else
+                $r//tei:idno[@type = 'filename']/text()
+                order by $msmainid
+            return
+                <fo:block
+                    text-align-last="justify"
+                    space-after="1pt"
+                    margin-left="1cm"
+                    font-size="10.5pt"
+                    font-family="Ludolfus">
+                    <fo:inline font-weight="800">{$signature/text()}</fo:inline>
+                    <fo:leader leader-pattern="dots"/>
+                    <fo:basic-link internal-destination="{$pointer}">
+                        <fo:page-number-citation ref-id="{$pointer}"/>
+                    </fo:basic-link>
+                </fo:block>
+        )
                             case 'indexes'
                                 return
                                     (
@@ -4123,25 +4173,592 @@ declare function fo:msheader($msId) {
     </fo:block>
 };
 
+(:~
+ : EDITION FUNCTIONS ADDED
+ :)
+ 
+(:~
+ : Helper: render witness list for a critical edition work if present
+ :)
+declare function fo:editionWitnesses($work as element(tei:TEI)) as item()* {
+    let $wits := $work//tei:sourceDesc//tei:listWit/tei:witness
+    return
+        if (exists($wits)) then
+            <fo:block space-before="2mm" space-after="3mm" font-size="9.5pt">
+                <fo:inline font-weight="bold">Witnesses: </fo:inline>
+                {
+                    for $w at $pos in $wits
+                    let $siglum := string($w/@xml:id)
+                    let $label := if (normalize-space(string-join($w//text())) != '') then
+                        string-join($w//text(), ' ')
+                    else if ($w/@corresp) then
+                        fo:printTitleID(string($w/@corresp))
+                    else
+                        $siglum
+                    return (
+                        <fo:inline font-weight="bold">{$siglum}</fo:inline>,
+                        if ($label != '' and $label != $siglum) then
+                            (' (' || $label || ')')
+                        else
+                            (),
+                        if ($pos < count($wits)) then '; ' else ()
+                    )
+                }
+            </fo:block>
+        else
+            ()
+};
+
+(:~
+ : Build deterministic pointer IDs matching viewItem:app / viewItem:applisting
+ :)
+declare function fo:appScopePrefix($node as element(tei:app)) as xs:string {
+    let $tp := $node/ancestor::tei:div[@type = 'textpart'][1]
+    let $scope := if ($tp/@n) then string($tp/@n)
+                  else if ($tp/@xml:id) then string($tp/@xml:id)
+                  else string(root($node)/tei:TEI/@xml:id)
+    return $scope || '_' || generate-id($node)
+};
+
+(:~
+ : Inline <tei:app> in edition text: prints lemma + superscript appNote link
+ :)
+declare function fo:appInline($node as element(tei:app)) as item()* {
+    if ($node/parent::tei:lem) then
+        fo:tei2fo($node/node())
+    else
+        let $prefix    := fo:appScopePrefix($node)
+        let $noteId    := $prefix || 'appNote'
+        let $pointerId := $prefix || 'appPointer'
+        let $scopeApps := $node/ancestor::tei:div[@type = 'textpart'][1]//tei:app[not(parent::tei:lem)]
+        let $appNum    := if (exists($scopeApps)) then
+                            index-of($scopeApps, $node)
+                          else
+                            count($node/preceding::tei:app[not(parent::tei:lem)]) + 1
+        let $lem       := $node/tei:lem
+        let $has-lem   := normalize-space(string-join($lem//text())) != ''
+        return (
+            if ($has-lem) then
+                <fo:inline>
+                    {if ($lem/@xml:lang) then fo:lang(string($lem/@xml:lang)) else ()}
+                    {fo:tei2fo($lem/node())}
+                </fo:inline>
+            else
+                (),
+            <fo:footnote>
+                <fo:inline id="{$noteId}" font-size="6.5pt" vertical-align="super">
+                    <fo:basic-link internal-destination="{$pointerId}">{$appNum}</fo:basic-link>
+                </fo:inline>
+                <fo:footnote-body role="apparatus" text-align="left" text-indent="0">
+                    <fo:block id="{$pointerId}" font-size="8pt" line-height="10.5pt" space-before="0.6mm" space-after="0.6mm" hyphenate="true">
+                        <fo:basic-link internal-destination="{$noteId}">
+                            <fo:inline font-weight="bold" vertical-align="super" font-size="6.5pt">{$appNum}</fo:inline>
+                        </fo:basic-link>
+                        {' '}
+                        {
+                            if ($has-lem) then (
+                                <fo:inline>
+                                    {if ($lem/@xml:lang) then fo:lang(string($lem/@xml:lang)) else ()}
+                                    {fo:tei2fo($lem/node())}
+                                </fo:inline>,
+                                if (exists(fo:appWitIds($lem))) then
+                                    (' ', <fo:inline font-weight="bold">{fo:appWits($lem)}</fo:inline>)
+                                else
+                                    ()
+                            ) else
+                                <fo:inline font-style="italic">add.</fo:inline>
+                        }
+                        <fo:inline font-weight="bold">] </fo:inline>
+                        {
+                            for $r at $pos in $node/tei:rdg
+                            return (
+                                fo:appRdg($r),
+                                if ($pos < count($node/tei:rdg) or exists($node/tei:note)) then
+                                    ' | '
+                                else
+                                    ()
+                            )
+                        }
+                        {
+                            for $n at $npos in $node/tei:note
+                            return (
+                                fo:tei2fo($n/node()),
+                                if ($npos < count($node/tei:note)) then ' | ' else ()
+                            )
+                        }
+                    </fo:block>
+                </fo:footnote-body>
+            </fo:footnote>
+        )
+};
+
+(:~
+ : Single apparatus box containing all <tei:app> entries in $scope
+ :)
+declare function fo:editionApparatusBox($scope as element()) as element(fo:block)? {
+    let $apps := $scope//tei:app[not(parent::tei:lem)]
+    return
+        if (exists($apps)) then
+            <fo:block
+                space-before="3mm"
+                space-after="4mm"
+                padding="2mm"
+                border="0.5pt solid #555555"
+                font-size="8pt"
+                line-height="10.5pt"
+                keep-together.within-page="auto">
+                <fo:block
+                    font-weight="bold"
+                    font-size="8.5pt"
+                    space-after="1.5mm"
+                    keep-with-next.within-page="always">
+                    Critical Apparatus
+                </fo:block>
+                {
+                    for $app at $idx in $apps
+                    let $prefix    := fo:appScopePrefix($app)
+                    let $noteId    := $prefix || 'appNote'
+                    let $pointerId := $prefix || 'appPointer'
+                    let $lem       := $app/tei:lem
+                    let $has-lem   := normalize-space(string-join($lem//text())) != ''
+                    return
+                        <fo:block id="{$pointerId}" space-before="0.8mm" space-after="0.8mm" hyphenate="true">
+                            <fo:basic-link internal-destination="{$noteId}">
+                                <fo:inline font-weight="bold" vertical-align="super" font-size="6.5pt">{$idx}</fo:inline>
+                            </fo:basic-link>
+                            {' '}
+                            {
+                                if ($has-lem) then (
+                                    <fo:inline>
+                                        {if ($lem/@xml:lang) then fo:lang(string($lem/@xml:lang)) else ()}
+                                        {fo:tei2fo($lem/node())}
+                                    </fo:inline>,
+                                    if (exists(fo:appWitIds($lem))) then
+                                        (' ', <fo:inline font-weight="bold">{fo:appWits($lem)}</fo:inline>)
+                                    else
+                                        ()
+                                ) else
+                                    <fo:inline font-style="italic">add.</fo:inline>
+                            }
+                            <fo:inline font-weight="bold">] </fo:inline>
+                            {
+                                for $r at $pos in $app/tei:rdg
+                                return (
+                                    fo:appRdg($r),
+                                    if ($pos < count($app/tei:rdg) or exists($app/tei:note)) then
+                                        ' | '
+                                    else
+                                        ()
+                                )
+                            }
+                            {
+                                for $n at $npos in $app/tei:note
+                                return (
+                                    fo:tei2fo($n/node()),
+                                    if ($npos < count($app/tei:note)) then ' | ' else ()
+                                )
+                            }
+                        </fo:block>
+                }
+            </fo:block>
+        else
+            ()
+};
+
+(:~
+ : Separate section for non-apparatus <tei:note> elements inside an edition
+ :)
+declare function fo:editionNotesSection($scope as element()) as element(fo:block)? {
+    let $notes := $scope//tei:note[not(ancestor::tei:app)]
+    return
+        if (exists($notes)) then
+            <fo:block
+                space-before="3mm"
+                space-after="4mm"
+                padding-top="2mm"
+                border-top="0.5pt solid #888888"
+                font-size="9pt"
+                line-height="11pt">
+                <fo:block
+                    font-weight="bold"
+                    font-style="italic"
+                    space-after="1.5mm"
+                    keep-with-next.within-page="always">
+                    Notes
+                </fo:block>
+                {
+                    for $n at $i in $notes
+                    let $nid := string(root($n)/tei:TEI/@xml:id) || '_ednote_' || generate-id($n)
+                    return
+                        <fo:block id="{$nid}" space-before="1mm" space-after="1mm" hyphenate="true">
+                            <fo:inline font-weight="bold">{$i || '. '}</fo:inline>
+                            {fo:tei2fo($n/node())}
+                        </fo:block>
+                }
+            </fo:block>
+        else
+            ()
+};
+
+(:~
+ : Render critical edition works (<TEI type="work"> or containing tei:div[@type="edition"])
+ :)
+declare function fo:editions() as element(fo:page-sequence)* {
+    let $editionWorks := $local:entries[
+        @type = 'work' or tei:text/tei:body/tei:div[@type = 'edition']
+    ]
+    for $r in $editionWorks
+    let $workId := if ($r/@xml:id) then string($r/@xml:id) else generate-id($r)
+    let $titleEl := ($r/tei:teiHeader/tei:fileDesc/tei:titleStmt/tei:title[1], $r//tei:titleStmt/tei:title[1])[1]
+    let $headerTitle := if ($titleEl) then
+        normalize-space(string-join(fo:tei2fo($titleEl), ''))
+    else
+        $workId
+    let $tl := fo:authorheader($r/ancestor::tei:teiCorpus/tei:teiHeader//tei:titleStmt/tei:author)
+    return
+        <fo:page-sequence
+            initial-page-number="auto-odd"
+            master-reference="Aethiopica-master">
+            {fo:static($headerTitle, $tl)}
+            <fo:flow
+                flow-name="xsl-region-body"
+                font-size="10.5pt"
+                line-height="12.5pt"
+                font-family="Ludolfus"
+                text-align="justify"
+                hyphenate="true">
+                <!-- Work Title & Metadata -->
+                <fo:block
+                    id="{$workId}"
+                    font-size="12pt"
+                    font-weight="700"
+                    text-align="center"
+                    space-before="25.2pt"
+                    space-after="12.24pt"
+                    keep-with-next.within-page="always">
+                    {if ($titleEl) then fo:tei2fo($titleEl) else $workId}
+                </fo:block>
+
+                {fo:editionWitnesses($r)}
+
+                <!-- Edition / Body content -->
+                {
+                    let $body := $r/tei:text/tei:body
+                    return
+                        if ($body) then
+                            fo:tei2fo($body/node()[not(self::tei:div[@type = 'bibliography'])])
+                        else
+                            fo:tei2fo($r//tei:div[@type = 'edition'])
+                }
+
+                <!-- Bibliography at the end of the edition -->
+                {
+                    if ($r//tei:bibl/tei:ptr/@target) then
+                        fo:bibliography($r)
+                    else
+                        ()
+                }
+
+                {fo:URL($workId)}
+
+                <fo:block page-break-after="always"/>
+            </fo:flow>
+        </fo:page-sequence>
+};
+
+
+(:~
+ : Helper: tokenize @wit references (e.g. "#A #T") into trimmed xml:id strings
+ :)
+declare function fo:appWitIds($node as element()) as xs:string* {
+    for $w in tokenize(normalize-space(string($node/@wit)), '\s+')[. != '']
+    return
+        if (starts-with($w, '#')) then substring-after($w, '#') else $w
+};
+
+(:~
+ : Format witness sigla for a <lem> or <rdg>, optionally linking to tei:witness
+ :)
+declare function fo:appWits($node as element()) as item()* {
+    let $listWit := $node/ancestor::tei:TEI//tei:listWit
+    let $wits := fo:appWitIds($node)
+    for $id at $pos in $wits
+    let $witEl := ($listWit//tei:witness[@xml:id = $id])[1]
+    let $targetId := if ($witEl) then
+        string(root($witEl)/tei:TEI/@xml:id) || generate-id($witEl) || 'wit'
+    else
+        ()
+    return (
+        if ($targetId) then
+            <fo:basic-link internal-destination="{$targetId}">
+                <fo:inline font-weight="bold">{$id}</fo:inline>
+            </fo:basic-link>
+        else
+            <fo:inline font-weight="bold">{$id}</fo:inline>,
+        if ($node/@resp) then
+            <fo:inline font-size="7pt" font-style="italic">{' (' || string($node/@resp) || ')'}</fo:inline>
+        else
+            (),
+        if ($pos < count($wits)) then ' ' else ()
+    )
+};
+
+(:~
+ : Format a single <rdg> inside the apparatus
+ :)
+declare function fo:appRdg($rdg as element(tei:rdg)) as item()* {
+    let $has-rdg-text := normalize-space(string-join($rdg//text())) != ''
+    let $has-lem-text := normalize-space(string-join($rdg/../tei:lem//text())) != ''
+    let $wits := fo:appWits($rdg)
+    return (
+        if (exists($wits)) then
+            <fo:inline font-weight="bold">{$wits}</fo:inline>
+        else
+            (),
+        if ($rdg/@xml:lang) then
+            (' cfr. ' || string($rdg/@xml:lang))
+        else
+            (),
+        if ($has-rdg-text) then (
+            ' ',
+            <fo:inline>
+                {if ($rdg/@xml:lang) then fo:lang(string($rdg/@xml:lang)) else ()}
+                {fo:tei2fo($rdg/node())}
+            </fo:inline>
+        ) else if ($has-lem-text) then (
+            ' ',
+            <fo:inline font-style="italic">om.</fo:inline>
+        ) else (
+            ' ',
+            <fo:inline font-style="italic">add.</fo:inline>
+        )
+    )
+};
+
+(:~
+ : Format the lemma part of an apparatus entry: [lemma] [wits] ]
+ :)
+declare function fo:appLemmaEntry($app as element(tei:app), $appNum as xs:integer) as item()* {
+    let $lem := $app/tei:lem
+    let $has-lem-text := normalize-space(string-join($lem//text())) != ''
+    return (
+        if ($has-lem-text) then (
+            <fo:inline>
+                {if ($lem/@xml:lang) then fo:lang(string($lem/@xml:lang)) else ()}
+                {fo:tei2fo($lem/node())}
+            </fo:inline>,
+            if (exists(fo:appWitIds($lem))) then (' ', fo:appWits($lem)) else ()
+        ) else (
+            (: Empty <lem/> = variant is an addition/insertion in witnesses :)
+            <fo:inline font-style="italic">add.</fo:inline>
+        ),
+        <fo:inline font-weight="bold">]</fo:inline>,
+        ' '
+    )
+};
+
+(:~
+ : Render <tei:app>:
+ : - In main text: prints <lem> (if non-empty) + apparatus marker number
+ : - In <fo:footnote-body>: prints the critical apparatus line for this <app>
+ :)
+declare function fo:app($node as element(tei:app)) as item()* {
+    if ($node/parent::tei:lem) then
+        fo:tei2fo($node/node())
+    else
+        let $prefix       := fo:appScopePrefix($node)
+        let $noteId       := $prefix || 'appNote'
+        let $pointerId    := $prefix || 'appPointer'
+        let $scopeApps    := $node/ancestor::tei:div[@type = 'textpart'][1]//tei:app[not(parent::tei:lem)]
+        let $appNum       := if (exists($scopeApps)) then
+                                index-of($scopeApps, $node)
+                             else
+                                count($node/preceding::tei:app[not(parent::tei:lem)]) + 1
+        let $lem          := $node/tei:lem
+        let $has-lem-text := normalize-space(string-join($lem//text())) != ''
+        let $isFirstOnPage := not(exists($node/preceding::tei:app[not(parent::tei:lem)]))
+        return (
+            (: 1. Lemma in edited text :)
+            if ($has-lem-text) then
+                <fo:inline>
+                    {if ($lem/@xml:lang) then fo:lang(string($lem/@xml:lang)) else ()}
+                    {fo:tei2fo($lem/node())}
+                </fo:inline>
+            else
+                (),
+
+            (: 2. Apparatus marker + bottom-of-page apparatus box entry :)
+            <fo:footnote>
+                <fo:inline id="{$noteId}" font-size="6pt" vertical-align="super">
+                    <fo:basic-link internal-destination="{$pointerId}">{$appNum}</fo:basic-link>
+                </fo:inline>
+
+                <fo:footnote-body text-align="left" text-indent="0">
+                    <fo:block
+                        id="{$pointerId}"
+                        font-size="7pt"
+                        line-height="10.5pt"
+                        space-before="1mm"
+                        space-after="1mm"
+                        padding-top="1mm"
+                        padding-left="1.5mm"
+                        padding-right="1.5mm"
+                        border-top="{if ($isFirstOnPage) then '0.5pt solid #555555' else 'none'}">
+                        <fo:list-block
+                            provisional-distance-between-starts="{$fo:appBetweenStarts}"
+                            provisional-label-separation="{$fo:appLabelSeparation}">
+                            <fo:list-item>
+                                <fo:list-item-label end-indent="label-end()">
+                                    <fo:block>
+                                        <fo:basic-link internal-destination="{$noteId}">
+                                            <fo:inline font-size="6pt" vertical-align="super" font-weight="bold">
+                                                {$appNum}
+                                            </fo:inline>
+                                        </fo:basic-link>
+                                    </fo:block>
+                                </fo:list-item-label>
+                                <fo:list-item-body start-indent="body-start()">
+                                    <fo:block hyphenate="true">
+                                        {
+                                            if ($has-lem-text) then (
+                                                <fo:inline>
+                                                    {if ($lem/@xml:lang) then fo:lang(string($lem/@xml:lang)) else ()}
+                                                    {fo:tei2fo($lem/node())}
+                                                </fo:inline>,
+                                                if (exists(fo:appWitIds($lem))) then
+                                                    (' ', <fo:inline font-weight="bold">{fo:appWits($lem)}</fo:inline>)
+                                                else
+                                                    ()
+                                            ) else (
+                                                <fo:inline font-style="italic">add.</fo:inline>
+                                            )
+                                        }
+                                        <fo:inline font-weight="bold">] </fo:inline>
+                                        {
+                                            for $r at $pos in $node/tei:rdg
+                                            return (
+                                                fo:appRdg($r),
+                                                if ($pos < count($node/tei:rdg) or exists($node/tei:note)) then
+                                                    ' | '
+                                                else
+                                                    ()
+                                            )
+                                        }
+                                        {
+                                            for $n at $npos in $node/tei:note
+                                            return (
+                                                fo:tei2fo($n/node()),
+                                                if ($npos < count($node/tei:note)) then ' | ' else ()
+                                            )
+                                        }
+                                    </fo:block>
+                                </fo:list-item-body>
+                            </fo:list-item>
+                        </fo:list-block>
+                    </fo:block>
+                </fo:footnote-body>
+            </fo:footnote>
+        )
+};
+
+(:~
+ : Render verse lines and line groups in critical editions
+ :)
+declare function fo:lg($node as element(tei:lg)) as element(fo:block) {
+    <fo:block space-before="2mm" space-after="2mm" margin-left="4mm">
+        {
+            if ($node/@type or $node/@n) then
+                <fo:block font-size="8.5pt" font-style="italic" space-after="1mm" keep-with-next.within-page="always">
+                    {string-join(($node/@type, $node/@n)[normalize-space(.) != ''], ' ')}
+                </fo:block>
+            else
+                ()
+        }
+        {fo:tei2fo($node/node())}
+    </fo:block>
+};
+
+declare function fo:l($node as element(tei:l)) as element(fo:block) {
+    <fo:block line-height="12pt">
+        {
+            if (normalize-space(string($node/@n)) != '') then
+                <fo:inline font-size="7.5pt" vertical-align="super" margin-right="1.5mm">
+                    {string($node/@n)}
+                </fo:inline>
+            else
+                ()
+        }
+        {fo:tei2fo($node/node())}
+    </fo:block>
+};
+
+(:~
+ : Render <tei:div[@type='edition']> and nested textparts
+ :)
+declare function fo:edition($node as element(tei:div)) as item()* {
+    let $divId := if ($node/@xml:id) then
+        string(root($node)/tei:TEI/@xml:id) || '_' || string($node/@xml:id)
+    else
+        string(root($node)/tei:TEI/@xml:id) || '_' || generate-id($node)
+    return
+        <fo:block id="{$divId}" space-before="4mm" space-after="4mm">
+            {if ($node/@xml:lang) then fo:lang(string($node/@xml:lang)) else ()}
+            {
+                if ($node/tei:head) then
+                    fo:tei2fo($node/tei:head)
+                else if ($node/@type = 'edition') then
+                    <fo:block font-weight="bold" font-size="11pt" space-after="2mm" keep-with-next.within-page="always">
+                        {'Edition' || (if ($node/@xml:lang) then ' (' || string($node/@xml:lang) || ')' else '')}
+                    </fo:block>
+                else
+                    ()
+            }
+            {
+                for $child in $node/node()[not(self::tei:head)][not(self::tei:label)]
+                return
+                    typeswitch ($child)
+                        case element(tei:div) return
+                            if ($child[@type = 'edition' or @type = 'textpart']) then
+                                fo:edition($child)
+                            else
+                                fo:tei2fo($child)
+                        default return
+                            fo:tei2fo($child)
+            }
+            {fo:editionApparatusBox($node)}
+            {fo:editionNotesSection($node)}
+        </fo:block>
+};
+
+
+
 
 declare function fo:bookmarks() {
     <fo:bookmark-tree>
         {
-            for $file in $local:entries
-            let $ID := if ($file/@xml:id) then
-                string($file/@xml:id)
+            if (fo:is-edition-mode()) then
+                for $file in $local:entries[@type = 'work' or tei:text/tei:body/tei:div[@type = 'edition']]
+                let $ID := if ($file/@xml:id) then string($file/@xml:id) else generate-id($file)
+                let $titleEl := ($file/tei:teiHeader/tei:fileDesc/tei:titleStmt/tei:title[1], $file//tei:titleStmt/tei:title[1])[1]
+                let $label := if ($titleEl) then normalize-space(string-join(fo:tei2fo($titleEl), '')) else $ID
+                    order by fo:sortingkey($label)
+                return
+                    <fo:bookmark internal-destination="{$ID}">
+                        <fo:bookmark-title>{$label}</fo:bookmark-title>
+                    </fo:bookmark>
             else
-                $file//tei:idno[@type = 'filename']/text()
-            let $shelf := $file//tei:msDesc/tei:msIdentifier/tei:idno[not(@xml:lang)]/text()
-            let $num := number(substring-after($shelf, $local:prefix))
-                order by $num
-            return
-                <fo:bookmark
-                    internal-destination="{$ID}">
-                    <fo:bookmark-title>
-                        {$shelf}</fo:bookmark-title>
-                
-                </fo:bookmark>
+                for $file in $local:entries[tei:teiHeader//tei:msDesc]
+                let $ID := if ($file/@xml:id) then
+                    string($file/@xml:id)
+                else
+                    $file//tei:idno[@type = 'filename']/text()
+                let $shelf := $file//tei:msDesc/tei:msIdentifier/tei:idno[not(@xml:lang)]/text()
+                let $num := number(substring-after($shelf, $local:prefix))
+                    order by $num
+                return
+                    <fo:bookmark internal-destination="{$ID}">
+                        <fo:bookmark-title>{$shelf}</fo:bookmark-title>
+                    </fo:bookmark>
         }
     </fo:bookmark-tree>
 };
@@ -5378,21 +5995,24 @@ return
 
 declare function fo:main() {
     let $r := $local:catalogue
+    let $isArticle := lower-case(normalize-space($local:settings//s:format)) = 'article'
+    let $articleOmittedParts := ('titlePage', 'aknowledgments', 'tableofcontents', 'indexes')
     return
         <fo:root
             xmlns:fo="http://www.w3.org/1999/XSL/Format">
             {
-                if ($local:settings//s:format = 'book')
+                if (not($isArticle))
                 then
                     fo:layoutmaster('supplements')
                 else
                     fo:layoutmaster('article')
             }
             {
-            for $settingsValue in $local:settings/s:orderOfParts/element()
+                for $settingsValue in $local:settings/s:orderOfParts/element()
+                let $partName := $settingsValue/name()
                 return
-                    if ($settingsValue = 'yes') then
-                        switch ($settingsValue/name())
+                    if ($settingsValue = 'yes' and not($isArticle and $partName = $articleOmittedParts)) then
+                        switch ($partName)
                             case 'PDFbookmarks'
                                 return
                                     fo:bookmarks()
@@ -5416,7 +6036,13 @@ declare function fo:main() {
                                     fo:bibliographyb($r)
                             case 'catalogue'
                                 return
-                                    fo:maincontents()
+                                    if (fo:is-edition-mode()) then
+                                        fo:editions()
+                                    else
+                                        fo:maincontents()
+                            case 'editions'
+                                return
+                                    fo:editions()
                             case 'indexes'
                                 return
                                     fo:indexes()
@@ -5425,10 +6051,10 @@ declare function fo:main() {
                                     fo:back($r/tei:text/tei:back)
                             default return
                                 ()
-                else
-                    ()
-        }
-    </fo:root>
+                    else
+                        ()
+            }
+        </fo:root>
 };
 
 

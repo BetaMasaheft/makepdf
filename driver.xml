@@ -22,14 +22,13 @@
    <teiHeader xml:base="https://betamasaheft.eu/">
       <fileDesc>
          <titleStmt>
-            <title>The Catalogue of Dabra Maso</title>
-            <author>Denis Nosnitsin</author>
-            <!--<contributor>Susanne Hummel</contributor>
-            <contributor>Solomon Gebreyes Beyene</contributor>-->
+            <title>Book title</title>
+            <author>Book author</author>
+            <!--<contributor>co-author</contributor>-->
 <!--            more authors, editors, contributors can be added here-->
          </titleStmt>
          <publicationStmt>
-            <authority>Hiob-Ludolf-Zentrum für Äthiopistik</authority>
+            <authority>HLZ</authority>
             <pubPlace>Hamburg</pubPlace>
             <availability>
                <licence target="http://creativecommons.org/licenses/by-sa/4.0/"> This file is
@@ -138,11 +137,13 @@
    -->
    <xi:include 
       xmlns:xi="http://www.w3.org/2001/XInclude" 
-      href="file:/C:/Users/Eugenia/Desktop/BetaMesaheft/Manuscripts/ES/ESmy003.xml">
+      href="file:/C:/Users/Eugenia/Desktop/BetaMesaheft/Works/1-1000/LIT0001MMDZYohannes.xml">
       <xi:fallback>
-         <p>ESmy003</p>
+         <p>text</p>
       </xi:fallback>
    </xi:include>
+   
+   
    
    
 </teiCorpus>

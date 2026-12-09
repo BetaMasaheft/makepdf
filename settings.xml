@@ -1,5 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <settings xmlns="local.print">
+    <!-- "catalogue" for manuscript catalogue entries, or "edition" for critical text editions -->
+    <mode>edition</mode>
     <!--this can be set to "book", for the layout of a supplment 
         for Aethiopica or to "article" for a contribution to the 
         journal Aethiopica. In the second case, 
