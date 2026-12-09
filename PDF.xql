@@ -1522,16 +1522,29 @@ case element(tei:msItem)
         fo:tei2fo($node/tei:title/node())}</fo:inline>
                         }
                     </fo:block>
-            {
-                 if ($node/tei:note) then
+  {
+                if ($node/tei:note) then
                     <fo:block>
                         {
                             for $i in $node/tei:note
                             return
                                 fo:tei2fo($i/node())
+                        }
+                        {
+                            for $i in $node/tei:notatedMusic/tei:desc
+                            return
+                                fo:tei2fo($i)
                         }</fo:block>
                 else
-                    ()
+                    if ($node/tei:notatedMusic) then
+                        <fo:block>
+                            {
+                                for $i in $node/tei:notatedMusic/tei:desc
+                                return
+                                    fo:tei2fo($i)
+                            }</fo:block>
+                    else
+                        ()
             }
             {
       if ($node/tei:incipit) then
@@ -1571,18 +1584,7 @@ case element(tei:msItem)
                 else
                     ()
             }
-             {
-               if ($node/tei:notatedMusic) then
-                    <fo:block
-                        start-indent="10mm">
-                        {
-                            for $i in $node/tei:notatedMusic/tei:desc
-                            return
-                                fo:tei2fo($i)
-                        }</fo:block>
-                else
-                    ()
-            }
+             
         </fo:list-item-body>
                 </fo:list-item>
         </fo:list-block>,
