@@ -1533,18 +1533,10 @@ case element(tei:msItem)
                         {
                             for $i in $node/tei:notatedMusic/tei:desc
                             return
-                                fo:tei2fo($i)
+                                (' ', fo:tei2fo($i))
                         }</fo:block>
                 else
-                    if ($node/tei:notatedMusic) then
-                        <fo:block>
-                            {
-                                for $i in $node/tei:notatedMusic/tei:desc
-                                return
-                                    fo:tei2fo($i)
-                            }</fo:block>
-                    else
-                        ()
+                    ()
             }
             {
       if ($node/tei:incipit) then
