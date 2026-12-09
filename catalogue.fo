@@ -1300,7 +1300,7 @@
                                 </fo:block>
                      <fo:block start-indent="10mm">Incipit (fol. 1va): <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">
                                     ​ኦእ​ግዝ​እት​ነ፡ {​የሀ​ሉ፡} ​ድን ​ግል፡
-                                    ​በ፪ ​ማር​ያም፡ ማ<fo:inline>ረ (!)</fo:inline>​ሃም፡ ​እሙ፡ 
+                                    ​በ፪ ​ማር​ያም፡ ማ<fo:inline>ረ(!)</fo:inline>​ሃም፡ ​እሙ፡ 
                                     {​ኦን​ጉሥ​ነ፡ ​ኢያ​ሱ፡ ​ብር​ሃን።} ​ከሀሊ ፨ 
                                     ​ኀበ፡ ​ይት​ነበ​ብ፡ ​መጽ​ሐፈ፡ ​ተአ​ምር​ኪ፡  ቄ ​ሐ፡ ​ኀዘ​ን፡ ​ጸልሊ ፨  ​ወዘ​ሰማ​ዕነ፡ <fo:inline>[...]</fo:inline>
                                     ​በል​ብነ፡ ​አብ​ቍሲ ፨  ​አዕ​ፁቂ​ሁ፡ {ወ}​አል​ዕሊ ፨  ​ወሕ​ንባ​ባቲ​ሁ፡ ​አፅ​ድሊ ፨</fo:inline>
@@ -1308,7 +1308,7 @@
                      <fo:block start-indent="10mm">Explicit (fol. 1va): <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">
                                     
                                     ​በዝ፡ ​ዓለ​ም፡ ​እም​ኔነ፡ ​ኢት​ሰሰሊ ፨  ​ወበ​ዘይ​መጽ​እ፡ ​ዓለ​ም፡ ​ወል​ድኪ፡  {​ወለ​ተ፡ ​ሚካ​ኤል፡}
-                                    ፩  ​በእ​ንተ፡ <fo:inline>&lt;...&gt;</fo:inline> ​ቅዳ​ሜ፡ <fo:inline>ኀሩያነ፡ (!)</fo:inline>
+                                    ፩  ​በእ​ንተ፡ <fo:inline>&lt;...&gt;</fo:inline> ​ቅዳ​ሜ፡ <fo:inline>ኀሩያነ፡(!)</fo:inline>
                                     ፪  ​በእ​ንተ፡ <fo:inline font-family="Ludolfus" font-size="10.5pt"> (fol. 23r) </fo:inline> (b)  ​ብፁ​ዓን።
                                      ፫  ​በእ​ንተ፡ ​ወተና<fo:inline>[ገ]</fo:inline>​ሮሙ፡
                                      ፬  ​በእ​ንተ፡ ​ወልደ <fo:inline>[​ለእግ]</fo:inline>​ዚእ​ነ።
@@ -1329,7 +1329,7 @@
                      </fo:block>
                      <fo:block start-indent="10mm">Incipit (fol. 1va): <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">
                                         ​ኦእ​ግዝ​እት​ነ፡ ​ቅድ​ስት፡ ​ድን ​ግል፡
-                                        በ ፪ ​ማር​ያም፡  ማ<fo:inline>ረ (!)</fo:inline>​ሃም፡ ​እሙ፡ ​ለኢ​የሱ​ስ፡ ​ክር​ስቶ​ስ፡ ​ከሀሊ ፨ 
+                                        በ ፪ ​ማር​ያም፡  ማ<fo:inline>ረ(!)</fo:inline>​ሃም፡ ​እሙ፡ ​ለኢ​የሱ​ስ፡ ​ክር​ስቶ​ስ፡ ​ከሀሊ ፨ 
                                         ​ኀበ፡ ​ይት​ነበ​ብ፡ ​መጽ​ሐፈ፡ ​ተአ​ምር​ኪ፡ ​አክ​ናፈ​ኪ፡ ​ጸልሊ ፨  ​ወዘ​ሰማ​ዕነ፡ <fo:inline>[...]</fo:inline>
                                         ​በል​ብነ፡ ​አብ​ቍሲ ፨  ​አዕ​ፁቂ​ሁ፡ ​አል​ዕሊ ፨  ​ወሕ​ንባ​ባቲ​ሁ፡ ​አፅ​ድሊ ፨</fo:inline>
                      </fo:block>
@@ -1545,7 +1545,7 @@
                   <fo:list-item-body start-indent="body-start()">
                      <fo:block>Fol. 1v: Salām-hymn to St Michael, CAe 6703., written in red.</fo:block>
                      <fo:block>
-                        <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">​ሰላ​ም፡ ​ለአ​ስተ​ርዕ​ዮት​ከ፡ <fo:inline>ወስተ (!)</fo:inline>፡ ​ደብ​ረ፡ ​ማህ​ው፡ ​ዘዮ​ም፡ ​ዘም​ስለ፡ <fo:inline>ቅብ (!)</fo:inline>
+                        <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">​ሰላ​ም፡ ​ለአ​ስተ​ርዕ​ዮት​ከ፡ <fo:inline>ወስተ(!)</fo:inline>፡ ​ደብ​ረ፡ ​ማህ​ው፡ ​ዘዮ​ም፡ ​ዘም​ስለ፡ <fo:inline>ቅብ(!)</fo:inline>
                                         ​ዘይት ፡  ​ጥኡ​ም፡ ​ቃለ ​አዋ​ዲ፡ ​ዮሐ​ንስ፡ ​ዘን​ብረ​ትከ፡
                                         ገ ዳ ም<fo:inline>&lt;...&gt;</fo:inline>​በት​ንባ​ሌከ፡
                                         ​ተፈ​ኒዎ<fo:inline>&lt;...&gt;</fo:inline>​ዕም​ሱክ፡ ​ልኡ​ል፡ ​አዕ​ያም፡ ​ሰከ<fo:inline>&lt;...&gt;</fo:inline>​ሀጥ​አት​የ፡
@@ -1918,7 +1918,7 @@
                           <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">​ዳግ​ማዊ፡ ​ንጉ​ሥነ፡ <fo:inline id="d1e1216PRS5617IyasuII">​ኢያ​ሱ፡ ​ብር​ሃን፡ ​ሰገ​ድ።</fo:inline>
                   </fo:inline>
                   <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">​ዘከመ ፥  ​ነግሠ ፥ 
-                              ​ንጉ​ሥ፡ ​ኢያ​ሱ፡ <fo:inline>ብርነገሥት (!)</fo:inline>፥  ​ወነ​በረ፡ ​በመ​ንበ​ረ፡ ​አቡሁ ፥ 
+                              ​ንጉ​ሥ፡ ​ኢያ​ሱ፡ <fo:inline>ብርነገሥት(!)</fo:inline>፥  ​ወነ​በረ፡ ​በመ​ንበ​ረ፡ ​አቡሁ ፥ 
                               ​ወኮ​ነ፡ ​ኁልቁ ፥  ​ምስለ ፥  ​ነገ​ሥታ​ተ፡ ​ኢት​ዮጵያ ፨ 
                               በ ​፲፯​፻፵​፬ቱ  ​ልደ​ተ፡ ​እግ​ዚእነ ፥ 
                               ​ኢየ​ሱስ፡ ​አሜን ፨</fo:inline>
