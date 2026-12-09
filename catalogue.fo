@@ -1268,7 +1268,7 @@
                   <fo:list-item-body start-indent="body-start()">
                      <fo:block hyphenate="true" font-family="Ludolfus">Fols 1va–2rb: <fo:inline xml:lang="en" hyphenate="true">Hymns</fo:inline>
                      </fo:block>
-                     <fo:block start-indent="0mm">Hymns are designated as
+                     <fo:block>Hymns are designated as
                                 ‘salām-hymn’ when starting with <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">​ሰላ​ም፡</fo:inline> and as ‘ʿārke-hymn’ when starting
                                 with other words.  A relation to <fo:inline>“Chronicle of the kings” (ታሪከ፡ ነገሥት፡), CAe 2422</fo:inline> is possible. 
                                 It might be related to the events leading up to the siege of
@@ -1292,7 +1292,7 @@
                   <fo:list-item-body start-indent="body-start()">
                      <fo:block hyphenate="true" font-family="Ludolfus">Fol. 1va: <fo:inline xml:lang="en" hyphenate="true">Synaxarion: First half of the year</fo:inline>
                      </fo:block>
-                     <fo:block start-indent="0mm">
+                     <fo:block>
                                     A stichometric note, that states that the Gospel of Matthew has 2700 lines (according to the
                                     meaning of <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">​ቃል፡</fo:inline> in
                                     this context), is added at the end of the text on fol. 35ra: <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">​ወን​ጌል፡ ​ዘማ​ቴዎ​ስ፡ ​ቃሉ፡ ​፳፻​ወ፯​፻።</fo:inline>.

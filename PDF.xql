@@ -455,8 +455,8 @@ declare function fo:titleSelector($fullref) {
         (
         if ($maintitleENgez) then
             string-join($maintitleENgez/text(), ' ') || ' (' || string-join($geeztitle/text(), ' ') || ')'
-        else
-            '“' || string-join($titleENgez/text(), ' ') || '”' || ' (' || string-join($geeztitle/text(), ' ') || ')'
+          else
+            '‘' || string-join($titleENgez/text(), ' ') || '’' || ' (' || string-join($geeztitle/text(), ' ') || ')'
         )
     else
         string-join($titleENNOgez/text(), ' ')
