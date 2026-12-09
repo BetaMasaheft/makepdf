@@ -1260,10 +1260,15 @@
                       space-after="3mm"
                       page-break-inside="avoid"
                       page-break-after="avoid">Main Contents</fo:block>
-            <fo:block hyphenate="true" font-family="Ludolfus" space-after="3mm" id="">
-               <fo:inline>I) Fols 1va–2rb: <fo:inline xml:lang="en" hyphenate="true">Hymns</fo:inline>
-               </fo:inline>
-               <fo:block start-indent="10mm">Hymns are designated as
+            <fo:list-block space-after="3mm" provisional-distance-between-starts="10mm" id="">
+               <fo:list-item>
+                  <fo:list-item-label end-indent="label-end()">
+                     <fo:block hyphenate="true" font-family="Ludolfus">I) </fo:block>
+                  </fo:list-item-label>
+                  <fo:list-item-body start-indent="body-start()">
+                     <fo:block hyphenate="true" font-family="Ludolfus">Fols 1va–2rb: <fo:inline xml:lang="en" hyphenate="true">Hymns</fo:inline>
+                     </fo:block>
+                     <fo:block start-indent="0mm">Hymns are designated as
                                 ‘salām-hymn’ when starting with <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">​ሰላ​ም፡</fo:inline> and as ‘ʿārke-hymn’ when starting
                                 with other words.  A relation to <fo:inline>“Chronicle of the kings” (ታሪከ፡ ነገሥት፡), CAe 2422</fo:inline> is possible. 
                                 It might be related to the events leading up to the siege of
@@ -1271,17 +1276,23 @@
                                 Mondon-Vidailhet 1904,  46–47, where a
                                 <fo:inline>Rās</fo:inline> Bisawwǝr is also mentioned as <fo:inline font-family="Ludolfus">​የመ​ቅደ​ላ፡ ​ጠባ​ቂ፡</fo:inline>
                                 (Mondon-Vidailhet 1904,  50).</fo:block>
-               <fo:block start-indent="10mm">
-                  <fo:inline>The text is furnished with musical notation.</fo:inline>
-               </fo:block>
-            </fo:block>
-            <fo:block hyphenate="true"
-                      font-family="Ludolfus"
-                      space-after="3mm"
-                      id="d1e308LIT4035SenkessarDL#FirstHalf">
-               <fo:inline>I-1) Fol. 1va: <fo:inline xml:lang="en" hyphenate="true">Synaxarion: First half of the year</fo:inline>
-               </fo:inline>
-               <fo:block start-indent="10mm">
+                     <fo:block start-indent="10mm">
+                        <fo:inline>The text is furnished with musical notation.</fo:inline>
+                     </fo:block>
+                  </fo:list-item-body>
+               </fo:list-item>
+            </fo:list-block>
+            <fo:list-block space-after="3mm"
+                           provisional-distance-between-starts="10mm"
+                           id="d1e308LIT4035SenkessarDL#FirstHalf">
+               <fo:list-item>
+                  <fo:list-item-label end-indent="label-end()">
+                     <fo:block hyphenate="true" font-family="Ludolfus">I-1) </fo:block>
+                  </fo:list-item-label>
+                  <fo:list-item-body start-indent="body-start()">
+                     <fo:block hyphenate="true" font-family="Ludolfus">Fol. 1va: <fo:inline xml:lang="en" hyphenate="true">Synaxarion: First half of the year</fo:inline>
+                     </fo:block>
+                     <fo:block start-indent="0mm">
                                     A stichometric note, that states that the Gospel of Matthew has 2700 lines (according to the
                                     meaning of <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">​ቃል፡</fo:inline> in
                                     this context), is added at the end of the text on fol. 35ra: <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">​ወን​ጌል፡ ​ዘማ​ቴዎ​ስ፡ ​ቃሉ፡ ​፳፻​ወ፯​፻።</fo:inline>.
@@ -1289,14 +1300,14 @@
                                     Gospel of Luke 20:27-38 (fols 3va–3vb, , fols 5ra–5vb),
                                     Prayer of the incense (<fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">​ጸሎ​ተ፡ ​ዕጣ​ን፡</fo:inline>, fols 4ra–4rb),
                                 </fo:block>
-               <fo:block start-indent="10mm">Incipit (fol. 1va): <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">
+                     <fo:block start-indent="10mm">Incipit (fol. 1va): <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">
                                     ​ኦእ​ግዝ​እት​ነ፡  ​የሀ​ሉ፡  ​ድን ​ግል፡
                                     ​በ፪ ​ማር​ያም፡ ማ<fo:inline>ረ (!)</fo:inline>​ሃም፡ ​እሙ፡ 
                                      ​ኦን​ጉሥ​ነ፡ <fo:inline id="d1e329PRS5617IyasuII">​ኢያ​ሱ፡ ​ብር​ሃን።</fo:inline> ​ከሀሊ ፨ 
                                     ​ኀበ፡ ​ይት​ነበ​ብ፡ ​መጽ​ሐፈ፡ ​ተአ​ምር​ኪ፡  ቄ ​ሐ፡ ​ኀዘ​ን፡ ​ጸልሊ ፨  ​ወዘ​ሰማ​ዕነ፡ <fo:inline>[...]</fo:inline>
                                     ​በል​ብነ፡ ​አብ​ቍሲ ፨  ​አዕ​ፁቂ​ሁ፡  ወ ​አል​ዕሊ ፨  ​ወሕ​ንባ​ባቲ​ሁ፡ ​አፅ​ድሊ ፨</fo:inline>
-               </fo:block>
-               <fo:block start-indent="10mm">Explicit (fol. 1va): <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">
+                     </fo:block>
+                     <fo:block start-indent="10mm">Explicit (fol. 1va): <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">
                                     
                                     ​በዝ፡ ​ዓለ​ም፡ ​እም​ኔነ፡ ​ኢት​ሰሰሊ ፨  ​ወበ​ዘይ​መጽ​እ፡ ​ዓለ​ም፡ ​ወል​ድኪ፡  <fo:inline id="d1e364PRS13550WalattaM">​ወለ​ተ፡ ​ሚካ​ኤል፡</fo:inline>
                                     ፩  ​በእ​ንተ፡ <fo:inline>&lt;...&gt;</fo:inline> ​ቅዳ​ሜ፡ <fo:inline>ኀሩያነ፡ (!)</fo:inline>
@@ -1304,86 +1315,114 @@
                                      ፫  ​በእ​ንተ፡ ​ወተና<fo:inline>[ገ]</fo:inline>​ሮሙ፡
                                      ፬  ​በእ​ንተ፡ ​ወልደ <fo:inline>[​ለእግ]</fo:inline>​ዚእ​ነ።
                                 </fo:inline>
-               </fo:block>
-            </fo:block>
-            <fo:block hyphenate="true"
-                      font-family="Ludolfus"
-                      space-after="3mm"
-                      id="d1e429LIT3093RepCh373">
-               <fo:inline>I-1-1) Fol. 1va: <fo:inline xml:lang="en" hyphenate="true">Hymn to Our Lady Mary, CAe 3093.</fo:inline>
-               </fo:inline>
-               <fo:block start-indent="10mm">Incipit (fol. 1va): <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">
+                     </fo:block>
+                  </fo:list-item-body>
+               </fo:list-item>
+            </fo:list-block>
+            <fo:list-block space-after="3mm"
+                           provisional-distance-between-starts="10mm"
+                           id="d1e429LIT3093RepCh373">
+               <fo:list-item>
+                  <fo:list-item-label end-indent="label-end()">
+                     <fo:block hyphenate="true" font-family="Ludolfus">I-1-1) </fo:block>
+                  </fo:list-item-label>
+                  <fo:list-item-body start-indent="body-start()">
+                     <fo:block hyphenate="true" font-family="Ludolfus">Fol. 1va: <fo:inline xml:lang="en" hyphenate="true">Hymn to Our Lady Mary, CAe 3093.</fo:inline>
+                     </fo:block>
+                     <fo:block start-indent="10mm">Incipit (fol. 1va): <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">
                                         ​ኦእ​ግዝ​እት​ነ፡ ​ቅድ​ስት፡ ​ድን ​ግል፡
                                         በ ፪ ​ማር​ያም፡  ማ<fo:inline>ረ (!)</fo:inline>​ሃም፡ ​እሙ፡ ​ለኢ​የሱ​ስ፡ ​ክር​ስቶ​ስ፡ ​ከሀሊ ፨ 
                                         ​ኀበ፡ ​ይት​ነበ​ብ፡ ​መጽ​ሐፈ፡ ​ተአ​ምር​ኪ፡ ​አክ​ናፈ​ኪ፡ ​ጸልሊ ፨  ​ወዘ​ሰማ​ዕነ፡ <fo:inline>[...]</fo:inline>
                                         ​በል​ብነ፡ ​አብ​ቍሲ ፨  ​አዕ​ፁቂ​ሁ፡ ​አል​ዕሊ ፨  ​ወሕ​ንባ​ባቲ​ሁ፡ ​አፅ​ድሊ ፨</fo:inline>
-               </fo:block>
-               <fo:block start-indent="10mm">Explicit (fol. 1va): <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">
+                     </fo:block>
+                     <fo:block start-indent="10mm">Explicit (fol. 1va): <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">
                                         
                                         ​በዝ፡ ​ዓለ​ም፡ ​እም​ኔነ፡ ​ኢት​ሰሰሊ ፨  ​ወበ​ዘይ​መጽ​እ፡ ​ዓለ​ም፡ ​ወል​ድኪ፡ ​ነፍ​ስነ፡ ​እም​ነፍ​ስኪ፡ ​ኢይ​ሌሊ ፨ 
                                         ​ለዓ​ለመ፡ ​ዓለ​ም፡ ​አሜን ፨
                                     </fo:inline>
-                  <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">
+                        <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">
                                         
                                         ​በረ​ከተ፡ ​አም​ላኩ፡ ​የሃ​ሉ፡ ​ምስ​ለ፡ ​ፍቁ​ሩ፡ <fo:inline id="d1e486PRS12911KidanaK">​ኪዳ​ነ፡ ​ክር​ስቶ​ስ፡</fo:inline>
                                         ​ለዓ​ለመ፡ ​ዓለ​ም፡ ​አሜን ፨ ፨ ፨
                                     </fo:inline>
-                  <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">
+                        <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">
                                         
                                         ​ስረ​ዩ፡ ​ወባ​ርኩ​ኒ፡ ​ለጸ​ሐፊ​ሃ፡ <fo:inline>[...]</fo:inline> ​አቡ​ነ፡ ​ዘበ​ሰማ​ያት፡ ​ወሰ​ላመ፡ ​ገር​በኤ​ል፡፡ <fo:inline>[...]</fo:inline>
                                         ​ዘወ​ሀብ​ኩ፡ ​ለመ​ቅድ​ሰ፡ <fo:inline>[...]</fo:inline> ​ወቀ​ይሰ፡ ​ገበ​ዝሂ፡ ​ዘተ​ግሃ፡ ​ለአ​ጽሕ​ፎታ፡ <fo:inline>[...]</fo:inline>።
                                         ​ተሰ​ፊዎ​ሙ፡ <fo:inline>[...]</fo:inline> ​መን​ግሥ​ተ፡ ​ሰማ​ያት፡ ​ለዓ​ለመ፡ ​ዓለ​ም፡ ​አሜ​ን። ​ኢት​ርስ​ዑነ፡ ​አቡ​ነ፡ ​ዘበ​ሰማ​ያት።
                                     </fo:inline>
-               </fo:block>
-            </fo:block>
-            <fo:block hyphenate="true" font-family="Ludolfus" space-after="3mm" id="">
-               <fo:inline>I-2) Fols 1va–2rb: <fo:inline xml:lang="en" hyphenate="true">Prayer to Jesus Christ (<fo:inline>Səbḥat laka nəngər kʷəllo səbḥatika…</fo:inline>)</fo:inline>
-               </fo:inline>
-               <fo:block start-indent="10mm">Incipit (fols 1va–1vb): <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">
+                     </fo:block>
+                  </fo:list-item-body>
+               </fo:list-item>
+            </fo:list-block>
+            <fo:list-block space-after="3mm" provisional-distance-between-starts="10mm" id="">
+               <fo:list-item>
+                  <fo:list-item-label end-indent="label-end()">
+                     <fo:block hyphenate="true" font-family="Ludolfus">I-2) </fo:block>
+                  </fo:list-item-label>
+                  <fo:list-item-body start-indent="body-start()">
+                     <fo:block hyphenate="true" font-family="Ludolfus">Fols 1va–2rb: <fo:inline xml:lang="en" hyphenate="true">Prayer to Jesus Christ (<fo:inline>Səbḥat laka nəngər kʷəllo səbḥatika…</fo:inline>)</fo:inline>
+                     </fo:block>
+                     <fo:block start-indent="10mm">Incipit (fols 1va–1vb): <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">
                                 ​ሰላ​ም፡ ለ ኪ<fo:inline>[፡]</fo:inline> ​ኦእ​ግዝ​እት​የ፡
                                  ​ማር​ያም፡  ​ድን​ግል፡ ​እመ፡   (b)   ​መድ​ኅን፡ ​ወእ​መ፡ ​ብር​ሃን ፨ 
                                 ​እመ፡ ​ቍር​ባን ፤  ​ወእ​መ፡ ​ዕጣን ፤  ​እመ፡ ​ነድ ፤  ​ወእ​መ፡
                                 ​ዋሕድ ፨  ​እመ፡ ​ንጉ​ሥ፡ ​ወእ​መ፡ ​ክር​ስቶ​ስ፡ ​እመ፡ ​መሲሕ ፤  ​ወእ​መ፡ ​መለ​ኮታ​ዊ፡ ​መፍ​ርህ ፨
                             </fo:inline>
-               </fo:block>
-               <fo:block start-indent="10mm">Explicit (fol. 2rb): <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">
+                     </fo:block>
+                     <fo:block start-indent="10mm">Explicit (fol. 2rb): <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">
                                 
                                 ​ቅዱ​ሳን፡ ​ወን​ጹሓ​ን፡ ​ድን​ግል​ናኪ፡ ​እለ፡ ​ይሴ​ብሑ ፨  ​ኀበ፡ ​ሥእ​ልኪ፡ ​እለ፡ ​ይጸ​ርሑ፡ ​ብር​ሃነ፡ ​ገጽ​ኪ፡ ​ይት​ሞጥሑ ፨ 
                                 ​ኀበ፡ ​ቤተ፡ ​መር​ዓሁ፡ ​ለወ​ልድኪ ፤  ​ያን​ፈር​ዕፁ፡ ​ወይ​ትፌ​ሥሑ ፤  ​ለዓ​ለመ ፤ 
                                 ​ዓለም ፤  ​አሜን ፨ ፨ ፨
                             </fo:inline>
-               </fo:block>
-            </fo:block>
-            <fo:block hyphenate="true" font-family="Ludolfus" space-after="3mm" id="">
-               <fo:inline>II) Fols 7ra–19rb: <fo:inline xml:lang="en" hyphenate="true">Excerpts from the New Testament</fo:inline>
-               </fo:inline>
-            </fo:block>
-            <fo:block hyphenate="true"
-                      font-family="Ludolfus"
-                      space-after="3mm"
-                      id="d1e608LIT3517Epistle">
-               <fo:inline>II-1) Fols 7ra–7vb: <fo:inline xml:lang="en" hyphenate="true">Second Epistle to the Corinthians, incomplete, CAe 3517.</fo:inline>
-               </fo:inline>
-               <fo:block start-indent="10mm">Incipit (fol. 7ra): <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">
+                     </fo:block>
+                  </fo:list-item-body>
+               </fo:list-item>
+            </fo:list-block>
+            <fo:list-block space-after="3mm" provisional-distance-between-starts="10mm" id="">
+               <fo:list-item>
+                  <fo:list-item-label end-indent="label-end()">
+                     <fo:block hyphenate="true" font-family="Ludolfus">II) </fo:block>
+                  </fo:list-item-label>
+                  <fo:list-item-body start-indent="body-start()">
+                     <fo:block hyphenate="true" font-family="Ludolfus">Fols 7ra–19rb: <fo:inline xml:lang="en" hyphenate="true">Excerpts from the New Testament</fo:inline>
+                     </fo:block>
+                  </fo:list-item-body>
+               </fo:list-item>
+            </fo:list-block>
+            <fo:list-block space-after="3mm"
+                           provisional-distance-between-starts="10mm"
+                           id="d1e608LIT3517Epistle">
+               <fo:list-item>
+                  <fo:list-item-label end-indent="label-end()">
+                     <fo:block hyphenate="true" font-family="Ludolfus">II-1) </fo:block>
+                  </fo:list-item-label>
+                  <fo:list-item-body start-indent="body-start()">
+                     <fo:block hyphenate="true" font-family="Ludolfus">Fols 7ra–7vb: <fo:inline xml:lang="en" hyphenate="true">Second Epistle to the Corinthians, incomplete, CAe 3517.</fo:inline>
+                     </fo:block>
+                     <fo:block start-indent="10mm">Incipit (fol. 7ra): <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">
                                 ​ወእ​ነግ​ረክ​ሙ፡ ​አኃ​ዊነ፡ ​ጸጋ፡ ​እግ​ዚአ​ብሔ ​ር፡ ​ዘተ​ውህ​በ፡ ​ለቤ​ተ፡ ​ክር​ስቲ​ያን፡ ​ዘመ​ቂዶ​ንያ ፨ 
                                 ​እስ​መ፡ ​እም​ብዙ​ኀ፡ ​መከ​ራ፡ ​ሕማ​ሞሙ፡ ​ፈድ​ፈደ፡ ​ፍሥ​ሐሆ​ሙ፡ ​ምስ​ለ፡ ​ዕመ​ቀ፡ ​ንዲ​ቶሙ፡ ​ፈድ​ፈደ​ት፡ ​ፍሥ​ሐ፡ ​ብዕ​ሎሙ ፨ 
                                 ​እስመ<fo:inline>[፡]</fo:inline> ​ለል​የ፡ ​ሰማ​ዕቶ​ሙ፡ ​ከመ፡ ​በአ​ምጣ​ነ፡ ​ኃይ​ሎሙ ፨
                             </fo:inline>
-               </fo:block>
-               <fo:block start-indent="10mm">Explicit (fol. 7vb): <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">
+                     </fo:block>
+                     <fo:block start-indent="10mm">Explicit (fol. 7vb): <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">
                                 
                                 ​እስ​መ፡ ​ተረ​ፈ፡ ​ዚአ​ክሙ፡ ​ውስ​ተ፡ ​ንት​ጋ፡ ​እል​ክቱ፡ ​ይከ​ውን ፨  ​ወተ​ረፈ፡ ​ዚአ​ሆሙ፡ ​ውስ​ተ፡ ​ንት​ጋ፡ ​ዚአ​ክሙ፡ ​ከመ፡ ​ይኩ​ን፡ ​ሀል​ዎት​ክሙ፡
                                 ​ዕሩ​የ፡ ​በኵሉ ፨  ​እስ​መ፡ ​ከመ​ዝ፡ ​ይቤ፡ ​መጽ​ሐፍ፡ ​ዘቦ፡ ​ብዙ​ኃ፡ ​ኢያ​ትረ​ፈ፡ ​ወዘ​ቦ፡ ​ውሑ​ድ፡ ​ኢያ​ሕፀፀ ፨
                             </fo:inline>
-                  <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">
+                        <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">
                                 
                                 ​በረ​ከታ ቲ ​ሆሙ።  ​ለሐ​ና፡ ​ወኢ​ያቄ​ም፡  ​ዘወ​ለድ​ዋ፡
                                  ​ለማ​ርያ​ም፡  ​መራ​ን፡ ​ከመ፡ ​ያድ​ኅነ​ነ፡ ​እመ​ስገ​ርት፡ ​አር​ዌ፡ ​ርጉ​ም፡ ​ለዓ​ለመ፡ ​ዓለ​ም፡ ​አሜ​ን። ሃ ​ሌ፡ ​ሉያ፡ 
                                 ​በብ​ዝሖ፡ ​ኂሩ​ት፡ ​ክም፡  ​ኢያ​ቄም፡ ወ<fo:inline font-family="Ludolfus" font-size="10.5pt"> (fol. 78v) </fo:inline>​ሐና፡  ​ሰው​ሩነ፡ ​እም​ሰይ​ጣን፡ ​መከ​ራ፡ ​ለዘ​ቲ፡ ​መጽ​ሐፍ፡
                                 ​ዘአ​ንበ​ባ፡ ​ወዘ​ተር​ጐማ፡ ​ኢት​ርስ​ኡኒ፡ ​አቡ​ነ፡ ​ዘበ​ሰማ​ያት፡ ​ዘአ​ንበ​ብክ​ዋ።
                             </fo:inline>
-               </fo:block>
-            </fo:block>
+                     </fo:block>
+                  </fo:list-item-body>
+               </fo:list-item>
+            </fo:list-block>
          </fo:block>
          <fo:block space-before="2mm" white-space-collapse="true">
             <fo:block font-style="italic"

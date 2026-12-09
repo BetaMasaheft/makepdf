@@ -1523,9 +1523,8 @@ case element(tei:msItem)
                         }
                     </fo:block>
             {
-                if ($node/tei:note) then
-                    <fo:block
-                        start-indent="0mm">
+                 if ($node/tei:note) then
+                    <fo:block>
                         {
                             for $i in $node/tei:note
                             return
