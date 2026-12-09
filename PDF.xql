@@ -558,10 +558,10 @@ declare function fo:tei2foSinRef($nodes as node()*) {
                 <fo:inline>[...]</fo:inline>
         case element(tei:choice)
             return
-                <fo:inline>{$node/tei:sic/text()} (!)</fo:inline>
+                <fo:inline>{$node/tei:sic/text()}{'(!)'}</fo:inline>
         case element(tei:sic)
             return
-                <fo:inline>{$node/text()} (!)</fo:inline>
+                <fo:inline>{$node/text()}{'(!)'}</fo:inline>
         case element(tei:add)
             return
                 if ($node/@place = ('overstrike', 'inline', 'interlinear'))
@@ -698,10 +698,10 @@ declare function fo:tei2fo($nodes as node()*) {
                 <fo:inline>[...]</fo:inline>
         case element(tei:choice)
             return
-                <fo:inline>{$node/tei:sic/text()} (!)</fo:inline>
+                <fo:inline>{$node/tei:sic/text()}{'(!)'}</fo:inline>
         case element(tei:sic)
             return
-                <fo:inline>{$node/text()} (!)</fo:inline>
+                <fo:inline>{$node/text()}{'(!)'}</fo:inline>
         case element(tei:add)
             return
                 if ($node/@place = ('overstrike', 'inline', 'interlinear'))
