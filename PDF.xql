@@ -5444,9 +5444,9 @@ return
 (<fo:page-sequence
             initial-page-number="auto-odd"
             master-reference="Aethiopica-master">
-            {let $tl := fo:authorheader($r/ancestor::tei:teiCorpus/tei:teiHeader//tei:titleStmt/tei:author)
-            let $tr := $r//tei:msDesc/tei:msIdentifier/tei:idno[not(@xml:lang)]/text()
-            return fo:static($tr,$tl)}
+            {let $tl := $local:title
+let $tr := $r//tei:msDesc/tei:msIdentifier/tei:idno[not(@xml:lang)]/text()
+return fo:static($tr,$tl)}
          <fo:flow
                 flow-name="xsl-region-body"
                 font-size="10.5pt"
