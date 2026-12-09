@@ -564,8 +564,9 @@ declare function fo:tei2foSinRef($nodes as node()*) {
                 <fo:inline>{$node/text()} (!)</fo:inline>
         case element(tei:add)
             return
-                if ($node/@place = ('overstrike', 'inline', 'interlinear')) then
-                    ('{', fo:tei2fo($node/node()), '}')
+                if ($node/@place = ('overstrike', 'inline', 'interlinear'))
+                then
+                    text {'{' || string-join(fo:tei2fo($node/node()) ! string(.), '') || '}'}
                 else
                     fo:tei2fo($node/node())
         case element(tei:space)
@@ -579,8 +580,9 @@ declare function fo:tei2foSinRef($nodes as node()*) {
                 <fo:inline>[{fo:tei2fo($node/node())}]</fo:inline>
         case element(tei:add)
             return
-                if ($node/@place = ('overstrike', 'inline', 'interlinear')) then
-                    ('{', fo:tei2fo($node/node()), '}')
+                if ($node/@place = ('overstrike', 'inline', 'interlinear'))
+                then
+                    text {'{' || string-join(fo:tei2fo($node/node()) ! string(.), '') || '}'}
                 else
                     fo:tei2fo($node/node())
         case element(tei:handShift)
@@ -702,8 +704,9 @@ declare function fo:tei2fo($nodes as node()*) {
                 <fo:inline>{$node/text()} (!)</fo:inline>
         case element(tei:add)
             return
-                if ($node/@place = ('overstrike', 'inline', 'interlinear')) then
-                    ('{', fo:tei2fo($node/node()), '}')
+                if ($node/@place = ('overstrike', 'inline', 'interlinear'))
+                then
+                    text {'{' || string-join(fo:tei2fo($node/node()) ! string(.), '') || '}'}
                 else
                     fo:tei2fo($node/node())
         case element(tei:space)
@@ -725,8 +728,9 @@ declare function fo:tei2fo($nodes as node()*) {
                 <fo:inline>[{fo:tei2fo($node/node())}]</fo:inline>
         case element(tei:add)
             return
-                if ($node/@place = ('overstrike', 'inline', 'interlinear')) then
-                    ('{', fo:tei2fo($node/node()), '}')
+                if ($node/@place = ('overstrike', 'inline', 'interlinear'))
+                then
+                    text {'{' || string-join(fo:tei2fo($node/node()) ! string(.), '') || '}'}
                 else
                     fo:tei2fo($node/node())
         case element(tei:handShift)

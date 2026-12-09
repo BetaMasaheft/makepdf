@@ -1299,15 +1299,15 @@
                                     Prayer of the incense (<fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">​ጸሎ​ተ፡ ​ዕጣ​ን፡</fo:inline>, fols 4ra–4rb),
                                 </fo:block>
                      <fo:block start-indent="10mm">Incipit (fol. 1va): <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">
-                                    ​ኦእ​ግዝ​እት​ነ፡  ​የሀ​ሉ፡  ​ድን ​ግል፡
+                                    ​ኦእ​ግዝ​እት​ነ፡  {​የሀ​ሉ፡}  ​ድን ​ግል፡
                                     ​በ፪ ​ማር​ያም፡ ማ<fo:inline>ረ (!)</fo:inline>​ሃም፡ ​እሙ፡ 
-                                     ​ኦን​ጉሥ​ነ፡ <fo:inline id="d1e329PRS5617IyasuII">​ኢያ​ሱ፡ ​ብር​ሃን።</fo:inline> ​ከሀሊ ፨ 
+                                     {​ኦን​ጉሥ​ነ፡ ​ኢያ​ሱ፡ ​ብር​ሃን።}  ​ከሀሊ ፨ 
                                     ​ኀበ፡ ​ይት​ነበ​ብ፡ ​መጽ​ሐፈ፡ ​ተአ​ምር​ኪ፡  ቄ ​ሐ፡ ​ኀዘ​ን፡ ​ጸልሊ ፨  ​ወዘ​ሰማ​ዕነ፡ <fo:inline>[...]</fo:inline>
-                                    ​በል​ብነ፡ ​አብ​ቍሲ ፨  ​አዕ​ፁቂ​ሁ፡  ወ ​አል​ዕሊ ፨  ​ወሕ​ንባ​ባቲ​ሁ፡ ​አፅ​ድሊ ፨</fo:inline>
+                                    ​በል​ብነ፡ ​አብ​ቍሲ ፨  ​አዕ​ፁቂ​ሁ፡  {ወ} ​አል​ዕሊ ፨  ​ወሕ​ንባ​ባቲ​ሁ፡ ​አፅ​ድሊ ፨</fo:inline>
                      </fo:block>
                      <fo:block start-indent="10mm">Explicit (fol. 1va): <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">
                                     
-                                    ​በዝ፡ ​ዓለ​ም፡ ​እም​ኔነ፡ ​ኢት​ሰሰሊ ፨  ​ወበ​ዘይ​መጽ​እ፡ ​ዓለ​ም፡ ​ወል​ድኪ፡  <fo:inline id="d1e364PRS13550WalattaM">​ወለ​ተ፡ ​ሚካ​ኤል፡</fo:inline>
+                                    ​በዝ፡ ​ዓለ​ም፡ ​እም​ኔነ፡ ​ኢት​ሰሰሊ ፨  ​ወበ​ዘይ​መጽ​እ፡ ​ዓለ​ም፡ ​ወል​ድኪ፡   {​ወለ​ተ፡ ​ሚካ​ኤል፡}
                                     ፩  ​በእ​ንተ፡ <fo:inline>&lt;...&gt;</fo:inline> ​ቅዳ​ሜ፡ <fo:inline>ኀሩያነ፡ (!)</fo:inline>
                                     ፪  ​በእ​ንተ፡ <fo:inline font-family="Ludolfus" font-size="10.5pt"> (fol. 23r) </fo:inline> (b)  ​ብፁ​ዓን።
                                      ፫  ​በእ​ንተ፡ ​ወተና<fo:inline>[ገ]</fo:inline>​ሮሙ፡
