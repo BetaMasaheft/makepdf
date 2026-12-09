@@ -1275,7 +1275,7 @@
                                 <fo:inline id="d1e277LOC4547Maqdal">Maqdalā</fo:inline>, especially the cannon (<fo:inline font-family="Ludolfus">​ቦም​ባ፡</fo:inline>) brought there, as related in
                                 Mondon-Vidailhet 1904,  46–47, where a
                                 <fo:inline>Rās</fo:inline> Bisawwǝr is also mentioned as <fo:inline font-family="Ludolfus">​የመ​ቅደ​ላ፡ ​ጠባ​ቂ፡</fo:inline>
-                                (Mondon-Vidailhet 1904,  50).<fo:inline>The text is furnished with musical notation.</fo:inline>
+                                (Mondon-Vidailhet 1904,  50). <fo:inline>The text is furnished with musical notation.</fo:inline>
                      </fo:block>
                   </fo:list-item-body>
                </fo:list-item>
@@ -1295,7 +1295,7 @@
                                     meaning of <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">​ቃል፡</fo:inline> in
                                     this context), is added at the end of the text on fol. 35ra: <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">​ወን​ጌል፡ ​ዘማ​ቴዎ​ስ፡ ​ቃሉ፡ ​፳፻​ወ፯​፻።</fo:inline>.
                                     This section includes the following biblical quotations and prayers:
-                                    Gospel of Luke 20:27-38 (fols 3va–3vb, , fols 5ra–5vb),
+                                    Gospel of Luke 20:27-38 (fols 3va–3vb,  fols 5ra–5vb),
                                     Prayer of the incense (<fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">​ጸሎ​ተ፡ ​ዕጣ​ን፡</fo:inline>, fols 4ra–4rb),
                                 </fo:block>
                      <fo:block start-indent="10mm">Incipit (fol. 1va): <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">
@@ -1319,7 +1319,7 @@
             </fo:list-block>
             <fo:list-block space-after="3mm"
                            provisional-distance-between-starts="10mm"
-                           id="d1e429LIT3093RepCh373">
+                           id="d1e428LIT3093RepCh373">
                <fo:list-item>
                   <fo:list-item-label end-indent="label-end()">
                      <fo:block hyphenate="true" font-family="Ludolfus">I-1-1) </fo:block>
@@ -1340,7 +1340,7 @@
                                     </fo:inline>
                         <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">
                                         
-                                        ​በረ​ከተ፡ ​አም​ላኩ፡ ​የሃ​ሉ፡ ​ምስ​ለ፡ ​ፍቁ​ሩ፡ <fo:inline id="d1e486PRS12911KidanaK">​ኪዳ​ነ፡ ​ክር​ስቶ​ስ፡</fo:inline>
+                                        ​በረ​ከተ፡ ​አም​ላኩ፡ ​የሃ​ሉ፡ ​ምስ​ለ፡ ​ፍቁ​ሩ፡ <fo:inline id="d1e485PRS12911KidanaK">​ኪዳ​ነ፡ ​ክር​ስቶ​ስ፡</fo:inline>
                                         ​ለዓ​ለመ፡ ​ዓለ​ም፡ ​አሜን ፨ ፨ ፨
                                     </fo:inline>
                         <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">
@@ -1391,7 +1391,7 @@
             </fo:list-block>
             <fo:list-block space-after="3mm"
                            provisional-distance-between-starts="10mm"
-                           id="d1e608LIT3517Epistle">
+                           id="d1e607LIT3517Epistle">
                <fo:list-item>
                   <fo:list-item-label end-indent="label-end()">
                      <fo:block hyphenate="true" font-family="Ludolfus">II-1) </fo:block>
@@ -1435,18 +1435,18 @@
                   </fo:list-item-label>
                   <fo:list-item-body start-indent="body-start()">
                      <fo:block>
-                        <fo:block font-family="Ludolfus">Fol. 58va: <fo:inline font-family="Ludolfus">The colophon states that the manuscript was commissioned by <fo:inline id="d1e705PRS5782JuelJen">Bent Juel-Jensen</fo:inline> and his wife <fo:inline id="d1e707PRS12946MaryamMary">Mary Juel-Jensen</fo:inline>.
+                        <fo:block font-family="Ludolfus">Fol. 58va: <fo:inline font-family="Ludolfus">The colophon states that the manuscript was commissioned by <fo:inline id="d1e704PRS5782JuelJen">Bent Juel-Jensen</fo:inline> and his wife <fo:inline id="d1e706PRS12946MaryamMary">Mary Juel-Jensen</fo:inline>.
                                     It was completed on the 25th Tāḫśāś of the year of mercy 1967 EC, corresponding to the 18th January 1975.
-                                    The scribe was the deacon <fo:inline id="d1e712PRS12944AmhaSe">ʾAmmǝḫā Śǝllāse</fo:inline> from the monastery of <fo:inline id="d1e715LOC4505Manawe">Manāwe</fo:inline>
-                                    in <fo:inline id="d1e719LOC5882Tamben">Tamben</fo:inline>.
+                                    The scribe was the deacon <fo:inline id="d1e711PRS12944AmhaSe">ʾAmmǝḫā Śǝllāse</fo:inline> from the monastery of <fo:inline id="d1e714LOC4505Manawe">Manāwe</fo:inline>
+                                    in <fo:inline id="d1e718LOC5882Tamben">Tamben</fo:inline>.
                                 </fo:inline>
                            <fo:inline>1975</fo:inline>
                            <!--move to date in description?-->
                         </fo:block>
-                        <fo:block font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">​ዝን​ቱ፡ ​መጽ​ሐፍ፡ ​ዘአ​ጽሐ​ፎ፡ ​ዶክ​ተር፡ <fo:inline id="d1e686PRS5782JuelJen">​ቤን​ት፡ ​ኢ፡ ​የው​ል፡ ​የን​ሰን፡</fo:inline>
-                                    ​ወም​ስለ፡ ​ብእ​ሲቱ፡ ​ወይ​ዘሮ፡ <fo:inline id="d1e690PRS12946MaryamMary">​ማር​ያም፡ ​ሜሪ፡</fo:inline>
+                        <fo:block font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">​ዝን​ቱ፡ ​መጽ​ሐፍ፡ ​ዘአ​ጽሐ​ፎ፡ ​ዶክ​ተር፡ <fo:inline id="d1e685PRS5782JuelJen">​ቤን​ት፡ ​ኢ፡ ​የው​ል፡ ​የን​ሰን፡</fo:inline>
+                                    ​ወም​ስለ፡ ​ብእ​ሲቱ፡ ​ወይ​ዘሮ፡ <fo:inline id="d1e689PRS12946MaryamMary">​ማር​ያም፡ ​ሜሪ፡</fo:inline>
                                     ​ዝመ​ጽሐ​ፍ፡ ​ተፈ​ጸመ፡ ​በወ​ርኃ፡ ​ታህ​ሣሥ፡ ​በ፳​ወ፭ ​መዓ​ልት፡  ​በ፲​ወ፱​፻፷​ወ፯ ​ዓመ​ተ፡ ​ምሕ​ረት፡  ​ወጸ​ሐፊ​ሁ፡ ​ዲያ​ቆን፡
-                                    <fo:inline id="d1e697PRS21944AmhaSe">​አም​ኃ፡ ​ሥላ​ሴ፡</fo:inline> ​ገ፡ ​ክር​ስቶ​ስ፡ ​ዘብ​ሔረ፡ <fo:inline id="d1e700LOC4505Manawe">​ተም​ቤን፡ ​መነ​ዌ፡ ​ገዳ​ም።</fo:inline>
+                                    <fo:inline id="d1e696PRS21944AmhaSe">​አም​ኃ፡ ​ሥላ​ሴ፡</fo:inline> ​ገ፡ ​ክር​ስቶ​ስ፡ ​ዘብ​ሔረ፡ <fo:inline id="d1e699LOC4505Manawe">​ተም​ቤን፡ ​መነ​ዌ፡ ​ገዳ​ም።</fo:inline>
                         </fo:block>
                      </fo:block>
                   </fo:list-item-body>
@@ -1469,12 +1469,12 @@
                   <fo:list-item-body start-indent="body-start()">
                      <fo:block>Fol. 5r: Amharic list of objects, mainly liturgical vessels and books belonging to a
                                         church identified as
-                                        Madḫāne ʿĀlam, given by <fo:inline id="d1e1371PRS12911KidanaK">Kidāna Krǝstos</fo:inline>,
+                                        Madḫāne ʿĀlam, given by <fo:inline id="d1e1370PRS12911KidanaK">Kidāna Krǝstos</fo:inline>,
                                         ending with a condemnation. Among the objects is also a drawing on parchment.</fo:block>
                      <fo:block>
                         <fo:inline font-family="Ludolfus">
                            <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">​ኍል​ቈ፡ ​ንዋ​የ፡ ​ቅድ​ሳት፡ ​ዘመ​ድኃ​ኔ፡ ​ዓለ​ም፡</fo:inline>
-                           <fo:inline id="d1e1378PRS12911KidanaK">
+                           <fo:inline id="d1e1377PRS12911KidanaK">
                               <fo:inline font-style="italic">​አባ፡</fo:inline> ​ኪዳ​ነ፡ ​ክር​ስቶ​ስ፡</fo:inline> ​የሰ​ጡ፡
                                     ፫ ​መስ​ቀል፡ ፫ ​ጽና፡ ፩ ​ናስ፡ ​የደ​ም፡ ​ጽዋ፡
                                     ፩ ​ጠር​ሙስ፡ ፩ ​ቃጭ​ል፡ ፩ ​የና​ስ፡ ​ማብ​ርያ፡
@@ -1508,7 +1508,7 @@
                      <fo:block>3)</fo:block>
                   </fo:list-item-label>
                   <fo:list-item-body start-indent="body-start()">
-                     <fo:block>Fols 11v, 96r: Two stamps, hardly legible, probably by <fo:inline id="d1e1420PRS10450YosabI">Yosāb II</fo:inline>, whose name
+                     <fo:block>Fols 11v, 96r: Two stamps, hardly legible, probably by <fo:inline id="d1e1419PRS10450YosabI">Yosāb II</fo:inline>, whose name
                                         (<fo:inline>ʾAnbā</fo:inline> Yūsāb) is given next to them. Between the stamps is written, from right to left, on
                                         fol. 11v, :
                                         <fo:inline baseline-shift="2pt"
@@ -1614,9 +1614,9 @@
                   </fo:list-item-label>
                   <fo:list-item-body start-indent="body-start()">
                      <fo:block>Fol. 7r: Note written in pale black ink in the upper inner corner of the folio, stating that this manuscript belonged to
-                                        <fo:inline id="d1e1615INS0101MadhaneAlam">Madḫāne ʿĀlam</fo:inline>.</fo:block>
+                                        <fo:inline id="d1e1614INS0101MadhaneAlam">Madḫāne ʿĀlam</fo:inline>.</fo:block>
                      <fo:block>
-                        <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">​ተአ​ምረ፡ ​ማር​ያም፡ ​ዘቅ​ዱስ፡ <fo:inline id="d1e1620INS0101MadhaneAlam">​መድ​ኃኔ፡ ​ዓለ​ም፡</fo:inline>
+                        <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">​ተአ​ምረ፡ ​ማር​ያም፡ ​ዘቅ​ዱስ፡ <fo:inline id="d1e1619INS0101MadhaneAlam">​መድ​ኃኔ፡ ​ዓለ​ም፡</fo:inline>
                         </fo:inline>
                      </fo:block>
                   </fo:list-item-body>
@@ -1671,24 +1671,24 @@
                                     
                                       Full reddish brown leather cover.
                                       The turn-ins have been trimmed out and at the corners they form butt mitres.
-                                      An <fo:inline id="d1e1690">additional leather patch</fo:inline> has been added along the inner margin of the boards to fill the gap between the turn-ins.
+                                      An <fo:inline id="d1e1689">additional leather patch</fo:inline> has been added along the inner margin of the boards to fill the gap between the turn-ins.
                                       The cover shows a fine blind-tooled decoration, identical on both sides of the cover. The turn-ins and the edges are decorated as well.
                                       The decoration consists of seven concentric frames surrounding a central rectangular panel featuring a Latin cross.
-                                      Frames composed by the repetition of single tools, enclosed between <fo:inline id="d1e1693">triple straight lines</fo:inline>,
+                                      Frames composed by the repetition of single tools, enclosed between <fo:inline id="d1e1692">triple straight lines</fo:inline>,
                                       alternate with empty ones.
-                                      Proceeding from the outer to the inner frame, the repeating decoration motifs are <fo:inline id="d1e1696">criss-cross</fo:inline> (two variants),
-                                        <fo:inline id="d1e1699">wavy line</fo:inline>, and <fo:inline id="d1e1702">straight strapwork</fo:inline> elements.
-                                      The cross is formed by curved dotted lines between <fo:inline id="d1e1706">single straight lines</fo:inline>.
-                                      At the ends of the arms of the cross there are <fo:inline id="d1e1709">corni-form</fo:inline> motifs and three <fo:inline id="d1e1712">double circles</fo:inline>.
+                                      Proceeding from the outer to the inner frame, the repeating decoration motifs are <fo:inline id="d1e1695">criss-cross</fo:inline> (two variants),
+                                        <fo:inline id="d1e1698">wavy line</fo:inline>, and <fo:inline id="d1e1701">straight strapwork</fo:inline> elements.
+                                      The cross is formed by curved dotted lines between <fo:inline id="d1e1705">single straight lines</fo:inline>.
+                                      At the ends of the arms of the cross there are <fo:inline id="d1e1708">corni-form</fo:inline> motifs and three <fo:inline id="d1e1711">double circles</fo:inline>.
                                       Double circles are also stamped at the intersections of the triple straight lines.
                                       Triple straight lines delimit six areas within the central panel.
                                       In the areas at the foot of the cross, the triple fillets form two triangles surmounted by five double circles.
-                                      Just above, two <fo:inline id="d1e1715">grids</fo:inline> are impressed.
+                                      Just above, two <fo:inline id="d1e1714">grids</fo:inline> are impressed.
                                       In the areas at the top, the straight lines cross each other to form two 6-pointed stars.
                                       Triple straight lines decorate the turn-ins where they form concentric frames, and the spine where they cross each other diagonally.
                                       Double circles decorate the edges of the boards.
                                     
-                                      <fo:inline id="d1e1722">Slit-braid</fo:inline> endbands are present.
+                                      <fo:inline id="d1e1721">Slit-braid</fo:inline> endbands are present.
                                     
                                   Chainstitch sewing on four sewing stations (two pairs); periodic fold pattern. Two S-plied threads are used.
                                   The sewing starts from the first quire where, for each pair of sewing stations, there is one length of thread in the centre-fold,
@@ -1704,11 +1704,11 @@
                                     is present.
                                 
                                     Threads of various colours are inserted in the outer margins for navigating the text.
-                                    More specifically, a red <fo:inline id="d1e1744">leaf string marker</fo:inline> is inserted in the lower margin of fol. 86 and a
-                                    uncoloured <fo:inline id="d1e1749">leaf string marker</fo:inline> is inserted in the upper margin of fols 104.
-                                    Disjoint bifolios have been repaired with overcasting, e.g. fols 51–53 or by sewing parchment <fo:inline id="d1e1757">guards</fo:inline> with <fo:inline id="d1e1760">side stitches</fo:inline>
-                                    along the <fo:inline id="d1e1763">spine fold</fo:inline> of the quires, e.g. quire 18.
-                                    The manuscript is wrapped in a modern textile embroidered with two lions and probably purchased by <fo:inline id="d1e1769PRS5782JuelJen">Bent Juel-Jensen</fo:inline>.
+                                    More specifically, a red <fo:inline id="d1e1743">leaf string marker</fo:inline> is inserted in the lower margin of fol. 86 and a
+                                    uncoloured <fo:inline id="d1e1748">leaf string marker</fo:inline> is inserted in the upper margin of fols 104.
+                                    Disjoint bifolios have been repaired with overcasting, e.g. fols 51–53 or by sewing parchment <fo:inline id="d1e1756">guards</fo:inline> with <fo:inline id="d1e1759">side stitches</fo:inline>
+                                    along the <fo:inline id="d1e1762">spine fold</fo:inline> of the quires, e.g. quire 18.
+                                    The manuscript is wrapped in a modern textile embroidered with two lions and probably purchased by <fo:inline id="d1e1768PRS5782JuelJen">Bent Juel-Jensen</fo:inline>.
                                 </fo:block>
          <fo:block space-before="2mm" white-space-collapse="true">
             <fo:block font-style="italic"
@@ -1828,11 +1828,11 @@
                         <fo:block hyphenate="true"><!-- {fo:tei2fo($handnote/tei:seg[@type='script'])}{' '}-->1600–1799 (scribe: Zaṗarāqliṭos) . Fine and regular handwriting. Regularly spaced characters.<fo:block>Ink: Black, red.</fo:block>
                            <fo:block>Rubrication: 
                                     Incipits (one word to one or several lines, consecutive or alternating with black lines in different groupings);
-                                    captions of miniatures; holy names (<fo:inline id="d1e1098PRS6819Mary">St Mary</fo:inline>, <fo:inline id="d1e1100PRS4377Gabriel">Gabriel</fo:inline>,
-                                    rarely <fo:inline id="d1e1102PRS5684JesusCh">Jesus Christ</fo:inline>); the names of individuals related to the production of
-                                    the manuscript (<fo:inline id="d1e1104PRS12911KidanaK">Kidāna Krǝstos</fo:inline>,
-                                    <fo:inline id="d1e1106PRS13031WaldaA">Walda ʾAbib</fo:inline>, <fo:inline id="d1e1109PRS12964Gorgoryos">Gorgoryos</fo:inline>
-                              <fo:inline id="d1e1111PRS13026KenfaM">Kǝnfa Mikāʾel</fo:inline>); numerals; text dividers; elements of punctuation signs.
+                                    captions of miniatures; holy names (<fo:inline id="d1e1097PRS6819Mary">St Mary</fo:inline>, <fo:inline id="d1e1099PRS4377Gabriel">Gabriel</fo:inline>,
+                                    rarely <fo:inline id="d1e1101PRS5684JesusCh">Jesus Christ</fo:inline>); the names of individuals related to the production of
+                                    the manuscript (<fo:inline id="d1e1103PRS12911KidanaK">Kidāna Krǝstos</fo:inline>,
+                                    <fo:inline id="d1e1105PRS13031WaldaA">Walda ʾAbib</fo:inline>, <fo:inline id="d1e1108PRS12964Gorgoryos">Gorgoryos</fo:inline>
+                              <fo:inline id="d1e1110PRS13026KenfaM">Kǝnfa Mikāʾel</fo:inline>); numerals; text dividers; elements of punctuation signs.
                                 </fo:block>
                            <fo:block>Abbreviations: <fo:list-block provisional-distance-between-starts="6mm"
                                              provisional-label-separation="6mm"
@@ -1894,16 +1894,16 @@
          <fo:block margin-top="3mm" margin-bottom="3mm" white-space-collapse="true">The decorative frame on fol. 4r marks
                                 the incipit and is painted in a style associated with works produced in the historical region
                                 of Lasta around 1700.
-                                The manuscript contains twenty framed miniatures in the <fo:inline id="d1e1167">Second Gondarine Style</fo:inline>
+                                The manuscript contains twenty framed miniatures in the <fo:inline id="d1e1166">Second Gondarine Style</fo:inline>
                    that appear to have been executed by the same hand. The style of the miniatures bears comparison with that of firmly dated manuscripts
                    such as MS London, British Library, Or. 607 and MS London, British Library, Or. 646 suggesting that they were executed around the
                     mid-eighteenth century
                        that are extensively illustrated with scenes inspired by the life and miracles of St George (<inline xmlns="http://www.w3.org/1999/XSL/Format">‘George of Lydda: Iconography of St. George in Ethiopia’, <inline font-style="italic">EAe</inline>, II (2005), 764b–766b (E. Balicka-Witakowska)</inline>;
                        Bosc-Tiessé 2008,  145–169 ).
                    Further difficulties arise from the inconsistent use of attributes:
-                       <fo:inline id="d1e1188PRS13193Giyorgis">St George</fo:inline>, for example, at times has no halo.
+                       <fo:inline id="d1e1187PRS13193Giyorgis">St George</fo:inline>, for example, at times has no halo.
                                 Most miniatures take up a full page, but some ½ or less (e.g 4v, 146v).
-                                In all likelihood, this manuscript was scribed and decorated by  <fo:inline id="d1e1193PRS13458GabraK">Gabra Krǝstos</fo:inline>.
+                                In all likelihood, this manuscript was scribed and decorated by  <fo:inline id="d1e1192PRS13458GabraK">Gabra Krǝstos</fo:inline>.
                  </fo:block>
          <fo:block space-after="3mm"
                    space-before="2mm"
@@ -1912,10 +1912,10 @@
          <fo:block provisional-label-separation="1em"
                    provisional-distance-between-starts="2em">
             <fo:inline>(1) Fols 3v–4r: <fo:inline> The Trinity on the verso is framed
-                      by an octagon and surrounded by the <fo:inline id="d1e1206">Tetramorph</fo:inline> arranged in the
+                      by an octagon and surrounded by the <fo:inline id="d1e1205">Tetramorph</fo:inline> arranged in the
                       Angel, Eagle, Ox and Lion order. On the recto, the Twenty-Four Elders from the Book of Revelation,
-                      bearing <fo:inline id="d1e1209">censers</fo:inline> and <fo:inline id="d1e1212">crosses</fo:inline>, turn their gaze towards the opposite page.
-                          <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">​ዳግ​ማዊ፡ ​ንጉ​ሥነ፡ <fo:inline id="d1e1217PRS5617IyasuII">​ኢያ​ሱ፡ ​ብር​ሃን፡ ​ሰገ​ድ።</fo:inline>
+                      bearing <fo:inline id="d1e1208">censers</fo:inline> and <fo:inline id="d1e1211">crosses</fo:inline>, turn their gaze towards the opposite page.
+                          <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">​ዳግ​ማዊ፡ ​ንጉ​ሥነ፡ <fo:inline id="d1e1216PRS5617IyasuII">​ኢያ​ሱ፡ ​ብር​ሃን፡ ​ሰገ​ድ።</fo:inline>
                   </fo:inline>
                   <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">​ዘከመ ፥  ​ነግሠ ፥ 
                               ​ንጉ​ሥ፡ ​ኢያ​ሱ፡ <fo:inline>ብርነገሥት (!)</fo:inline>፥  ​ወነ​በረ፡ ​በመ​ንበ​ረ፡ ​አቡሁ ፥ 
@@ -1927,30 +1927,30 @@
                </fo:inline>
             </fo:inline>
             <fo:inline>(2) Fol. 82v: <fo:inline>
-                  <fo:inline id="d1e1274PRS1246AbibBu">
+                  <fo:inline id="d1e1273PRS1246AbibBu">
                      <fo:inline font-style="italic">Abuna</fo:inline> ʾAbib</fo:inline> casts himself from a tree
-on to a cluster of blades. His namesake, <fo:inline id="d1e1279">
-                     <fo:inline id="d1e1280PRS1246AbibBu">Bulā</fo:inline>
+on to a cluster of blades. His namesake, <fo:inline id="d1e1278">
+                     <fo:inline id="d1e1279PRS1246AbibBu">Bulā</fo:inline>
                   </fo:inline>, is in proskynesis
 beneath him.
 <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">
-                     <fo:inline id="d1e1283PRS1246AbibBu">
+                     <fo:inline id="d1e1282PRS1246AbibBu">
                         <fo:inline font-style="italic">​አቡ​ነ፡</fo:inline>​አቢ​ብ፡</fo:inline>
                   </fo:inline>
-                  <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">​ዘከ​መ፡ ​ተማ​ኅፀ​ነ፡ <fo:inline id="d1e1290PRS13031WaldaA">​ወል​ደ፡ ​አቢ​ብ፡</fo:inline>
+                  <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">​ዘከ​መ፡ ​ተማ​ኅፀ​ነ፡ <fo:inline id="d1e1289PRS13031WaldaA">​ወል​ደ፡ ​አቢ​ብ፡</fo:inline>
                   </fo:inline>
                </fo:inline>
             </fo:inline>
-            <fo:inline>(3) Fol. 6v: <fo:inline>The Crucifixion with <fo:inline id="d1e1300PRS6819Mary">Mary</fo:inline> and <fo:inline id="d1e1303PRS5695John">John</fo:inline>
+            <fo:inline>(3) Fol. 6v: <fo:inline>The Crucifixion with <fo:inline id="d1e1299PRS6819Mary">Mary</fo:inline> and <fo:inline id="d1e1302PRS5695John">John</fo:inline>
                                     weeping at the sides of the cross.
                                     <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">​ስእ​ለ፡ ​ስቅ​ለት፡</fo:inline>
                                     On the cross: <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">
-                     <fo:inline id="d1e1310PRS5684JesusCh">​ኢያ​ሱስ፡</fo:inline> ​ናዝ​ራዊ፡ ​ንጉ</fo:inline>
+                     <fo:inline id="d1e1309PRS5684JesusCh">​ኢያ​ሱስ፡</fo:inline> ​ናዝ​ራዊ፡ ​ንጉ</fo:inline>
                                     On the cross: <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">
-                     <fo:inline id="d1e1315PRS5684JesusCh">​ኢያ​ሱስ፡</fo:inline> ​ናዝ​ራዊ፡ ​ንጉ​ሠ፡ ​ኢይ​ሁድ</fo:inline>
-                                    Above <fo:inline id="d1e1320PRS5695John">John</fo:inline> and the cross: <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">​ብካ​የ፡ <fo:inline id="d1e1325PRS5695John">​ዮሐ​ንስ</fo:inline>
+                     <fo:inline id="d1e1314PRS5684JesusCh">​ኢያ​ሱስ፡</fo:inline> ​ናዝ​ራዊ፡ ​ንጉ​ሠ፡ ​ኢይ​ሁድ</fo:inline>
+                                    Above <fo:inline id="d1e1319PRS5695John">John</fo:inline> and the cross: <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">​ብካ​የ፡ <fo:inline id="d1e1324PRS5695John">​ዮሐ​ንስ</fo:inline>
                   </fo:inline>
-                                    Above <fo:inline id="d1e1328PRS6819Mary">Mary</fo:inline>: <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">​ብካ​የ፡ <fo:inline id="d1e1333PRS6819Mary">​ማር​ያም</fo:inline>
+                                    Above <fo:inline id="d1e1327PRS6819Mary">Mary</fo:inline>: <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">​ብካ​የ፡ <fo:inline id="d1e1332PRS6819Mary">​ማር​ያም</fo:inline>
                   </fo:inline>
                </fo:inline>
             </fo:inline>
@@ -1983,14 +1983,14 @@ beneath him.
                       page-break-inside="avoid"
                       page-break-after="avoid">Other details</fo:block>
                                     Threads of various colours are inserted in the outer margins for navigating the text.
-                                    More specifically, a red <fo:inline id="d1e1744">leaf string marker</fo:inline> is inserted in the lower margin of fol. 86 and a
-                                    uncoloured <fo:inline id="d1e1749">leaf string marker</fo:inline> is inserted in the upper margin of fols 104.
-                                    Disjoint bifolios have been repaired with overcasting, e.g. fols 51–53 or by sewing parchment <fo:inline id="d1e1757">guards</fo:inline> with <fo:inline id="d1e1760">side stitches</fo:inline>
-                                    along the <fo:inline id="d1e1763">spine fold</fo:inline> of the quires, e.g. quire 18.
-                                    The manuscript is wrapped in a modern textile embroidered with two lions and probably purchased by <fo:inline id="d1e1769PRS5782JuelJen">Bent Juel-Jensen</fo:inline>.
+                                    More specifically, a red <fo:inline id="d1e1743">leaf string marker</fo:inline> is inserted in the lower margin of fol. 86 and a
+                                    uncoloured <fo:inline id="d1e1748">leaf string marker</fo:inline> is inserted in the upper margin of fols 104.
+                                    Disjoint bifolios have been repaired with overcasting, e.g. fols 51–53 or by sewing parchment <fo:inline id="d1e1756">guards</fo:inline> with <fo:inline id="d1e1759">side stitches</fo:inline>
+                                    along the <fo:inline id="d1e1762">spine fold</fo:inline> of the quires, e.g. quire 18.
+                                    The manuscript is wrapped in a modern textile embroidered with two lions and probably purchased by <fo:inline id="d1e1768PRS5782JuelJen">Bent Juel-Jensen</fo:inline>.
                                 <fo:block>Few tears resulting from parchment making are found on fols 133, 176, 202
                                         and have been repaired by sewing. Fol. 14 is cut off after the first column.
-                                        <fo:inline id="d1e742PRS6665Mangasa">Leul Ras Mangashia Seyoum</fo:inline>, who provided his expertise on the manuscript to Bent Juel-Jensen,
+                                        <fo:inline id="d1e741PRS6665Mangasa">Leul Ras Mangashia Seyoum</fo:inline>, who provided his expertise on the manuscript to Bent Juel-Jensen,
                                         takes the material to be horse vellum (cp.
                                         Juel-Jensen 1981,  65).</fo:block>
             <fo:block/>
@@ -2017,12 +2017,12 @@ beneath him.
             <fo:block>
                              The
                             date of production, taking into account the handwriting and the frame on fol. 4r,
-                            is probably a period between the mid-seventeenth to mid-eighteenth century. The name of <fo:inline id="d1e1784PRS12973Rehr">Rǝḫruḫ Krǝstos</fo:inline> is mentioned in the
+                            is probably a period between the mid-seventeenth to mid-eighteenth century. The name of <fo:inline id="d1e1783PRS12973Rehr">Rǝḫruḫ Krǝstos</fo:inline> is mentioned in the
                             supplication formulas throughout the manuscript following the phrase
                             <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">​ገበ​ርከ፡</fo:inline> ‘your servant’. This person
                             was either the patron, the owner, the donor or the scribe of the
                             manuscript. </fo:block>
-            <fo:block>Bought by <fo:inline id="d1e1793PRS5782JuelJen">Bent Juel-Jensen</fo:inline> at auction on 26 November 1985, according to a sale receipt.
+            <fo:block>Bought by <fo:inline id="d1e1792PRS5782JuelJen">Bent Juel-Jensen</fo:inline> at auction on 26 November 1985, according to a sale receipt.
                             The circumstances of the acquisition are also described in Juel-Jensen 1987,  220–224.</fo:block>
             <fo:block>It was acquired by the Bodleian Library in 2012.</fo:block>
          </fo:block>
@@ -2194,8 +2194,8 @@ beneath him.
                      <fo:inline>ʾAmmǝḫā Śǝllāse, deacon</fo:inline>
                   </fo:basic-link>
                </fo:block>
-               <fo:block start-indent="3mm">PRS12944AmhaSe: <fo:basic-link internal-destination="d1e712PRS12944AmhaSe">
-                     <fo:page-number-citation ref-id="d1e712PRS12944AmhaSe"/>
+               <fo:block start-indent="3mm">PRS12944AmhaSe: <fo:basic-link internal-destination="d1e711PRS12944AmhaSe">
+                     <fo:page-number-citation ref-id="d1e711PRS12944AmhaSe"/>
                   </fo:basic-link>
                </fo:block>
             </fo:block>
@@ -2205,12 +2205,12 @@ beneath him.
                      <fo:inline>Bent Juel-Jensen</fo:inline>
                   </fo:basic-link>
                </fo:block>
-               <fo:block start-indent="3mm">PRS5782JuelJen: <fo:basic-link internal-destination="d1e1769PRS5782JuelJen">
-                     <fo:page-number-citation ref-id="d1e1769PRS5782JuelJen"/>
-                  </fo:basic-link>, <fo:basic-link internal-destination="d1e686PRS5782JuelJen">
-                     <fo:page-number-citation ref-id="d1e686PRS5782JuelJen"/>
-                  </fo:basic-link>, <fo:basic-link internal-destination="d1e705PRS5782JuelJen">
-                     <fo:page-number-citation ref-id="d1e705PRS5782JuelJen"/>
+               <fo:block start-indent="3mm">PRS5782JuelJen: <fo:basic-link internal-destination="d1e1768PRS5782JuelJen">
+                     <fo:page-number-citation ref-id="d1e1768PRS5782JuelJen"/>
+                  </fo:basic-link>, <fo:basic-link internal-destination="d1e685PRS5782JuelJen">
+                     <fo:page-number-citation ref-id="d1e685PRS5782JuelJen"/>
+                  </fo:basic-link>, <fo:basic-link internal-destination="d1e704PRS5782JuelJen">
+                     <fo:page-number-citation ref-id="d1e704PRS5782JuelJen"/>
                   </fo:basic-link>
                </fo:block>
             </fo:block>
@@ -2220,12 +2220,12 @@ beneath him.
                      <fo:inline>Bulā</fo:inline>
                   </fo:basic-link>
                </fo:block>
-               <fo:block start-indent="3mm">PRS1246AbibBu: <fo:basic-link internal-destination="d1e1274PRS1246AbibBu">
-                     <fo:page-number-citation ref-id="d1e1274PRS1246AbibBu"/>
-                  </fo:basic-link>, <fo:basic-link internal-destination="d1e1280PRS1246AbibBu">
-                     <fo:page-number-citation ref-id="d1e1280PRS1246AbibBu"/>
-                  </fo:basic-link>, <fo:basic-link internal-destination="d1e1283PRS1246AbibBu">
-                     <fo:page-number-citation ref-id="d1e1283PRS1246AbibBu"/>
+               <fo:block start-indent="3mm">PRS1246AbibBu: <fo:basic-link internal-destination="d1e1273PRS1246AbibBu">
+                     <fo:page-number-citation ref-id="d1e1273PRS1246AbibBu"/>
+                  </fo:basic-link>, <fo:basic-link internal-destination="d1e1279PRS1246AbibBu">
+                     <fo:page-number-citation ref-id="d1e1279PRS1246AbibBu"/>
+                  </fo:basic-link>, <fo:basic-link internal-destination="d1e1282PRS1246AbibBu">
+                     <fo:page-number-citation ref-id="d1e1282PRS1246AbibBu"/>
                   </fo:basic-link>
                </fo:block>
             </fo:block>
@@ -2235,8 +2235,8 @@ beneath him.
                      <fo:inline>Gabra Krǝstos</fo:inline>
                   </fo:basic-link>
                </fo:block>
-               <fo:block start-indent="3mm">PRS13458GabraK: <fo:basic-link internal-destination="d1e1193PRS13458GabraK">
-                     <fo:page-number-citation ref-id="d1e1193PRS13458GabraK"/>
+               <fo:block start-indent="3mm">PRS13458GabraK: <fo:basic-link internal-destination="d1e1192PRS13458GabraK">
+                     <fo:page-number-citation ref-id="d1e1192PRS13458GabraK"/>
                   </fo:basic-link>
                </fo:block>
             </fo:block>
@@ -2246,8 +2246,8 @@ beneath him.
                      <fo:inline>Giyorgis</fo:inline>
                   </fo:basic-link>
                </fo:block>
-               <fo:block start-indent="3mm">PRS13193Giyorgis: <fo:basic-link internal-destination="d1e1188PRS13193Giyorgis">
-                     <fo:page-number-citation ref-id="d1e1188PRS13193Giyorgis"/>
+               <fo:block start-indent="3mm">PRS13193Giyorgis: <fo:basic-link internal-destination="d1e1187PRS13193Giyorgis">
+                     <fo:page-number-citation ref-id="d1e1187PRS13193Giyorgis"/>
                   </fo:basic-link>
                </fo:block>
             </fo:block>
@@ -2257,8 +2257,8 @@ beneath him.
                      <fo:inline>Gorgoryos</fo:inline>
                   </fo:basic-link>
                </fo:block>
-               <fo:block start-indent="3mm">PRS12964Gorgoryos: <fo:basic-link internal-destination="d1e2076PRS12964Gorgoryos">
-                     <fo:page-number-citation ref-id="d1e2076PRS12964Gorgoryos"/>
+               <fo:block start-indent="3mm">PRS12964Gorgoryos: <fo:basic-link internal-destination="d1e2075PRS12964Gorgoryos">
+                     <fo:page-number-citation ref-id="d1e2075PRS12964Gorgoryos"/>
                   </fo:basic-link>
                </fo:block>
             </fo:block>
@@ -2268,8 +2268,8 @@ beneath him.
                      <fo:inline>ʾIyāsu II, Emperor</fo:inline>
                   </fo:basic-link>
                </fo:block>
-               <fo:block start-indent="3mm">PRS5617IyasuII: <fo:basic-link internal-destination="d1e1217PRS5617IyasuII">
-                     <fo:page-number-citation ref-id="d1e1217PRS5617IyasuII"/>
+               <fo:block start-indent="3mm">PRS5617IyasuII: <fo:basic-link internal-destination="d1e1216PRS5617IyasuII">
+                     <fo:page-number-citation ref-id="d1e1216PRS5617IyasuII"/>
                   </fo:basic-link>, <fo:basic-link internal-destination="d1e329PRS5617IyasuII">
                      <fo:page-number-citation ref-id="d1e329PRS5617IyasuII"/>
                   </fo:basic-link>
@@ -2281,10 +2281,10 @@ beneath him.
                      <fo:inline>Jesus Christ</fo:inline>
                   </fo:basic-link>
                </fo:block>
-               <fo:block start-indent="3mm">PRS5684JesusCh: <fo:basic-link internal-destination="d1e1310PRS5684JesusCh">
-                     <fo:page-number-citation ref-id="d1e1310PRS5684JesusCh"/>
-                  </fo:basic-link>, <fo:basic-link internal-destination="d1e1315PRS5684JesusCh">
-                     <fo:page-number-citation ref-id="d1e1315PRS5684JesusCh"/>
+               <fo:block start-indent="3mm">PRS5684JesusCh: <fo:basic-link internal-destination="d1e1309PRS5684JesusCh">
+                     <fo:page-number-citation ref-id="d1e1309PRS5684JesusCh"/>
+                  </fo:basic-link>, <fo:basic-link internal-destination="d1e1314PRS5684JesusCh">
+                     <fo:page-number-citation ref-id="d1e1314PRS5684JesusCh"/>
                   </fo:basic-link>
                </fo:block>
             </fo:block>
@@ -2294,12 +2294,12 @@ beneath him.
                      <fo:inline>John, Apostle, Evangelist</fo:inline>
                   </fo:basic-link>
                </fo:block>
-               <fo:block start-indent="3mm">PRS5695John: <fo:basic-link internal-destination="d1e1303PRS5695John">
-                     <fo:page-number-citation ref-id="d1e1303PRS5695John"/>
-                  </fo:basic-link>, <fo:basic-link internal-destination="d1e1320PRS5695John">
-                     <fo:page-number-citation ref-id="d1e1320PRS5695John"/>
-                  </fo:basic-link>, <fo:basic-link internal-destination="d1e1325PRS5695John">
-                     <fo:page-number-citation ref-id="d1e1325PRS5695John"/>
+               <fo:block start-indent="3mm">PRS5695John: <fo:basic-link internal-destination="d1e1302PRS5695John">
+                     <fo:page-number-citation ref-id="d1e1302PRS5695John"/>
+                  </fo:basic-link>, <fo:basic-link internal-destination="d1e1319PRS5695John">
+                     <fo:page-number-citation ref-id="d1e1319PRS5695John"/>
+                  </fo:basic-link>, <fo:basic-link internal-destination="d1e1324PRS5695John">
+                     <fo:page-number-citation ref-id="d1e1324PRS5695John"/>
                   </fo:basic-link>
                </fo:block>
             </fo:block>
@@ -2309,14 +2309,14 @@ beneath him.
                      <fo:inline>Kidāna Krǝstos</fo:inline>
                   </fo:basic-link>
                </fo:block>
-               <fo:block start-indent="3mm">PRS12911KidanaK: <fo:basic-link internal-destination="d1e1371PRS12911KidanaK">
-                     <fo:page-number-citation ref-id="d1e1371PRS12911KidanaK"/>
-                  </fo:basic-link>, <fo:basic-link internal-destination="d1e1378PRS12911KidanaK">
-                     <fo:page-number-citation ref-id="d1e1378PRS12911KidanaK"/>
-                  </fo:basic-link>, <fo:basic-link internal-destination="d1e2041PRS12911KidanaK">
-                     <fo:page-number-citation ref-id="d1e2041PRS12911KidanaK"/>
-                  </fo:basic-link>, <fo:basic-link internal-destination="d1e2129PRS12911KidanaK">
-                     <fo:page-number-citation ref-id="d1e2129PRS12911KidanaK"/>
+               <fo:block start-indent="3mm">PRS12911KidanaK: <fo:basic-link internal-destination="d1e1370PRS12911KidanaK">
+                     <fo:page-number-citation ref-id="d1e1370PRS12911KidanaK"/>
+                  </fo:basic-link>, <fo:basic-link internal-destination="d1e1377PRS12911KidanaK">
+                     <fo:page-number-citation ref-id="d1e1377PRS12911KidanaK"/>
+                  </fo:basic-link>, <fo:basic-link internal-destination="d1e2040PRS12911KidanaK">
+                     <fo:page-number-citation ref-id="d1e2040PRS12911KidanaK"/>
+                  </fo:basic-link>, <fo:basic-link internal-destination="d1e2128PRS12911KidanaK">
+                     <fo:page-number-citation ref-id="d1e2128PRS12911KidanaK"/>
                   </fo:basic-link>
                </fo:block>
             </fo:block>
@@ -2326,8 +2326,8 @@ beneath him.
                      <fo:inline>Mangašā Śǝyyum, rās</fo:inline>
                   </fo:basic-link>
                </fo:block>
-               <fo:block start-indent="3mm">PRS6665Mangasa: <fo:basic-link internal-destination="d1e742PRS6665Mangasa">
-                     <fo:page-number-citation ref-id="d1e742PRS6665Mangasa"/>
+               <fo:block start-indent="3mm">PRS6665Mangasa: <fo:basic-link internal-destination="d1e741PRS6665Mangasa">
+                     <fo:page-number-citation ref-id="d1e741PRS6665Mangasa"/>
                   </fo:basic-link>
                </fo:block>
             </fo:block>
@@ -2337,10 +2337,10 @@ beneath him.
                      <fo:inline>Mary Juel-Jensen</fo:inline>
                   </fo:basic-link>
                </fo:block>
-               <fo:block start-indent="3mm">PRS12946MaryamMary: <fo:basic-link internal-destination="d1e690PRS12946MaryamMary">
-                     <fo:page-number-citation ref-id="d1e690PRS12946MaryamMary"/>
-                  </fo:basic-link>, <fo:basic-link internal-destination="d1e707PRS12946MaryamMary">
-                     <fo:page-number-citation ref-id="d1e707PRS12946MaryamMary"/>
+               <fo:block start-indent="3mm">PRS12946MaryamMary: <fo:basic-link internal-destination="d1e689PRS12946MaryamMary">
+                     <fo:page-number-citation ref-id="d1e689PRS12946MaryamMary"/>
+                  </fo:basic-link>, <fo:basic-link internal-destination="d1e706PRS12946MaryamMary">
+                     <fo:page-number-citation ref-id="d1e706PRS12946MaryamMary"/>
                   </fo:basic-link>
                </fo:block>
             </fo:block>
@@ -2350,8 +2350,8 @@ beneath him.
                      <fo:inline>PRS21944AmhaSe</fo:inline>
                   </fo:basic-link>
                </fo:block>
-               <fo:block start-indent="3mm">PRS21944AmhaSe: <fo:basic-link internal-destination="d1e697PRS21944AmhaSe">
-                     <fo:page-number-citation ref-id="d1e697PRS21944AmhaSe"/>
+               <fo:block start-indent="3mm">PRS21944AmhaSe: <fo:basic-link internal-destination="d1e696PRS21944AmhaSe">
+                     <fo:page-number-citation ref-id="d1e696PRS21944AmhaSe"/>
                   </fo:basic-link>
                </fo:block>
             </fo:block>
@@ -2361,8 +2361,8 @@ beneath him.
                      <fo:inline>Rǝḫruḫ Krǝstos</fo:inline>
                   </fo:basic-link>
                </fo:block>
-               <fo:block start-indent="3mm">PRS12973Rehr: <fo:basic-link internal-destination="d1e1784PRS12973Rehr">
-                     <fo:page-number-citation ref-id="d1e1784PRS12973Rehr"/>
+               <fo:block start-indent="3mm">PRS12973Rehr: <fo:basic-link internal-destination="d1e1783PRS12973Rehr">
+                     <fo:page-number-citation ref-id="d1e1783PRS12973Rehr"/>
                   </fo:basic-link>
                </fo:block>
             </fo:block>
@@ -2372,12 +2372,12 @@ beneath him.
                      <fo:inline>St Mary</fo:inline>
                   </fo:basic-link>
                </fo:block>
-               <fo:block start-indent="3mm">PRS6819Mary: <fo:basic-link internal-destination="d1e1300PRS6819Mary">
-                     <fo:page-number-citation ref-id="d1e1300PRS6819Mary"/>
-                  </fo:basic-link>, <fo:basic-link internal-destination="d1e1328PRS6819Mary">
-                     <fo:page-number-citation ref-id="d1e1328PRS6819Mary"/>
-                  </fo:basic-link>, <fo:basic-link internal-destination="d1e1333PRS6819Mary">
-                     <fo:page-number-citation ref-id="d1e1333PRS6819Mary"/>
+               <fo:block start-indent="3mm">PRS6819Mary: <fo:basic-link internal-destination="d1e1299PRS6819Mary">
+                     <fo:page-number-citation ref-id="d1e1299PRS6819Mary"/>
+                  </fo:basic-link>, <fo:basic-link internal-destination="d1e1327PRS6819Mary">
+                     <fo:page-number-citation ref-id="d1e1327PRS6819Mary"/>
+                  </fo:basic-link>, <fo:basic-link internal-destination="d1e1332PRS6819Mary">
+                     <fo:page-number-citation ref-id="d1e1332PRS6819Mary"/>
                   </fo:basic-link>
                </fo:block>
             </fo:block>
@@ -2387,8 +2387,8 @@ beneath him.
                      <fo:inline>Walda ʾAbib</fo:inline>
                   </fo:basic-link>
                </fo:block>
-               <fo:block start-indent="3mm">PRS13031WaldaA: <fo:basic-link internal-destination="d1e1290PRS13031WaldaA">
-                     <fo:page-number-citation ref-id="d1e1290PRS13031WaldaA"/>
+               <fo:block start-indent="3mm">PRS13031WaldaA: <fo:basic-link internal-destination="d1e1289PRS13031WaldaA">
+                     <fo:page-number-citation ref-id="d1e1289PRS13031WaldaA"/>
                   </fo:basic-link>
                </fo:block>
             </fo:block>
@@ -2398,8 +2398,8 @@ beneath him.
                      <fo:inline>Yosāb II, metropolitan</fo:inline>
                   </fo:basic-link>
                </fo:block>
-               <fo:block start-indent="3mm">PRS10450YosabI: <fo:basic-link internal-destination="d1e1420PRS10450YosabI">
-                     <fo:page-number-citation ref-id="d1e1420PRS10450YosabI"/>
+               <fo:block start-indent="3mm">PRS10450YosabI: <fo:basic-link internal-destination="d1e1419PRS10450YosabI">
+                     <fo:page-number-citation ref-id="d1e1419PRS10450YosabI"/>
                   </fo:basic-link>
                </fo:block>
             </fo:block>
@@ -2419,10 +2419,10 @@ beneath him.
                   </fo:basic-link>
                </fo:block>
                <fo:block>INS0101MadhaneAlam:
-                                                            <fo:basic-link internal-destination="d1e1615INS0101MadhaneAlam">
-                     <fo:page-number-citation ref-id="d1e1615INS0101MadhaneAlam"/>
-                  </fo:basic-link>, <fo:basic-link internal-destination="d1e1620INS0101MadhaneAlam">
-                     <fo:page-number-citation ref-id="d1e1620INS0101MadhaneAlam"/>
+                                                            <fo:basic-link internal-destination="d1e1614INS0101MadhaneAlam">
+                     <fo:page-number-citation ref-id="d1e1614INS0101MadhaneAlam"/>
+                  </fo:basic-link>, <fo:basic-link internal-destination="d1e1619INS0101MadhaneAlam">
+                     <fo:page-number-citation ref-id="d1e1619INS0101MadhaneAlam"/>
                   </fo:basic-link>
                </fo:block>
             </fo:block>
@@ -2433,10 +2433,10 @@ beneath him.
                   </fo:basic-link>
                </fo:block>
                <fo:block>LOC4505Manawe:
-                                                            <fo:basic-link internal-destination="d1e700LOC4505Manawe">
-                     <fo:page-number-citation ref-id="d1e700LOC4505Manawe"/>
-                  </fo:basic-link>, <fo:basic-link internal-destination="d1e715LOC4505Manawe">
-                     <fo:page-number-citation ref-id="d1e715LOC4505Manawe"/>
+                                                            <fo:basic-link internal-destination="d1e699LOC4505Manawe">
+                     <fo:page-number-citation ref-id="d1e699LOC4505Manawe"/>
+                  </fo:basic-link>, <fo:basic-link internal-destination="d1e714LOC4505Manawe">
+                     <fo:page-number-citation ref-id="d1e714LOC4505Manawe"/>
                   </fo:basic-link>
                </fo:block>
             </fo:block>
@@ -2459,8 +2459,8 @@ beneath him.
                   </fo:basic-link>
                </fo:block>
                <fo:block>LOC5882Tamben:
-                                                            <fo:basic-link internal-destination="d1e719LOC5882Tamben">
-                     <fo:page-number-citation ref-id="d1e719LOC5882Tamben"/>
+                                                            <fo:basic-link internal-destination="d1e718LOC5882Tamben">
+                     <fo:page-number-citation ref-id="d1e718LOC5882Tamben"/>
                   </fo:basic-link>
                </fo:block>
             </fo:block>
@@ -2480,8 +2480,8 @@ beneath him.
                   </fo:basic-link>
                </fo:block>
                <fo:block start-indent="5mm">CAe 1099:
-                                                        <fo:basic-link internal-destination="d1e1551LIT1099Anapho">
-                     <fo:page-number-citation ref-id="d1e1551LIT1099Anapho"/>
+                                                        <fo:basic-link internal-destination="d1e1550LIT1099Anapho">
+                     <fo:page-number-citation ref-id="d1e1550LIT1099Anapho"/>
                   </fo:basic-link>
                </fo:block>
             </fo:block>
@@ -2492,8 +2492,8 @@ beneath him.
                   </fo:basic-link>
                </fo:block>
                <fo:block start-indent="5mm">CAe 3093:
-                                                        <fo:basic-link internal-destination="d1e429LIT3093RepCh373">
-                     <fo:page-number-citation ref-id="d1e429LIT3093RepCh373"/>
+                                                        <fo:basic-link internal-destination="d1e428LIT3093RepCh373">
+                     <fo:page-number-citation ref-id="d1e428LIT3093RepCh373"/>
                   </fo:basic-link>
                </fo:block>
             </fo:block>
@@ -2504,8 +2504,8 @@ beneath him.
                   </fo:basic-link>
                </fo:block>
                <fo:block start-indent="5mm">CAe 3517:
-                                                        <fo:basic-link internal-destination="d1e608LIT3517Epistle">
-                     <fo:page-number-citation ref-id="d1e608LIT3517Epistle"/>
+                                                        <fo:basic-link internal-destination="d1e607LIT3517Epistle">
+                     <fo:page-number-citation ref-id="d1e607LIT3517Epistle"/>
                   </fo:basic-link>
                </fo:block>
             </fo:block>
@@ -2516,8 +2516,8 @@ beneath him.
                   </fo:basic-link>
                </fo:block>
                <fo:block start-indent="5mm">CAe 6702:
-                                                        <fo:basic-link internal-destination="d1e1510LIT6702MashafaKobor">
-                     <fo:page-number-citation ref-id="d1e1510LIT6702MashafaKobor"/>
+                                                        <fo:basic-link internal-destination="d1e1509LIT6702MashafaKobor">
+                     <fo:page-number-citation ref-id="d1e1509LIT6702MashafaKobor"/>
                   </fo:basic-link>
                </fo:block>
             </fo:block>
@@ -2528,8 +2528,8 @@ beneath him.
                   </fo:basic-link>
                </fo:block>
                <fo:block start-indent="5mm">CAe 6703:
-                                                        <fo:basic-link internal-destination="d1e1466LIT6703HymnMik">
-                     <fo:page-number-citation ref-id="d1e1466LIT6703HymnMik"/>
+                                                        <fo:basic-link internal-destination="d1e1465LIT6703HymnMik">
+                     <fo:page-number-citation ref-id="d1e1465LIT6703HymnMik"/>
                   </fo:basic-link>
                </fo:block>
             </fo:block>

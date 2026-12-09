@@ -564,7 +564,10 @@ declare function fo:tei2foSinRef($nodes as node()*) {
                 <fo:inline>{$node/text()} (!)</fo:inline>
         case element(tei:add)
             return
-                fo:tei2fo($node/node())
+                if ($node/@place = ('overstrike', 'inline', 'interlinear')) then
+                    ('{', fo:tei2fo($node/node()), '}')
+                else
+                    fo:tei2fo($node/node())
         case element(tei:space)
             return
                 <fo:inline>[////]</fo:inline>
@@ -576,7 +579,10 @@ declare function fo:tei2foSinRef($nodes as node()*) {
                 <fo:inline>[{fo:tei2fo($node/node())}]</fo:inline>
         case element(tei:add)
             return
-                fo:tei2fo($node/node())
+                if ($node/@place = ('overstrike', 'inline', 'interlinear')) then
+                    ('{', fo:tei2fo($node/node()), '}')
+                else
+                    fo:tei2fo($node/node())
         case element(tei:handShift)
             return
                 fo:tei2fo($node/node())
@@ -696,7 +702,10 @@ declare function fo:tei2fo($nodes as node()*) {
                 <fo:inline>{$node/text()} (!)</fo:inline>
         case element(tei:add)
             return
-                fo:tei2fo($node/node())
+                if ($node/@place = ('overstrike', 'inline', 'interlinear')) then
+                    ('{', fo:tei2fo($node/node()), '}')
+                else
+                    fo:tei2fo($node/node())
         case element(tei:space)
             return
                 <fo:inline>[////]</fo:inline>
@@ -716,7 +725,10 @@ declare function fo:tei2fo($nodes as node()*) {
                 <fo:inline>[{fo:tei2fo($node/node())}]</fo:inline>
         case element(tei:add)
             return
-                fo:tei2fo($node/node())
+                if ($node/@place = ('overstrike', 'inline', 'interlinear')) then
+                    ('{', fo:tei2fo($node/node()), '}')
+                else
+                    fo:tei2fo($node/node())
         case element(tei:handShift)
             return
                 fo:tei2fo($node/node())
