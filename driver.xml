@@ -18,7 +18,7 @@
    xmlns:wpi="http://schemas.microsoft.com/office/word/2010/wordprocessingInk"
    xmlns:wne="http://schemas.microsoft.com/office/word/2006/wordml"
    xmlns:wps="http://schemas.microsoft.com/office/word/2010/wordprocessingShape"
-   xmlns:t="http://www.tei-c.org/ns/1.0" type="mss" xml:id="AddisAbabaManuscripts">
+   xmlns:t="http://www.tei-c.org/ns/1.0" type="mss" xml:id="test">
    <teiHeader xml:base="https://betamasaheft.eu/">
       <fileDesc>
          <titleStmt>
@@ -26,6 +26,7 @@
             <author>Book author</author>
             <!--<contributor>co-author</contributor>-->
 <!--            more authors, editors, contributors can be added here-->
+            <!-- For editions - use editions in settings. then transform first to FO and then apply fo-postprocess.xsl to the raw FO -->
          </titleStmt>
          <publicationStmt>
             <authority>HLZ</authority>
