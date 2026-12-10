@@ -527,6 +527,9 @@ declare function fo:tei2foSinRef($nodes as node()*) {
              case element(tei:term)
                 return
                     fo:entitiesWithRef($node)
+           case element(tei:app)
+                  return
+                    fo:app($node)         
             case element(tei:gap)
                 
                 return
@@ -573,10 +576,7 @@ declare function fo:tei2foSinRef($nodes as node()*) {
                 '{' || string-join(fo:tei2fo($node/tei:add)) || '}'
         case element(tei:supplied)
             return
-                <fo:inline>[{fo:tei2fo($node/node())}]</fo:inline>
-        case element(tei:add)
-            return
-                fo:tei2fo($node/node())
+                <fo:inline>[{fo:tei2fo($node/node())}]</fo:inline>        
         case element(tei:handShift)
             return
                 fo:tei2fo($node/node())
@@ -621,7 +621,10 @@ declare function fo:tei2foSinRef($nodes as node()*) {
             
             
 case element(tei:app)
-    return fo:appInline($node)
+    return (
+        trace($node, "MATCHED tei:app -> "),
+        fo:app($node)
+    )
 
 case element(tei:lg)
     return fo:lg($node)
@@ -629,17 +632,7 @@ case element(tei:lg)
 case element(tei:l)
     return fo:l($node)
 
-case element(tei:div)
-    return
-        if ($node[@type = 'edition']) then
-            fo:edition($node)
-        else
-            <fo:block hyphenate="true">{
-                if ($node/@xml:id) then
-                    attribute id {string(root($node)/tei:TEI/@xml:id) || '#' || string($node/@xml:id)}
-                else
-                    ()
-            }{fo:tei2fo($node/node())}</fo:block>            
+       
     case element()
         return
             fo:tei2fo($node/node())
@@ -680,7 +673,22 @@ declare function fo:tei2fo($nodes as node()*) {
                     fo:cb($node)
             case element(tei:term)
                 return
-                    fo:entitiesWithRef($node)            
+                    fo:entitiesWithRef($node)      
+                    
+           case element(tei:label)
+    return
+        <fo:block
+            font-weight="bold"
+            font-size="10pt"
+            space-before="2mm"
+            space-after="1.5mm"
+            keep-with-next.within-page="always">
+            {fo:tei2fo($node/node())}
+        </fo:block>
+        
+            case element(tei:app)
+                    return
+                    fo:app($node)        
             case element(tei:gap)
                 
                 return
@@ -773,43 +781,30 @@ declare function fo:tei2fo($nodes as node()*) {
     case element(tei:foliation)
         return
             fo:tei2fo($node/node())
-    case element(tei:note)
-        return
-            let $root := root($node)
-            let $notes := $root//tei:note
-            let $n := count($node/preceding::tei:note) + 1
+case element(tei:note)
+    return
+        if ($node/ancestor::tei:app) then
+            fo:tei2fo($node/node())
+        else
+            let $markerId := 'note_m_' || generate-id($node)
+            let $n        := count($node/preceding::tei:note[not(ancestor::tei:app)]) + 1
+            let $nid      := string(root($node)/tei:TEI/@xml:id) || '_ednote_' || generate-id($node)
             return
                 <fo:footnote>
-                    <fo:inline
-                        font-size="7pt"
-                        vertical-align="text-top">{$n}</fo:inline>
-                    
-                    <fo:footnote-body
-                        text-align="justify"
-                        text-indent="0">
-                        <fo:list-block>
-                            <fo:list-item>
-                                <fo:list-item-label>
-                                    <fo:block>
-                                        <fo:inline
-                                            vertical-align="text-top"
-                                            font-size="9pt"
-                                        >{$n}</fo:inline>
-                                    </fo:block>
-                                </fo:list-item-label>
-                                <fo:list-item-body>
-                                    <fo:block
-                                        hyphenate="true"
-                                        space-before="0.45cm"
-                                        font-size="9pt"
-                                        line-height="11pt"
-                                        margin-left="0.45cm"
-                                    >
-                                        {fo:tei2fo($node/node())}
-                                    </fo:block>
-                                </fo:list-item-body>
-                            </fo:list-item>
-                        </fo:list-block>
+                    <fo:inline id="{$markerId}" font-size="7pt" vertical-align="super">
+                        <fo:basic-link id="{$nid}" internal-destination="{$nid || '_body'}">[n. {$n}]</fo:basic-link>
+                    </fo:inline>
+                    <fo:footnote-body role="edition-note" text-align="left" text-indent="0">
+                        <fo:block
+                            id="{$nid || '_body'}"
+                            font-size="9pt"
+                            line-height="11pt"
+                            space-before="0.8mm"
+                            space-after="0.8mm"
+                            hyphenate="true">
+                            <fo:inline font-weight="bold">{$n || '. '}</fo:inline>
+                            {fo:tei2fo($node/node())}
+                        </fo:block>
                     </fo:footnote-body>
                 </fo:footnote>
     
@@ -1332,29 +1327,46 @@ case element(tei:head)
         </fo:block>
 case element(tei:div)
     return
-        <fo:block
-            hyphenate="true">{
-                if ($node/@xml:id) then
-                    attribute id {string(root($node)/tei:TEI/@xml:id) || '#' || string($node/@xml:id)}
-                else
-                    ()
-            }{fo:tei2fo($node/node())}</fo:block>
-
+        if ($node[@type = 'edition']) then
+            fo:edition($node)
+        else if ($node[@type = 'textpart']) then
+            <fo:block hyphenate="true">
+                {
+                    if ($node/@xml:id) then
+                        attribute id {string(root($node)/tei:TEI/@xml:id) || '#' || string($node/@xml:id)}
+                    else
+                        ()
+                }
+                {fo:textpartLabel($node)}
+                {fo:tei2fo($node/node() except $node/tei:label)}
+            </fo:block>
+        else
+            <fo:block hyphenate="true">
+                {
+                    if ($node/@xml:id) then
+                        attribute id {string(root($node)/tei:TEI/@xml:id) || '#' || string($node/@xml:id)}
+                    else
+                        ()
+                }
+                {fo:tei2fo($node/node())}
+            </fo:block>
+            
 case element(tei:ab)
     return
-        if ($node/@type = 'foundation') then
-            (<fo:block
+        if ($node/@type = 'foundation') then (
+            <fo:block
                 font-size="1.2em"
                 space-before="2mm"
-                space-after="3mm" white-space-collapse="true">{functx:capitalize-first(string($node/@type))}</fo:block>,
-            <fo:block>{fo:tei2fo($node/node())}</fo:block>)
-        
+                space-after="3mm"
+                white-space-collapse="true">{functx:capitalize-first(string($node/@type))}</fo:block>,
+            <fo:block white-space-collapse="true" linefeed-treatment="treat-as-space">{fo:tei2fo($node/node())}</fo:block>
+        )
+        else if ($node/@type = 'history') then
+            <fo:block white-space-collapse="true" linefeed-treatment="treat-as-space">{fo:tei2fo($node/node())}</fo:block>
         else
-            if ($node/@type = 'history') then
-                <fo:block white-space-collapse="true">{fo:tei2fo($node/node())}</fo:block>
-            else
-                <fo:block
-                    linefeed-treatment="preserve">{fo:tei2fo($node/node()[not(name() = 'title')])}</fo:block>
+            <fo:block
+                white-space-collapse="true"
+                linefeed-treatment="treat-as-space">{fo:tei2fo($node/node()[not(name() = 'title')])}</fo:block>
 
 
 case element(tei:lb)
@@ -4213,11 +4225,17 @@ declare function fo:editionWitnesses($work as element(tei:TEI)) as item()* {
  : Build deterministic pointer IDs matching viewItem:app / viewItem:applisting
  :)
 declare function fo:appScopePrefix($node as element(tei:app)) as xs:string {
+    let $docId := string(root($node)/tei:TEI/@xml:id)
     let $tp := $node/ancestor::tei:div[@type = 'textpart'][1]
-    let $scope := if ($tp/@n) then string($tp/@n)
-                  else if ($tp/@xml:id) then string($tp/@xml:id)
-                  else string(root($node)/tei:TEI/@xml:id)
-    return $scope || '_' || generate-id($node)
+    let $tpScope := if ($tp/@xml:id) then
+                        string($tp/@xml:id) || '_' || generate-id($tp)
+                    else if ($tp/@n) then
+                        string($tp/@n) || '_' || generate-id($tp)
+                    else if ($docId != '') then
+                        $docId
+                    else
+                        generate-id(root($node))
+    return $tpScope || '_' || generate-id($node)
 };
 
 (:~
@@ -4230,11 +4248,7 @@ declare function fo:appInline($node as element(tei:app)) as item()* {
         let $prefix    := fo:appScopePrefix($node)
         let $noteId    := $prefix || 'appNote'
         let $pointerId := $prefix || 'appPointer'
-        let $scopeApps := $node/ancestor::tei:div[@type = 'textpart'][1]//tei:app[not(parent::tei:lem)]
-        let $appNum    := if (exists($scopeApps)) then
-                            index-of($scopeApps, $node)
-                          else
-                            count($node/preceding::tei:app[not(parent::tei:lem)]) + 1
+        let $appNum    := count($node/preceding::tei:app[not(parent::tei:lem)]) + 1
         let $lem       := $node/tei:lem
         let $has-lem   := normalize-space(string-join($lem//text())) != ''
         return (
@@ -4369,35 +4383,7 @@ declare function fo:editionApparatusBox($scope as element()) as element(fo:block
  : Separate section for non-apparatus <tei:note> elements inside an edition
  :)
 declare function fo:editionNotesSection($scope as element()) as element(fo:block)? {
-    let $notes := $scope//tei:note[not(ancestor::tei:app)]
-    return
-        if (exists($notes)) then
-            <fo:block
-                space-before="3mm"
-                space-after="4mm"
-                padding-top="2mm"
-                border-top="0.5pt solid #888888"
-                font-size="9pt"
-                line-height="11pt">
-                <fo:block
-                    font-weight="bold"
-                    font-style="italic"
-                    space-after="1.5mm"
-                    keep-with-next.within-page="always">
-                    Notes
-                </fo:block>
-                {
-                    for $n at $i in $notes
-                    let $nid := string(root($n)/tei:TEI/@xml:id) || '_ednote_' || generate-id($n)
-                    return
-                        <fo:block id="{$nid}" space-before="1mm" space-after="1mm" hyphenate="true">
-                            <fo:inline font-weight="bold">{$i || '. '}</fo:inline>
-                            {fo:tei2fo($n/node())}
-                        </fo:block>
-                }
-            </fo:block>
-        else
-            ()
+    ()
 };
 
 (:~
@@ -4454,7 +4440,7 @@ declare function fo:editions() as element(fo:page-sequence)* {
                 <!-- Bibliography at the end of the edition -->
                 {
                     if ($r//tei:bibl/tei:ptr/@target) then
-                        fo:bibliography($r)
+                        fo:bibliography($r, 'ed_' || $workId)
                     else
                         ()
                 }
@@ -4557,28 +4543,39 @@ declare function fo:appLemmaEntry($app as element(tei:app), $appNum as xs:intege
     )
 };
 
+declare function fo:appLemmaContent($lem as element(tei:lem)) as item()* {
+    let $has-lem-text := normalize-space(string-join($lem//text())) != ''
+    return
+        if ($has-lem-text) then (
+            <fo:inline>
+                {if ($lem/@xml:lang) then fo:lang(string($lem/@xml:lang)) else ()}
+                {fo:tei2fo($lem/node())}
+            </fo:inline>,
+            if (exists(fo:appWitIds($lem))) then
+                (' ', fo:appWits($lem))
+            else
+                ()
+        ) else
+            <fo:inline font-style="italic">add.</fo:inline>
+};
+
 (:~
  : Render <tei:app>:
  : - In main text: prints <lem> (if non-empty) + apparatus marker number
  : - In <fo:footnote-body>: prints the critical apparatus line for this <app>
  :)
 declare function fo:app($node as element(tei:app)) as item()* {
-    if ($node/parent::tei:lem) then
+    if ($node/ancestor::tei:app) then
         fo:tei2fo($node/node())
     else
         let $prefix       := fo:appScopePrefix($node)
-        let $noteId       := $prefix || 'appNote'
-        let $pointerId    := $prefix || 'appPointer'
-        let $scopeApps    := $node/ancestor::tei:div[@type = 'textpart'][1]//tei:app[not(parent::tei:lem)]
-        let $appNum       := if (exists($scopeApps)) then
-                                index-of($scopeApps, $node)
-                             else
-                                count($node/preceding::tei:app[not(parent::tei:lem)]) + 1
+        let $markerId     := 'app_m_' || generate-id($node)
+        let $noteId       := $prefix || '_appNote'
+        let $pointerId    := $prefix || '_appFnPointer'
+        let $appNum       := count($node/preceding::tei:app[not(ancestor::tei:app)]) + 1
         let $lem          := $node/tei:lem
         let $has-lem-text := normalize-space(string-join($lem//text())) != ''
-        let $isFirstOnPage := not(exists($node/preceding::tei:app[not(parent::tei:lem)]))
         return (
-            (: 1. Lemma in edited text :)
             if ($has-lem-text) then
                 <fo:inline>
                     {if ($lem/@xml:lang) then fo:lang(string($lem/@xml:lang)) else ()}
@@ -4587,78 +4584,76 @@ declare function fo:app($node as element(tei:app)) as item()* {
             else
                 (),
 
-            (: 2. Apparatus marker + bottom-of-page apparatus box entry :)
             <fo:footnote>
-                <fo:inline id="{$noteId}" font-size="6pt" vertical-align="super">
-                    <fo:basic-link internal-destination="{$pointerId}">{$appNum}</fo:basic-link>
+                <fo:inline id="{$markerId}" font-size="6.5pt" vertical-align="super">
+                    <fo:basic-link id="{$noteId}" internal-destination="{$pointerId}">{$appNum}</fo:basic-link>
                 </fo:inline>
 
-                <fo:footnote-body text-align="left" text-indent="0">
+                <fo:footnote-body role="apparatus" text-align="left" text-indent="0">
                     <fo:block
                         id="{$pointerId}"
-                        font-size="7pt"
+                        font-size="8pt"
                         line-height="10.5pt"
-                        space-before="1mm"
-                        space-after="1mm"
+                        space-before="0.8mm"
+                        space-after="0.8mm"
                         padding-top="1mm"
-                        padding-left="1.5mm"
-                        padding-right="1.5mm"
-                        border-top="{if ($isFirstOnPage) then '0.5pt solid #555555' else 'none'}">
-                        <fo:list-block
-                            provisional-distance-between-starts="{$fo:appBetweenStarts}"
-                            provisional-label-separation="{$fo:appLabelSeparation}">
-                            <fo:list-item>
-                                <fo:list-item-label end-indent="label-end()">
-                                    <fo:block>
-                                        <fo:basic-link internal-destination="{$noteId}">
-                                            <fo:inline font-size="6pt" vertical-align="super" font-weight="bold">
-                                                {$appNum}
-                                            </fo:inline>
-                                        </fo:basic-link>
-                                    </fo:block>
-                                </fo:list-item-label>
-                                <fo:list-item-body start-indent="body-start()">
-                                    <fo:block hyphenate="true">
-                                        {
-                                            if ($has-lem-text) then (
-                                                <fo:inline>
-                                                    {if ($lem/@xml:lang) then fo:lang(string($lem/@xml:lang)) else ()}
-                                                    {fo:tei2fo($lem/node())}
-                                                </fo:inline>,
-                                                if (exists(fo:appWitIds($lem))) then
-                                                    (' ', <fo:inline font-weight="bold">{fo:appWits($lem)}</fo:inline>)
-                                                else
-                                                    ()
-                                            ) else (
-                                                <fo:inline font-style="italic">add.</fo:inline>
-                                            )
-                                        }
-                                        <fo:inline font-weight="bold">] </fo:inline>
-                                        {
-                                            for $r at $pos in $node/tei:rdg
-                                            return (
-                                                fo:appRdg($r),
-                                                if ($pos < count($node/tei:rdg) or exists($node/tei:note)) then
-                                                    ' | '
-                                                else
-                                                    ()
-                                            )
-                                        }
-                                        {
-                                            for $n at $npos in $node/tei:note
-                                            return (
-                                                fo:tei2fo($n/node()),
-                                                if ($npos < count($node/tei:note)) then ' | ' else ()
-                                            )
-                                        }
-                                    </fo:block>
-                                </fo:list-item-body>
-                            </fo:list-item>
-                        </fo:list-block>
+                        border-top="none"
+                        hyphenate="true">
+                        <fo:basic-link internal-destination="{$noteId}">
+                            <fo:inline font-size="6.5pt" vertical-align="super" font-weight="bold">
+                                {$appNum}
+                            </fo:inline>
+                        </fo:basic-link>
+                        {' '}
+                        {fo:appLemmaContent($lem)}
+                        <fo:inline font-weight="bold">] </fo:inline>
+                        {
+                            for $r at $pos in $node/tei:rdg
+                            return (
+                                fo:appRdg($r),
+                                if ($pos < count($node/tei:rdg) or exists($node/tei:note)) then
+                                    ' | '
+                                else
+                                    ()
+                            )
+                        }
+                        {
+                            for $n at $npos in $node/tei:note
+                            return (
+                                fo:tei2fo($n/node()),
+                                if ($npos < count($node/tei:note)) then ' | ' else ()
+                            )
+                        }
                     </fo:block>
                 </fo:footnote-body>
             </fo:footnote>
         )
+};
+
+
+declare function fo:textpartLabel($div as element()) as element(fo:block)? {
+    let $labels := $div/*[local-name() = 'label']
+    return
+        if (exists($labels)) then
+            let $depth := count($div/ancestor-or-self::*[local-name() = 'div'][@type = 'textpart'])
+            let $fontSize :=
+                switch ($depth)
+                    case 1 return '11pt'
+                    case 2 return '10pt'
+                    default return '9.5pt'
+            return
+                for $lbl in $labels
+                return
+                    <fo:block
+                        font-weight="bold"
+                        font-size="{$fontSize}"
+                        space-before="3mm"
+                        space-after="1.5mm"
+                        keep-with-next.within-page="always">
+                        {fo:tei2fo($lbl/node())}
+                    </fo:block>
+        else
+            ()
 };
 
 (:~
@@ -4700,6 +4695,12 @@ declare function fo:edition($node as element(tei:div)) as item()* {
         string(root($node)/tei:TEI/@xml:id) || '_' || string($node/@xml:id)
     else
         string(root($node)/tei:TEI/@xml:id) || '_' || generate-id($node)
+    let $depth := count($node/ancestor-or-self::tei:div[@type = 'textpart'])
+    let $labelSize :=
+        switch ($depth)
+            case 1 return '11pt'
+            case 2 return '10pt'
+            default return '9.5pt'
     return
         <fo:block id="{$divId}" space-before="4mm" space-after="4mm">
             {if ($node/@xml:lang) then fo:lang(string($node/@xml:lang)) else ()}
@@ -4714,6 +4715,18 @@ declare function fo:edition($node as element(tei:div)) as item()* {
                     ()
             }
             {
+                for $lbl in $node/tei:label
+                return
+                    <fo:block
+                        font-weight="bold"
+                        font-size="{$labelSize}"
+                        space-before="2.5mm"
+                        space-after="1.5mm"
+                        keep-with-next.within-page="always">
+                        {fo:tei2fo($lbl/node())}
+                    </fo:block>
+            }
+            {
                 for $child in $node/node()[not(self::tei:head)][not(self::tei:label)]
                 return
                     typeswitch ($child)
@@ -4725,11 +4738,8 @@ declare function fo:edition($node as element(tei:div)) as item()* {
                         default return
                             fo:tei2fo($child)
             }
-            {fo:editionApparatusBox($node)}
-            {fo:editionNotesSection($node)}
         </fo:block>
 };
-
 
 
 
@@ -5838,58 +5848,56 @@ fo:history($file//tei:history),:)
     )
 };
 
-declare function fo:bibliography($r) {
-    <fo:block
-        id="bibliography"
-        page-break-before="always">{
-            (attribute font-weight {'700'},
-            attribute margin-bottom {'6.25pt'})
-        }Bibliography</fo:block>,
-    
-    if ($local:bibtype = 'local')
-    then
-        $local:bibliography//fo:block[starts-with(@id, 'bm_')]
-    else
-        <fo:block>
-            {
-                let $mspointers := for $file in $local:entries
-                for $ptr in $file//tei:bibl/tei:ptr/@target
-                return
-                    string($ptr)
-                let $allptrs := distinct-values($mspointers)
-                let $msID := $r/ancestor::tei:TEI/@xml:id
-                let $articleptrs := distinct-values($r//tei:bibl/tei:ptr/@target)
-                let $merge := ($allptrs, $articleptrs)
-                return
-                    let $allrefs := for $ptr in distinct-values($merge)
-                        order by $ptr
+declare function fo:bibliography($r, $tag as xs:string) {
+    let $uniqueKey := string-join((generate-id(root($r)), generate-id($r), $tag), '_')
+    return (
+        <fo:block
+            id="{'bibliography_' || $uniqueKey}"
+            page-break-before="always"
+            font-weight="700"
+            margin-bottom="6.25pt">Bibliography</fo:block>,
+        
+        if ($local:bibtype = 'local')
+        then
+            $local:bibliography//fo:block[starts-with(@id, 'bm_')]
+        else
+            <fo:block>
+                {
+                    let $mspointers := for $file in $local:entries
+                    for $ptr in $file//tei:bibl/tei:ptr/@target
                     return
-                        <fo:block
-                            id="{replace($ptr, ':', '_')}"
-                            margin-bottom="2pt"
-                            start-indent="0.5cm"
-                            text-indent="-0.5cm">
-                            {fo:Zotero($ptr)}
-                            
-                            {
-                                for $bib in $r//tei:bibl[tei:ptr/@target = $ptr][not(parent::tei:listBibl[@type])]
-                                let $bid := string($bib/ancestor::tei:TEI/@xml:id) || generate-id($bib/tei:ptr) || replace($bib/tei:ptr/@target, ':', '_')
-                                return
-                                    (:            If the place in the code where the citation occurs is not printed in the 
-       manuscript record, this will remain empty and show up as a "blank line" in the output. This will be always the case for listBibl elements not printed from included manuscript records, hence the above limitation :)
-                                    
+                        string($ptr)
+                    let $allptrs := distinct-values($mspointers)
+                    let $articleptrs := distinct-values($r//tei:bibl/tei:ptr/@target)
+                    let $merge := ($allptrs, $articleptrs)
+                    return
+                        let $allrefs := for $ptr at $pos in distinct-values($merge)
+                            order by $ptr
+                        return
+                            <fo:block
+                                id="{'bib_' || $uniqueKey || '_' || $pos || '_' || replace($ptr, ':', '_')}"
+                                margin-bottom="2pt"
+                                start-indent="0.5cm"
+                                text-indent="-0.5cm">
+                                {fo:Zotero($ptr)}
+                                
+                                {
+                                    for $bib in $r//tei:bibl[tei:ptr/@target = $ptr][not(parent::tei:listBibl[@type])]
+                                    let $bid := string($bib/ancestor::tei:TEI/@xml:id) || generate-id($bib/tei:ptr) || replace($bib/tei:ptr/@target, ':', '_')
+                                    return
                                         <fo:page-number-citation
                                             ref-id="{$bid}"/>                                    
-                            }
+                                }
+                            
+                            </fo:block>
                         
-                        </fo:block>
-                    
-                    for $block in $allrefs
-                        order by $block
-                    return
-                        $block
-            }
-        </fo:block>
+                        for $block in $allrefs
+                            order by $block
+                        return
+                            $block
+                }
+            </fo:block>
+    )
 };
 
 
@@ -5956,7 +5964,7 @@ declare function fo:bibliographyb($r) {
             text-align="justify"
             hyphenate="true">
             <!-- BIBLIOGRAPHY           -->
-            {fo:bibliography($r)}
+            {fo:bibliography($r, 'bibb')}
             <!--  break  before Catalogue -->
             <fo:block
                 page-break-after="always"/>
