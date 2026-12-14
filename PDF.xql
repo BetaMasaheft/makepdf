@@ -2029,11 +2029,8 @@ case text()
     return
         if (matches($node, '\p{IsEthiopic}'))
         then
-            replace($node, '᎓', '፡')
+           replace($node, '᎓', '፡')
             => replace(' ፡', '፡ ')
-            => replace('(\S{2})', '​$1')
-            => replace('(​(፡))', '$2')
-            => replace('(​$)', '')
         else
             $node
 default
