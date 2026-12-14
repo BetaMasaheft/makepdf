@@ -1525,7 +1525,7 @@
                      <fo:block>Fol. 1v: Salām-hymn to St Michael, CAe 6703., written in red.</fo:block>
                      <fo:block>
                         <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">ሰላም፡ ለአስተርዕዮትከ፡ <fo:inline>ወስተ (!) </fo:inline>፡ ደብረ፡ ማህው፡ ዘዮም፡ ዘምስለ፡ <fo:inline>ቅብ (!) </fo:inline>
-                                        ዘይት ፡  ጥኡም፡ ቃለ አዋዲ፡ ዮሐንስ፡ ዘንብረትከ፡
+                                        ዘይት<fo:inline>˹፡ ˺</fo:inline>ጥኡም፡ ቃለ አዋዲ፡ ዮሐንስ፡ ዘንብረትከ፡
                                         ገ ዳ ም<fo:inline>&lt;...&gt;</fo:inline>በትንባሌከ፡
                                         ተፈኒዎ<fo:inline>&lt;...&gt;</fo:inline>ዕምሱክ፡ ልኡል፡ አዕያም፡ ሰከ<fo:inline>&lt;...&gt;</fo:inline>ሀጥአትየ፡
                                         ሚካ ኤ ል፡ ፍሕም።</fo:inline>
