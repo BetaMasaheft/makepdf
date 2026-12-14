@@ -2085,16 +2085,16 @@ case element()
         fo:tei2fo($node/node())
 case text()
     return
-        if (normalize-space($node) = '')
+        if (matches($node, '\p{IsEthiopic}'))
         then
-            ()
+            replace($node, '᎓', '፡')
+            => replace(' ፡', '፡ ')
+            => replace('(\S{2})', '​$1')
+            => replace('(​(፡))', '$2')
+            => replace('(​$)', '')
+            => replace('​(?=[፡።፣፤፥፦፧፨»:;])', '')
         else
-            if (matches($node, '\p{IsEthiopic}'))
-            then
-                replace($node, '᎓', '፡')
-                => replace('(\S)\s*፡', '$1፡')
-            else
-                $node
+            $node
 
 default
     return
