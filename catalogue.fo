@@ -1297,9 +1297,10 @@
                                     በልብነ፡ አብቍሲ ፨  አዕፁቂሁ፡ {ወ}አልዕሊ ፨  ወሕንባባቲሁ፡ አፅድሊ ፨</fo:inline>
                      </fo:block>
                      <fo:block start-indent="10mm">Explicit (fol. 1va): <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">
-                                    በዝ፡ ዓለም፡ እምኔነ፡ ኢትሰሰሊ ፨  ወበዘይመጽእ፡ ዓለም፡ ወልድኪ፡  {ወለተ፡ ሚካኤል፡}፩  በእንተ፡ <fo:inline>&lt;...&gt;</fo:inline> ቅዳሜ፡ <fo:inline>ኀሩያነ፡ (!) </fo:inline>፪  በእንተ፡ <fo:inline font-family="Ludolfus" font-size="10.5pt"> (fol. 23r) </fo:inline> (b)  ብፁዓን።
-                                     ፫  በእንተ፡ ወተና<fo:inline>[ገ]</fo:inline>ሮሙ፡
-                                     ፬  በእንተ፡ ወልደ <fo:inline>[ለእግ]</fo:inline>ዚእነ።
+                                    በዝ፡ ዓለም፡ እምኔነ፡ ኢትሰሰሊ ፨  ወበዘይመጽእ፡ ዓለም፡ ወልድኪ፡  {ወለተ፡ ሚካኤል፡}<fo:block/>፩  በእንተ፡ <fo:inline>&lt;...&gt;</fo:inline> ቅዳሜ፡ <fo:inline>ኀሩያነ፡ (!) </fo:inline>
+                           <fo:block/>፪  በእንተ፡ <fo:inline font-family="Ludolfus" font-size="10.5pt"> (fol. 23r) </fo:inline> (b)  ብፁዓን።
+                                    <fo:block/>፫  በእንተ፡ ወተና<fo:inline>[ገ]</fo:inline>ሮሙ፡
+                                    <fo:block/>፬  በእንተ፡ ወልደ <fo:inline>[ለእግ]</fo:inline>ዚእነ።
                                 </fo:inline>
                      </fo:block>
                   </fo:list-item-body>
@@ -1379,7 +1380,8 @@
                      </fo:block>
                      <fo:block start-indent="10mm">Incipit (fol. 7ra): <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">ወእነግረክሙ፡ አኃዊነ፡ ጸጋ፡ እግዚአብሔ ር፡ ዘተውህበ፡ ለቤተ፡ ክርስቲያን፡ ዘመቂዶንያ ፨ 
                                 እስመ፡ እምብዙኀ፡ መከራ፡ ሕማሞሙ፡ ፈድፈደ፡ ፍሥሐሆሙ፡ ምስለ፡ ዕመቀ፡ ንዲቶሙ፡ ፈድፈደት፡ ፍሥሐ፡ ብዕሎሙ ፨ 
-                                እስመ<fo:inline>[፡]</fo:inline> ለልየ፡ ሰማዕቶሙ፡ ከመ፡ በአምጣነ፡ ኃይሎሙ ፨</fo:inline>
+                                እስመ<fo:inline>[፡]</fo:inline>
+                           <fo:block/> ለልየ፡ ሰማዕቶሙ፡ ከመ፡ በአምጣነ፡ ኃይሎሙ ፨</fo:inline>
                      </fo:block>
                      <fo:block start-indent="10mm">Explicit (fol. 7vb): <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">
                                 እስመ፡ ተረፈ፡ ዚአክሙ፡ ውስተ፡ ንትጋ፡ እልክቱ፡ ይከውን ፨  ወተረፈ፡ ዚአሆሙ፡ ውስተ፡ ንትጋ፡ ዚአክሙ፡ ከመ፡ ይኩን፡ ሀልዎትክሙ፡

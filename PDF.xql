@@ -555,7 +555,11 @@ declare function fo:tei2foSinRef($nodes as node()*) {
                                 } -]</fo:inline>
         case element(tei:del)
             return
-                <fo:inline>[...]</fo:inline>
+                if ($node/@rend = 'erasure' or $node/@rend = 'effaced')
+                then
+                    <fo:inline>[[{fo:tei2fo($node/node())}]]</fo:inline>
+                else
+                    <fo:inline>[{fo:tei2fo($node/node())}]</fo:inline>
         case element(tei:choice)
             return
                 <fo:inline>{$node/tei:sic/text()}{' (!) '}</fo:inline>
@@ -695,7 +699,11 @@ declare function fo:tei2fo($nodes as node()*) {
                                 } -]</fo:inline>
         case element(tei:del)
             return
-                <fo:inline>[...]</fo:inline>
+                if ($node/@rend = 'erasure' or $node/@rend = 'effaced')
+                then
+                    <fo:inline>[[{fo:tei2fo($node/node())}]]</fo:inline>
+                else
+                    <fo:inline>[{fo:tei2fo($node/node())}]</fo:inline>
         case element(tei:choice)
             return
                 <fo:inline>{$node/tei:sic/text()}{' (!) '}</fo:inline>
