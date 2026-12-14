@@ -576,6 +576,9 @@ declare function fo:tei2foSinRef($nodes as node()*) {
                     <fo:inline text-decoration="line-through">{fo:tei2fo($node/node())}</fo:inline>
                 else
                     <fo:inline>[[...]]</fo:inline>
+                    case element(tei:surplus)
+            return
+                <fo:inline>˹{fo:tei2fo($node/node())}˺</fo:inline>
                     case element(tei:choice)
             return
                 if ($node/tei:abbr and $node/tei:expan) then
@@ -745,6 +748,9 @@ declare function fo:tei2fo($nodes as node()*) {
                     <fo:inline>{fo:tei2fo($node/tei:abbr/node())} ({fo:tei2fo($node/tei:expan/node())})</fo:inline>
                 else
                     <fo:inline>{$node/tei:sic/text()} (!)</fo:inline>
+                    case element(tei:surplus)
+            return
+                <fo:inline>˹{fo:tei2fo($node/node())}˺</fo:inline>
         case element(tei:sic)
             return
                 <fo:inline>{$node/text()}{' (!) '}</fo:inline>

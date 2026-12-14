@@ -1297,7 +1297,7 @@
                                     በልብነ፡ አብቍሲ ፨  አዕፁቂሁ፡ {ወ}አልዕሊ ፨  ወሕንባባቲሁ፡ አፅድሊ ፨</fo:inline>
                      </fo:block>
                      <fo:block start-indent="10mm">Explicit (fol. 1va): <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">
-                                    በዝ፡ ዓለም፡ እምኔነ፡ ኢትሰሰሊ ፨  ወበዘይመጽእ፡ ዓለም፡ ወልድኪ፡  {ወለተ፡ ሚካኤል፡}<fo:block/>፩  በእንተ፡ <fo:inline>&lt;...&gt;</fo:inline> ቅዳሜ፡ <fo:inline>ኀሩያነ፡ (!) </fo:inline>
+                                    በዝ፡ ዓለም፡ እምኔነ፡ ኢትሰሰሊ ፨  ወበዘይመጽእ፡ ዓለም፡ ወልድኪ፡  {ወለተ፡ ሚካኤል፡}<fo:block/>፩  በእንተ፡ <fo:inline>&lt;...&gt;</fo:inline> ቅዳሜ፡ <fo:inline>ኀሩያነ፡ (!)</fo:inline>
                            <fo:block/>፪  በእንተ፡ <fo:inline font-family="Ludolfus" font-size="10.5pt"> (fol. 23r) </fo:inline> (b)  ብፁዓን።
                                     <fo:block/>፫  በእንተ፡ ወተና<fo:inline>[ገ]</fo:inline>ሮሙ፡
                                     <fo:block/>፬  በእንተ፡ ወልደ <fo:inline>[ለእግ]</fo:inline>ዚእነ።
@@ -1334,7 +1334,7 @@
                                         ለአጽሕፎታ፡ <fo:inline>[[...]]</fo:inline>።
                                         ተሰፊዎሙ፡ <fo:inline>[[...]]</fo:inline> መንግሥተ፡ ሰማያት፡ 
                                         ለዓለመ፡ ዓለም፡ አሜን። ኢትርስዑነ፡
-                                        <fo:inline> (!) </fo:inline> አቡነ፡ ዘበሰማያት።
+                                        <fo:inline>አ (አሜን)</fo:inline> አቡነ፡ ዘበሰማያት።
                                     </fo:inline>
                      </fo:block>
                   </fo:list-item-body>
