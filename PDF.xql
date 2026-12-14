@@ -557,10 +557,13 @@ declare function fo:tei2foSinRef($nodes as node()*) {
             return
                 if ($node/@rend = 'erasure' or $node/@rend = 'effaced')
                 then
-                    <fo:inline>[[{fo:tei2fo($node/node())}]]</fo:inline>
+                    <fo:inline>[[...]]</fo:inline>
+                else if ($node/@rend = ('strikethrough', 'encircled', 'overUnderlined', 'expunctuated') and normalize-space(string-join($node//text(), '')) ne '')
+                then
+                    <fo:inline text-decoration="line-through">{fo:tei2fo($node/node())}</fo:inline>
                 else
-                    <fo:inline>[{fo:tei2fo($node/node())}]</fo:inline>
-        case element(tei:choice)
+                    <fo:inline>[...]</fo:inline>
+                    case element(tei:choice)
             return
                 <fo:inline>{$node/tei:sic/text()}{' (!) '}</fo:inline>
         case element(tei:sic)
@@ -701,10 +704,13 @@ declare function fo:tei2fo($nodes as node()*) {
             return
                 if ($node/@rend = 'erasure' or $node/@rend = 'effaced')
                 then
-                    <fo:inline>[[{fo:tei2fo($node/node())}]]</fo:inline>
+                    <fo:inline>[[...]]</fo:inline>
+                else if ($node/@rend = ('strikethrough', 'encircled', 'overUnderlined', 'expunctuated') and normalize-space(string-join($node//text(), '')) ne '')
+                then
+                    <fo:inline text-decoration="line-through">{fo:tei2fo($node/node())}</fo:inline>
                 else
-                    <fo:inline>[{fo:tei2fo($node/node())}]</fo:inline>
-        case element(tei:choice)
+                    <fo:inline>[...]</fo:inline>
+       case element(tei:choice)
             return
                 <fo:inline>{$node/tei:sic/text()}{' (!) '}</fo:inline>
         case element(tei:sic)

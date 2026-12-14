@@ -1293,7 +1293,7 @@
                      <fo:block start-indent="10mm">Incipit (fol. 1va): <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">ኦእግዝእትነ፡ {የሀሉ፡} ድን ግል፡
                                     በ፪ ማርያም፡ ማ<fo:inline>ረ (!) </fo:inline>ሃም፡ እሙ፡ 
                                     {ኦንጉሥነ፡ኢያሱ፡ ብርሃን።} ከሀሊ ፨ 
-                                    ኀበ፡ ይትነበብ፡ መጽሐፈ፡ ተአምርኪ፡  ቄ ሐ፡ ኀዘን፡ ጸልሊ ፨  ወዘሰማዕነ፡ <fo:inline>[...]</fo:inline>
+                                    ኀበ፡ ይትነበብ፡ መጽሐፈ፡ ተአምርኪ፡  ቄ ሐ፡ ኀዘን፡ ጸልሊ ፨  ወዘሰማዕነ፡ <fo:inline>[[...]]</fo:inline>
                                     በልብነ፡ አብቍሲ ፨  አዕፁቂሁ፡ {ወ}አልዕሊ ፨  ወሕንባባቲሁ፡ አፅድሊ ፨</fo:inline>
                      </fo:block>
                      <fo:block start-indent="10mm">Explicit (fol. 1va): <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">
@@ -1318,7 +1318,7 @@
                      </fo:block>
                      <fo:block start-indent="10mm">Incipit (fol. 1va): <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">ኦእግዝእትነ፡ ቅድስት፡ ድን ግል፡
                                         በ ፪ ማርያም፡  ማ<fo:inline>ረ (!) </fo:inline>ሃም፡ እሙ፡ ለኢየሱስ፡ ክርስቶስ፡ ከሀሊ ፨ 
-                                        ኀበ፡ ይትነበብ፡ መጽሐፈ፡ ተአምርኪ፡ አክናፈኪ፡ ጸልሊ ፨  ወዘሰማዕነ፡ <fo:inline>[...]</fo:inline>
+                                        ኀበ፡ ይትነበብ፡ መጽሐፈ፡ ተአምርኪ፡ አክናፈኪ፡ ጸልሊ ፨  ወዘሰማዕነ፡ <fo:inline>[[...]]</fo:inline>
                                         በልብነ፡ አብቍሲ ፨  አዕፁቂሁ፡ አልዕሊ ፨  ወሕንባባቲሁ፡ አፅድሊ ፨</fo:inline>
                      </fo:block>
                      <fo:block start-indent="10mm">Explicit (fol. 1va): <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">
@@ -1328,8 +1328,8 @@
                                         በረከተ፡ አምላኩ፡ የሃሉ፡ ምስለ፡ ፍቁሩ፡ <fo:inline id="d1e485PRS12911KidanaK">ኪዳነ፡ ክርስቶስ፡</fo:inline>
                                         ለዓለመ፡ ዓለም፡ አሜን ፨ ፨ ፨</fo:inline>
                         <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">
-                                        ስረዩ፡ ወባርኩኒ፡ ለጸሐፊሃ፡ <fo:inline>[...]</fo:inline> አቡነ፡ ዘበሰማያት፡ ወሰላመ፡ ገርበኤል፡፡ <fo:inline>[...]</fo:inline>
-                                        ዘወሀብኩ፡ ለመቅድሰ፡ <fo:inline>[...]</fo:inline> ወቀይሰ፡ ገበዝሂ፡ ዘተግሃ፡ ለአጽሕፎታ፡ <fo:inline>[...]</fo:inline>።
+                                        ስረዩ፡ ወባርኩኒ፡ ለጸሐፊሃ፡ <fo:inline>[[...]]</fo:inline> አቡነ፡ ዘበሰማያት፡ ወሰላመ፡ ገርበኤል፡፡ <fo:inline>[...]</fo:inline>
+                                        ዘወሀብኩ፡ ለመቅድሰ፡ <fo:inline>[...]</fo:inline> ወቀይሰ፡ ገበዝሂ፡ ዘተግሃ፡ ለአጽሕፎታ፡ <fo:inline>[[...]]</fo:inline>።
                                         ተሰፊዎሙ፡ <fo:inline>[...]</fo:inline> መንግሥተ፡ ሰማያት፡ ለዓለመ፡ ዓለም፡ አሜን። ኢትርስዑነ፡ አቡነ፡ ዘበሰማያት።
                                     </fo:inline>
                      </fo:block>
