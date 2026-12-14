@@ -595,6 +595,9 @@ declare function fo:tei2foSinRef($nodes as node()*) {
                     text {'{' || string-join(fo:tei2fo($node/node()) ! string(.), '') || '}'}
                 else
                     fo:tei2fo($node/node())
+                    case element(tei:unclear)
+            return
+                <fo:inline>{fo:tei2fo($node/node())} (?)</fo:inline>
         case element(tei:space)
             return
                 <fo:inline>[///]</fo:inline>
@@ -761,6 +764,9 @@ declare function fo:tei2fo($nodes as node()*) {
                     text {'{' || string-join(fo:tei2fo($node/node()) ! string(.), '') || '}'}
                 else
                     fo:tei2fo($node/node())
+                    case element(tei:unclear)
+            return
+                <fo:inline>{fo:tei2fo($node/node())} (?)</fo:inline>
         case element(tei:space)
             return
                 <fo:inline>[///]</fo:inline>
