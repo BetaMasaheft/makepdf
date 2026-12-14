@@ -545,7 +545,7 @@ declare function fo:tei2foSinRef($nodes as node()*) {
                                 if ($node/parent::tei:q) then
                                     ()
                                 else
-                                    <fo:inline>(...)</fo:inline>
+                                    <fo:inline>...</fo:inline>
                         default return
                             <fo:inline>[- ca. {(string($node/@quantity) || ' ' || string($node/@unit))}{
                                     if (xs:integer($node/@quantity) gt 1) then
@@ -558,14 +558,30 @@ declare function fo:tei2foSinRef($nodes as node()*) {
                 if ($node/@rend = 'erasure' or $node/@rend = 'effaced')
                 then
                     <fo:inline>[[...]]</fo:inline>
+                else if ($node/@place = 'overstrike' and normalize-space(string-join($node//text(), '')) ne '')
+                then
+                    <fo:inline>{{
+                    {
+                        let $t := string-join($node//text(), '')
+                        for $i in 1 to string-length($t)
+                        return
+                            <fo:inline border-bottom-style="solid" border-bottom-width="0.5pt">{substring($t, $i, 1)}</fo:inline>
+                    }
+                    }}</fo:inline>
+                else if ($node/@place = 'overstrike')
+                then
+                    <fo:inline>{{[[...]]}}</fo:inline>
                 else if ($node/@rend = ('strikethrough', 'encircled', 'overUnderlined', 'expunctuated') and normalize-space(string-join($node//text(), '')) ne '')
                 then
                     <fo:inline text-decoration="line-through">{fo:tei2fo($node/node())}</fo:inline>
                 else
-                    <fo:inline>[...]</fo:inline>
+                    <fo:inline>[[...]]</fo:inline>
                     case element(tei:choice)
             return
-                <fo:inline>{$node/tei:sic/text()}{' (!) '}</fo:inline>
+                if ($node/tei:abbr and $node/tei:expan) then
+                    <fo:inline>{fo:tei2fo($node/tei:abbr/node())} ({fo:tei2fo($node/tei:expan/node())})</fo:inline>
+                else
+                    <fo:inline>{$node/tei:sic/text()} (!)</fo:inline>
         case element(tei:sic)
             return
                 <fo:inline>{$node/text()}{' (!) '}</fo:inline>
@@ -692,7 +708,7 @@ declare function fo:tei2fo($nodes as node()*) {
                                 if ($node/parent::tei:q) then
                                     ()
                                 else
-                                    <fo:inline>(...)</fo:inline>
+                                    <fo:inline>...</fo:inline>
                         default return
                             <fo:inline>[- ca. {(string($node/@quantity) || ' ' || string($node/@unit))}{
                                     if (xs:integer($node/@quantity) gt 1) then
@@ -705,14 +721,30 @@ declare function fo:tei2fo($nodes as node()*) {
                 if ($node/@rend = 'erasure' or $node/@rend = 'effaced')
                 then
                     <fo:inline>[[...]]</fo:inline>
+                else if ($node/@place = 'overstrike' and normalize-space(string-join($node//text(), '')) ne '')
+                then
+                    <fo:inline>{{
+                    {
+                        let $t := string-join($node//text(), '')
+                        for $i in 1 to string-length($t)
+                        return
+                            <fo:inline border-bottom-style="solid" border-bottom-width="0.5pt">{substring($t, $i, 1)}</fo:inline>
+                    }
+                    }}</fo:inline>
+                else if ($node/@place = 'overstrike')
+                then
+                    <fo:inline>{{[[...]]}}</fo:inline>
                 else if ($node/@rend = ('strikethrough', 'encircled', 'overUnderlined', 'expunctuated') and normalize-space(string-join($node//text(), '')) ne '')
                 then
                     <fo:inline text-decoration="line-through">{fo:tei2fo($node/node())}</fo:inline>
                 else
-                    <fo:inline>[...]</fo:inline>
+                    <fo:inline>[[...]]</fo:inline>
        case element(tei:choice)
             return
-                <fo:inline>{$node/tei:sic/text()}{' (!) '}</fo:inline>
+                if ($node/tei:abbr and $node/tei:expan) then
+                    <fo:inline>{fo:tei2fo($node/tei:abbr/node())} ({fo:tei2fo($node/tei:expan/node())})</fo:inline>
+                else
+                    <fo:inline>{$node/tei:sic/text()} (!)</fo:inline>
         case element(tei:sic)
             return
                 <fo:inline>{$node/text()}{' (!) '}</fo:inline>
