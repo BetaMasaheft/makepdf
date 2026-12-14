@@ -1352,7 +1352,7 @@ case element(tei:ab)
 
 case element(tei:lb)
     return
-        ()
+        <fo:block/>
 case element(tei:desc)
     return
         <fo:inline>
@@ -2027,15 +2027,16 @@ case element()
         fo:tei2fo($node/node())
 case text()
     return
-        if (matches($node, '\p{IsEthiopic}'))
+        if (normalize-space($node) = '')
         then
-            replace($node, '᎓', '፡')
-            => replace(' ፡', '፡ ')
-            => replace('(\S{2})', '​$1')
-            => replace('(​(፡))', '$2')
-            => replace('(​$)', '')
+            ()
         else
-            $node
+            if (matches($node, '\p{IsEthiopic}'))
+            then
+                replace($node, '᎓', '፡')
+                => replace('(\S)\s*፡', '$1፡')
+            else
+                $node
 
 default
     return

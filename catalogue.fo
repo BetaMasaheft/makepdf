@@ -1290,18 +1290,14 @@
                                     Gospel of Luke 20:27-38 (fols 3va–3vb,  fols 5ra–5vb),
                                     Prayer of the incense (<fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">ጸሎተ፡ ዕጣን፡</fo:inline>, fols 4ra–4rb),
                                 </fo:block>
-                     <fo:block start-indent="10mm">Incipit (fol. 1va): <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">
-                                    ኦእግዝእትነ፡ {የሀሉ፡} ድን ግል፡
+                     <fo:block start-indent="10mm">Incipit (fol. 1va): <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">ኦእግዝእትነ፡ {የሀሉ፡} ድን ግል፡
                                     በ፪ ማርያም፡ ማ<fo:inline>ረ (!) </fo:inline>ሃም፡ እሙ፡ 
-                                    {ኦንጉሥነ፡ ኢያሱ፡ ብርሃን።} ከሀሊ ፨ 
+                                    {ኦንጉሥነ፡ኢያሱ፡ ብርሃን።} ከሀሊ ፨ 
                                     ኀበ፡ ይትነበብ፡ መጽሐፈ፡ ተአምርኪ፡  ቄ ሐ፡ ኀዘን፡ ጸልሊ ፨  ወዘሰማዕነ፡ <fo:inline>[...]</fo:inline>
                                     በልብነ፡ አብቍሲ ፨  አዕፁቂሁ፡ {ወ}አልዕሊ ፨  ወሕንባባቲሁ፡ አፅድሊ ፨</fo:inline>
                      </fo:block>
                      <fo:block start-indent="10mm">Explicit (fol. 1va): <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">
-                                    
-                                    በዝ፡ ዓለም፡ እምኔነ፡ ኢትሰሰሊ ፨  ወበዘይመጽእ፡ ዓለም፡ ወልድኪ፡  {ወለተ፡ ሚካኤል፡}
-                                    ፩  በእንተ፡ <fo:inline>&lt;...&gt;</fo:inline> ቅዳሜ፡ <fo:inline>ኀሩያነ፡ (!) </fo:inline>
-                                    ፪  በእንተ፡ <fo:inline font-family="Ludolfus" font-size="10.5pt"> (fol. 23r) </fo:inline> (b)  ብፁዓን።
+                                    በዝ፡ ዓለም፡ እምኔነ፡ ኢትሰሰሊ ፨  ወበዘይመጽእ፡ ዓለም፡ ወልድኪ፡  {ወለተ፡ ሚካኤል፡}፩  በእንተ፡ <fo:inline>&lt;...&gt;</fo:inline> ቅዳሜ፡ <fo:inline>ኀሩያነ፡ (!) </fo:inline>፪  በእንተ፡ <fo:inline font-family="Ludolfus" font-size="10.5pt"> (fol. 23r) </fo:inline> (b)  ብፁዓን።
                                      ፫  በእንተ፡ ወተና<fo:inline>[ገ]</fo:inline>ሮሙ፡
                                      ፬  በእንተ፡ ወልደ <fo:inline>[ለእግ]</fo:inline>ዚእነ።
                                 </fo:inline>
@@ -1319,24 +1315,18 @@
                   <fo:list-item-body start-indent="body-start()">
                      <fo:block hyphenate="true" font-family="Ludolfus">Fol. 1va: <fo:inline xml:lang="en" hyphenate="true">Hymn to Our Lady Mary, CAe 3093.</fo:inline>
                      </fo:block>
-                     <fo:block start-indent="10mm">Incipit (fol. 1va): <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">
-                                        ኦእግዝእትነ፡ ቅድስት፡ ድን ግል፡
+                     <fo:block start-indent="10mm">Incipit (fol. 1va): <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">ኦእግዝእትነ፡ ቅድስት፡ ድን ግል፡
                                         በ ፪ ማርያም፡  ማ<fo:inline>ረ (!) </fo:inline>ሃም፡ እሙ፡ ለኢየሱስ፡ ክርስቶስ፡ ከሀሊ ፨ 
                                         ኀበ፡ ይትነበብ፡ መጽሐፈ፡ ተአምርኪ፡ አክናፈኪ፡ ጸልሊ ፨  ወዘሰማዕነ፡ <fo:inline>[...]</fo:inline>
                                         በልብነ፡ አብቍሲ ፨  አዕፁቂሁ፡ አልዕሊ ፨  ወሕንባባቲሁ፡ አፅድሊ ፨</fo:inline>
                      </fo:block>
                      <fo:block start-indent="10mm">Explicit (fol. 1va): <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">
-                                        
                                         በዝ፡ ዓለም፡ እምኔነ፡ ኢትሰሰሊ ፨  ወበዘይመጽእ፡ ዓለም፡ ወልድኪ፡ ነፍስነ፡ እምነፍስኪ፡ ኢይሌሊ ፨ 
-                                        ለዓለመ፡ ዓለም፡ አሜን ፨
-                                    </fo:inline>
+                                        ለዓለመ፡ ዓለም፡ አሜን ፨</fo:inline>
                         <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">
-                                        
                                         በረከተ፡ አምላኩ፡ የሃሉ፡ ምስለ፡ ፍቁሩ፡ <fo:inline id="d1e485PRS12911KidanaK">ኪዳነ፡ ክርስቶስ፡</fo:inline>
-                                        ለዓለመ፡ ዓለም፡ አሜን ፨ ፨ ፨
-                                    </fo:inline>
+                                        ለዓለመ፡ ዓለም፡ አሜን ፨ ፨ ፨</fo:inline>
                         <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">
-                                        
                                         ስረዩ፡ ወባርኩኒ፡ ለጸሐፊሃ፡ <fo:inline>[...]</fo:inline> አቡነ፡ ዘበሰማያት፡ ወሰላመ፡ ገርበኤል፡፡ <fo:inline>[...]</fo:inline>
                                         ዘወሀብኩ፡ ለመቅድሰ፡ <fo:inline>[...]</fo:inline> ወቀይሰ፡ ገበዝሂ፡ ዘተግሃ፡ ለአጽሕፎታ፡ <fo:inline>[...]</fo:inline>።
                                         ተሰፊዎሙ፡ <fo:inline>[...]</fo:inline> መንግሥተ፡ ሰማያት፡ ለዓለመ፡ ዓለም፡ አሜን። ኢትርስዑነ፡ አቡነ፡ ዘበሰማያት።
@@ -1353,19 +1343,15 @@
                   <fo:list-item-body start-indent="body-start()">
                      <fo:block hyphenate="true" font-family="Ludolfus">Fols 1va–2rb: <fo:inline xml:lang="en" hyphenate="true">Prayer to Jesus Christ (<fo:inline>Səbḥat laka nəngər kʷəllo səbḥatika…</fo:inline>)</fo:inline>
                      </fo:block>
-                     <fo:block start-indent="10mm">Incipit (fols 1va–1vb): <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">
-                                ሰላም፡ ለ ኪ<fo:inline>[፡]</fo:inline> ኦእግዝእትየ፡
+                     <fo:block start-indent="10mm">Incipit (fols 1va–1vb): <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">ሰላም፡ ለ ኪ<fo:inline>[፡]</fo:inline> ኦእግዝእትየ፡
                                  ማርያም፡  ድንግል፡ እመ፡   (b)   መድኅን፡ ወእመ፡ ብርሃን ፨ 
                                 እመ፡ ቍርባን ፤  ወእመ፡ ዕጣን ፤  እመ፡ ነድ ፤  ወእመ፡
-                                ዋሕድ ፨  እመ፡ ንጉሥ፡ ወእመ፡ ክርስቶስ፡ እመ፡ መሲሕ ፤  ወእመ፡ መለኮታዊ፡ መፍርህ ፨
-                            </fo:inline>
+                                ዋሕድ ፨  እመ፡ ንጉሥ፡ ወእመ፡ ክርስቶስ፡ እመ፡ መሲሕ ፤  ወእመ፡ መለኮታዊ፡ መፍርህ ፨</fo:inline>
                      </fo:block>
                      <fo:block start-indent="10mm">Explicit (fol. 2rb): <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">
-                                
                                 ቅዱሳን፡ ወንጹሓን፡ ድንግልናኪ፡ እለ፡ ይሴብሑ ፨  ኀበ፡ ሥእልኪ፡ እለ፡ ይጸርሑ፡ ብርሃነ፡ ገጽኪ፡ ይትሞጥሑ ፨ 
                                 ኀበ፡ ቤተ፡ መርዓሁ፡ ለወልድኪ ፤  ያንፈርዕፁ፡ ወይትፌሥሑ ፤  ለዓለመ ፤ 
-                                ዓለም ፤  አሜን ፨ ፨ ፨
-                            </fo:inline>
+                                ዓለም ፤  አሜን ፨ ፨ ፨</fo:inline>
                      </fo:block>
                   </fo:list-item-body>
                </fo:list-item>
@@ -1391,19 +1377,14 @@
                   <fo:list-item-body start-indent="body-start()">
                      <fo:block hyphenate="true" font-family="Ludolfus">Fols 7ra–7vb: <fo:inline xml:lang="en" hyphenate="true">Second Epistle to the Corinthians, incomplete, CAe 3517.</fo:inline>
                      </fo:block>
-                     <fo:block start-indent="10mm">Incipit (fol. 7ra): <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">
-                                ወእነግረክሙ፡ አኃዊነ፡ ጸጋ፡ እግዚአብሔ ር፡ ዘተውህበ፡ ለቤተ፡ ክርስቲያን፡ ዘመቂዶንያ ፨ 
+                     <fo:block start-indent="10mm">Incipit (fol. 7ra): <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">ወእነግረክሙ፡ አኃዊነ፡ ጸጋ፡ እግዚአብሔ ር፡ ዘተውህበ፡ ለቤተ፡ ክርስቲያን፡ ዘመቂዶንያ ፨ 
                                 እስመ፡ እምብዙኀ፡ መከራ፡ ሕማሞሙ፡ ፈድፈደ፡ ፍሥሐሆሙ፡ ምስለ፡ ዕመቀ፡ ንዲቶሙ፡ ፈድፈደት፡ ፍሥሐ፡ ብዕሎሙ ፨ 
-                                እስመ<fo:inline>[፡]</fo:inline> ለልየ፡ ሰማዕቶሙ፡ ከመ፡ በአምጣነ፡ ኃይሎሙ ፨
-                            </fo:inline>
+                                እስመ<fo:inline>[፡]</fo:inline> ለልየ፡ ሰማዕቶሙ፡ ከመ፡ በአምጣነ፡ ኃይሎሙ ፨</fo:inline>
                      </fo:block>
                      <fo:block start-indent="10mm">Explicit (fol. 7vb): <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">
-                                
                                 እስመ፡ ተረፈ፡ ዚአክሙ፡ ውስተ፡ ንትጋ፡ እልክቱ፡ ይከውን ፨  ወተረፈ፡ ዚአሆሙ፡ ውስተ፡ ንትጋ፡ ዚአክሙ፡ ከመ፡ ይኩን፡ ሀልዎትክሙ፡
-                                ዕሩየ፡ በኵሉ ፨  እስመ፡ ከመዝ፡ ይቤ፡ መጽሐፍ፡ ዘቦ፡ ብዙኃ፡ ኢያትረፈ፡ ወዘቦ፡ ውሑድ፡ ኢያሕፀፀ ፨
-                            </fo:inline>
+                                ዕሩየ፡ በኵሉ ፨  እስመ፡ ከመዝ፡ ይቤ፡ መጽሐፍ፡ ዘቦ፡ ብዙኃ፡ ኢያትረፈ፡ ወዘቦ፡ ውሑድ፡ ኢያሕፀፀ ፨</fo:inline>
                         <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">
-                                
                                 በረከታ ቲ ሆሙ።  ለሐና፡ ወኢያቄም፡  ዘወለድዋ፡
                                  ለማርያም፡  መራን፡ ከመ፡ ያድኅነነ፡ እመስገርት፡ አርዌ፡ ርጉም፡ ለዓለመ፡ ዓለም፡ አሜን። ሃ ሌ፡ ሉያ፡ 
                                 በብዝሖ፡ ኂሩት፡ ክም፡  ኢያቄም፡ ወ<fo:inline font-family="Ludolfus" font-size="10.5pt"> (fol. 78v) </fo:inline>ሐና፡  ሰውሩነ፡ እምሰይጣን፡ መከራ፡ ለዘቲ፡ መጽሐፍ፡
@@ -1513,7 +1494,7 @@
                                         and <fo:inline baseline-shift="2pt"
                                    font-size="14pt"
                                    font-family="Scheherazade"
-                                   writing-mode="rl">حَرمة</fo:inline>, and on fol. 96r <fo:inline baseline-shift="2pt"
+                                   writing-mode="rl">حَرمة</fo:inline>, and on fol. 96r<fo:inline baseline-shift="2pt"
                                    font-size="14pt"
                                    font-family="Scheherazade"
                                    writing-mode="rl">بسم الله الرووف الرحيم المجد لله في العلا</fo:inline> .</fo:block>
@@ -1679,8 +1660,7 @@
                                       In the areas at the top, the straight lines cross each other to form two 6-pointed stars.
                                       Triple straight lines decorate the turn-ins where they form concentric frames, and the spine where they cross each other diagonally.
                                       Double circles decorate the edges of the boards.
-                                    
-                                      <fo:inline id="d1e1721">Slit-braid</fo:inline> endbands are present.
+                                    <fo:inline id="d1e1721">Slit-braid</fo:inline> endbands are present.
                                     
                                   Chainstitch sewing on four sewing stations (two pairs); periodic fold pattern. Two S-plied threads are used.
                                   The sewing starts from the first quire where, for each pair of sewing stations, there is one length of thread in the centre-fold,
@@ -1903,7 +1883,7 @@
                    page-break-after="avoid">Miniatures</fo:block>
          <fo:block provisional-label-separation="1em"
                    provisional-distance-between-starts="2em">
-            <fo:inline>(1) Fols 3v–4r: <fo:inline> The Trinity on the verso is framed
+            <fo:inline>(1) Fols 3v–4r: <fo:inline>The Trinity on the verso is framed
                       by an octagon and surrounded by the <fo:inline id="d1e1205">Tetramorph</fo:inline> arranged in the
                       Angel, Eagle, Ox and Lion order. On the recto, the Twenty-Four Elders from the Book of Revelation,
                       bearing <fo:inline id="d1e1208">censers</fo:inline> and <fo:inline id="d1e1211">crosses</fo:inline>, turn their gaze towards the opposite page.
@@ -2006,8 +1986,7 @@ beneath him.
                       space-after="3mm"
                       page-break-inside="avoid"
                       page-break-after="avoid">History</fo:block>
-            <fo:block>
-                             The
+            <fo:block> The
                             date of production, taking into account the handwriting and the frame on fol. 4r,
                             is probably a period between the mid-seventeenth to mid-eighteenth century. The name of <fo:inline id="d1e1783PRS12973Rehr">Rǝḫruḫ Krǝstos</fo:inline> is mentioned in the
                             supplication formulas throughout the manuscript following the phrase
