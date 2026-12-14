@@ -206,14 +206,11 @@ declare function fo:lang($lang as xs:string) {
             return
                 attribute font-family {'Titus'}
         case 'gez'
-            return
-                (attribute font-family {'Ludolfus'}, attribute letter-spacing {'0.5pt'}, attribute font-size {'0.9em'})
         case 'ti'
-            return
-                (attribute font-family {'Ludolfus'}, attribute letter-spacing {'0.5pt'}, attribute font-size {'0.9em'})
+        case 'am'
         case 'amh'
             return
-                (attribute font-family {'Ludolfus'}, attribute letter-spacing {'0.5pt'}, attribute font-size {'0.9em'})
+                (attribute font-family {'Ludolfus'}, attribute letter-spacing {'0.5pt'}, attribute font-size {'9.45pt'})
         case 'sa'
             return
                 attribute font-family {'NotoSansDevanagari'}
@@ -403,22 +400,29 @@ year, CAe 5886
             let $TITSEL := 
             if (contains($fullref, '#')) then
             
-            string-join(fo:tei2fo($maintitleEN), ' ') || ': ' || $subtitle
+            string-join(fo:tei2fo($maintitleEN)[normalize-space(.)], ' ') || ': ' || $subtitle
             
             else
             
-            if  ($maintitleENgez) then string-join(fo:tei2fo($maintitleENgez), ' ')
+            if  ($maintitleENgez) then string-join(fo:tei2fo($maintitleENgez)[normalize-space(.)], ' ')
             
             else
             if ($geeztitle) then
-                '‘' || string-join(fo:tei2fo($titleENgez), ' ') || '’' || ' (' || string-join(fo:tei2fo($geeztitle), ' ') || ')'
+                ('‘' || string-join(fo:tei2fo($titleENgez)[normalize-space(.)], ' ') || '’' || ' (',
+                <fo:inline font-family="{'Ludolfus'}" letter-spacing="{'0.5pt'}" font-size="{'9.45pt'}">{replace(string-join(fo:tei2fo($geeztitle)[normalize-space(.)], ' '), '[\s&#160;]+$', '')}</fo:inline>)
                 
             else
             if ($titleENNOgez) then
-                string-join(fo:tei2fo($titleENNOgez), ' ') else string-join(fo:tei2fo($firsttitle), ' ')
+                string-join(fo:tei2fo($titleENNOgez)[normalize-space(.)], ' ') else string-join(fo:tei2fo($firsttitle)[normalize-space(.)], ' ')
+            let $close := if ($geeztitle and not($maintitleENgez)) then ')' else ''
             return
             if (contains($fullref, '#')) then $TITSEL else
-                $TITSEL || $incomplete || ', CAe ' || substring($ref, 4, 4) || $tigrinya || '.'
+                (for $t in $TITSEL return
+            if ($t instance of node()) then $t
+            else replace(string($t), '[\s&#160;]+$', ''),
+        if (normalize-space(string($incomplete))) then $incomplete else (),
+        $close || ', CAe ' || substring($ref, 4, 4) || $tigrinya,
+        if ($title/following-sibling::node()[normalize-space()]) then () else '.')
         else
             fo:tei2fo($title)
 
@@ -454,14 +458,21 @@ declare function fo:titleSelector($fullref) {
     let $TITSEL := if ($geeztitle) then
         (
         if ($maintitleENgez) then
-            string-join($maintitleENgez/text(), ' ') || ' (' || string-join($geeztitle/text(), ' ') || ')'
+            (string-join($maintitleENgez/text(), ' ') || ' (',
+            <fo:inline font-family="{'Ludolfus'}" letter-spacing="{'0.5pt'}" font-size="{'9.45pt'}">{string-join($geeztitle/text(), ' ')}</fo:inline>,
+            ')')
           else
-            '‘' || string-join($titleENgez/text(), ' ') || '’' || ' (' || string-join($geeztitle/text(), ' ') || ')'
+            ('‘' || string-join($titleENgez/text(), ' ') || '’' || ' (',
+            <fo:inline font-family="{'Ludolfus'}" letter-spacing="{'0.5pt'}" font-size="{'9.45pt'}">{string-join($geeztitle/text(), ' ')}</fo:inline>,
+            ')')
         )
     else
         string-join($titleENNOgez/text(), ' ')
     return
-        $TITSEL || ', CAe ' || substring($ref, 4, 4)
+        if ($geeztitle) then
+            ($TITSEL, ', CAe ' || substring($ref, 4, 4))
+        else
+            $TITSEL || ', CAe ' || substring($ref, 4, 4)
 };
 
 declare function fo:figDesc2fo($nodes as node()*) {
@@ -1122,6 +1133,9 @@ case element(tei:signed)
 
 case element(tei:date)
     return
+        if ($node/ancestor::tei:colophon and not(normalize-space(string($node)))) then
+            ()
+        else
         if ($node/text()) then
             fo:tei2fo($node/node())
         else
@@ -1770,9 +1784,9 @@ case element(tei:colophon)
                             fo:lang($node/tei:note/@xml:lang)
                         else
                             ()
-                    }{fo:tei2fo($node/tei:note/node())}</fo:inline>
+                    }{fo:tei2fo($node/tei:note/node()[not(name() = 'date' and not(normalize-space(string(.))) and not(@when) and not(@notBefore) and not(@notAfter))])}</fo:inline>
             }
-            {fo:tei2fo($node/node()[not(name() = 'locus')][not(name() = 'foreign')][not(name() = 'note')])}
+            {fo:tei2fo($node/node()[not(name() = 'locus')][not(name() = 'foreign')][not(name() = 'note')][not(name() = 'date' and not(normalize-space(string(.))) and not(@when) and not(@notBefore) and not(@notAfter))])}
         </fo:block>,
         for $text in $node/tei:foreign
         return
@@ -2088,11 +2102,7 @@ case text()
         if (matches($node, '\p{IsEthiopic}'))
         then
             replace($node, '᎓', '፡')
-            => replace(' ፡', '፡ ')
-            => replace('(\S{2})', '​$1')
-            => replace('(​(፡))', '$2')
-            => replace('(​$)', '')
-            => replace('​(?=[፡።፣፤፥፦፧፨»:;])', '')
+            => replace(' ([፡።፣፤፥፦፧፨»])', '$1')
         else
             $node
 

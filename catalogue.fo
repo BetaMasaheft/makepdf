@@ -1261,12 +1261,12 @@
                      <fo:block hyphenate="true" font-family="Ludolfus">Fols 1va–2rb: <fo:inline xml:lang="en" hyphenate="true">Hymns</fo:inline>
                      </fo:block>
                      <fo:block>Hymns are designated as
-                                ‘salām-hymn’ when starting with <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">ሰላም፡</fo:inline> and as ‘ʿārke-hymn’ when starting
-                                with other words.  A relation to <fo:inline>‘Chronicle of the kings’ (ታሪከ፡ ነገሥት፡), CAe 2422</fo:inline> is possible. 
+                                ‘salām-hymn’ when starting with <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="9.45pt">ሰላም፡</fo:inline> and as ‘ʿārke-hymn’ when starting
+                                with other words.  A relation to <fo:inline>‘Chronicle of the kings’ (<fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="9.45pt">ታሪከ፡ ነገሥት፡</fo:inline>) , CAe 2422</fo:inline> is possible. 
                                 It might be related to the events leading up to the siege of
-                                <fo:inline id="d1e277LOC4547Maqdal">Maqdalā</fo:inline>, especially the cannon (<fo:inline font-family="Ludolfus">ቦምባ፡</fo:inline>) brought there, as related in
+                                <fo:inline id="d1e277LOC4547Maqdal">Maqdalā</fo:inline>, especially the cannon (<fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="9.45pt">ቦምባ፡</fo:inline>) brought there, as related in
                                 Mondon-Vidailhet 1904,  46–47, where a
-                                <fo:inline>Rās</fo:inline> Bisawwǝr is also mentioned as <fo:inline font-family="Ludolfus">የመቅደላ፡ ጠባቂ፡</fo:inline>
+                                <fo:inline>Rās</fo:inline> Bisawwǝr is also mentioned as <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="9.45pt">የመቅደላ፡ ጠባቂ፡</fo:inline>
                                 (Mondon-Vidailhet 1904,  50). <fo:inline>The text is furnished with musical notation.</fo:inline>
                      </fo:block>
                   </fo:list-item-body>
@@ -1284,20 +1284,23 @@
                      </fo:block>
                      <fo:block>
                                     A stichometric note, that states that the Gospel of Matthew has 2700 lines (according to the
-                                    meaning of <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">ቃል፡</fo:inline> in
-                                    this context), is added at the end of the text on fol. 35ra: <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">ወንጌል፡ ዘማቴዎስ፡ ቃሉ፡ ፳፻ወ፯፻።</fo:inline>.
+                                    meaning of <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="9.45pt">ቃል፡</fo:inline> in
+                                    this context), is added at the end of the text on fol. 35ra: <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="9.45pt">ወንጌል፡ ዘማቴዎስ፡ ቃሉ፡ ፳፻ወ፯፻።</fo:inline>.
                                     This section includes the following biblical quotations and prayers:
                                     Gospel of Luke 20:27-38 (fols 3va–3vb,  fols 5ra–5vb),
-                                    Prayer of the incense (<fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">ጸሎተ፡ ዕጣን፡</fo:inline>, fols 4ra–4rb),
+                                    Prayer of the incense (<fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="9.45pt">ጸሎተ፡ ዕጣን፡</fo:inline>, fols 4ra–4rb),
                                 </fo:block>
-                     <fo:block start-indent="10mm">Incipit (fol. 1va): <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">ኦእግዝእትነ፡ {የሀሉ፡} ድን ግል፡
+                     <fo:block start-indent="10mm">Incipit (fol. 1va): <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="9.45pt">
+                                    ኦእግዝእትነ፡ {የሀሉ፡} ድን ግል፡
                                     በ፪ ማርያም፡ ማ<fo:inline>ረ (!) </fo:inline>ሃም፡ <fo:inline>...</fo:inline> እሙ፡ 
-                                    {ኦንጉሥነ፡ኢያሱ፡ ብርሃን።} ከሀሊ ፨ 
+                                    {ኦንጉሥነ፡ ኢያሱ፡ ብርሃን።} ከሀሊ ፨ 
                                     ኀበ፡ ይትነበብ፡ መጽሐፈ፡ ተአምርኪ፡ <fo:inline>ቄ (?)</fo:inline>ሐ፡ ኀዘን፡ ጸልሊ ፨  ወዘሰማዕነ፡ <fo:inline>[[...]]</fo:inline>
                                     በልብነ፡ አብቍሲ ፨  አዕፁቂሁ፡ {ወ}አልዕሊ ፨  ወሕንባባቲሁ፡ አፅድሊ ፨</fo:inline>
                      </fo:block>
-                     <fo:block start-indent="10mm">Explicit (fol. 1va): <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">
-                                    በዝ፡ ዓለም፡ እምኔነ፡ ኢትሰሰሊ ፨  ወበዘይመጽእ፡ ዓለም፡ ወልድኪ፡  {ወለተ፡ ሚካኤል፡}<fo:block/>፩  በእንተ፡ <fo:inline>&lt;...&gt;</fo:inline> ቅዳሜ፡ <fo:inline>ኀሩያነ፡ (!)</fo:inline>
+                     <fo:block start-indent="10mm">Explicit (fol. 1va): <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="9.45pt">
+                                    
+                                    በዝ፡ ዓለም፡ እምኔነ፡ ኢትሰሰሊ ፨  ወበዘይመጽእ፡ ዓለም፡ ወልድኪ፡  {ወለተ፡ ሚካኤል፡}
+                                    <fo:block/>፩  በእንተ፡ <fo:inline>&lt;...&gt;</fo:inline> ቅዳሜ፡ <fo:inline>ኀሩያነ፡ (!)</fo:inline>
                            <fo:block/>፪  በእንተ፡ <fo:inline font-family="Ludolfus" font-size="10.5pt"> (fol. 23r) </fo:inline> (b)  ብፁዓን።
                                     <fo:block/>፫  በእንተ፡ ወተና<fo:inline>[ገ]</fo:inline>ሮሙ፡
                                     <fo:block/>፬  በእንተ፡ ወልደ <fo:inline>[ለእግ]</fo:inline>ዚእነ።
@@ -1314,20 +1317,26 @@
                      <fo:block hyphenate="true" font-family="Ludolfus">I-1-1) </fo:block>
                   </fo:list-item-label>
                   <fo:list-item-body start-indent="body-start()">
-                     <fo:block hyphenate="true" font-family="Ludolfus">Fol. 1va: <fo:inline xml:lang="en" hyphenate="true">Hymn to Our Lady Mary, CAe 3093.</fo:inline>
+                     <fo:block hyphenate="true" font-family="Ludolfus">Fol. 1va: <fo:inline xml:lang="en" hyphenate="true">Hymn to Our Lady Mary , CAe 3093</fo:inline>
                      </fo:block>
-                     <fo:block start-indent="10mm">Incipit (fol. 1va): <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">ኦእግዝእትነ፡ <fo:inline>[///]</fo:inline> ቅድስት፡ ድን ግል፡
+                     <fo:block start-indent="10mm">Incipit (fol. 1va): <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="9.45pt">
+                                        ኦእግዝእትነ፡ <fo:inline>[///]</fo:inline> ቅድስት፡ ድን ግል፡
                                         በ ፪ ማርያም፡  ማ<fo:inline>ረ (!) </fo:inline>ሃም፡ እሙ፡ ለኢየሱስ፡ ክርስቶስ፡ ከሀሊ ፨ 
                                         ኀበ፡ ይትነበብ፡ መጽሐፈ፡ ተአምርኪ፡ አክናፈኪ፡ ጸልሊ ፨  ወዘሰማዕነ፡ <fo:inline>[[...]]</fo:inline>
                                         በልብነ፡ አብቍሲ ፨  አዕፁቂሁ፡ አልዕሊ ፨  ወሕንባባቲሁ፡ አፅድሊ ፨</fo:inline>
                      </fo:block>
-                     <fo:block start-indent="10mm">Explicit (fol. 1va): <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">
+                     <fo:block start-indent="10mm">Explicit (fol. 1va): <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="9.45pt">
+                                        
                                         በዝ፡ ዓለም፡ እምኔነ፡ ኢትሰሰሊ ፨  ወበዘይመጽእ፡ ዓለም፡ ወልድኪ፡ ነፍስነ፡ እምነፍስኪ፡ ኢይሌሊ ፨ 
-                                        ለዓለመ፡ ዓለም፡ አሜን ፨</fo:inline>
-                        <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">
+                                        ለዓለመ፡ ዓለም፡ አሜን ፨
+                                    </fo:inline>
+                        <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="9.45pt">
+                                        
                                         በረከተ፡ አምላኩ፡ የሃሉ፡ ምስለ፡ ፍቁሩ፡ <fo:inline id="d1e489PRS12911KidanaK">ኪዳነ፡ ክርስቶስ፡</fo:inline>
-                                        ለዓለመ፡ ዓለም፡ አሜን ፨ ፨ ፨</fo:inline>
-                        <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">
+                                        ለዓለመ፡ ዓለም፡ አሜን ፨ ፨ ፨
+                                    </fo:inline>
+                        <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="9.45pt">
+                                        
                                         ስረዩ፡ ወባርኩኒ፡ ለጸሐፊሃ፡ <fo:inline>[[...]]</fo:inline> አቡነ፡ ዘበሰማያት፡ 
                                         ወሰላመ፡ ገርበኤል፡፡ <fo:inline>[[...]]</fo:inline>
                                         ዘወሀብኩ፡ ለመቅድሰ፡ <fo:inline>[[...]]</fo:inline> ወቀይሰ፡ ገበዝሂ፡ ዘተግሃ፡ 
@@ -1348,15 +1357,19 @@
                   <fo:list-item-body start-indent="body-start()">
                      <fo:block hyphenate="true" font-family="Ludolfus">Fols 1va–2rb: <fo:inline xml:lang="en" hyphenate="true">Prayer to Jesus Christ (<fo:inline>Səbḥat laka nəngər kʷəllo səbḥatika…</fo:inline>)</fo:inline>
                      </fo:block>
-                     <fo:block start-indent="10mm">Incipit (fols 1va–1vb): <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">ሰላም፡ ለ ኪ<fo:inline>[፡]</fo:inline> ኦእግዝእትየ፡
+                     <fo:block start-indent="10mm">Incipit (fols 1va–1vb): <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="9.45pt">
+                                ሰላም፡ ለ ኪ<fo:inline>[፡]</fo:inline> ኦእግዝእትየ፡
                                  ማርያም፡  ድንግል፡ እመ፡   (b)   መድኅን፡ ወእመ፡ ብርሃን ፨ 
                                 እመ፡ ቍርባን ፤  ወእመ፡ ዕጣን ፤  እመ፡ ነድ ፤  ወእመ፡
-                                ዋሕድ ፨  እመ፡ ንጉሥ፡ ወእመ፡ ክርስቶስ፡ እመ፡ መሲሕ ፤  ወእመ፡ መለኮታዊ፡ መፍርህ ፨</fo:inline>
+                                ዋሕድ ፨  እመ፡ ንጉሥ፡ ወእመ፡ ክርስቶስ፡ እመ፡ መሲሕ ፤  ወእመ፡ መለኮታዊ፡ መፍርህ ፨
+                            </fo:inline>
                      </fo:block>
-                     <fo:block start-indent="10mm">Explicit (fol. 2rb): <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">
+                     <fo:block start-indent="10mm">Explicit (fol. 2rb): <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="9.45pt">
+                                
                                 ቅዱሳን፡ ወንጹሓን፡ ድንግልናኪ፡ እለ፡ ይሴብሑ ፨  ኀበ፡ ሥእልኪ፡ እለ፡ ይጸርሑ፡ ብርሃነ፡ ገጽኪ፡ ይትሞጥሑ ፨ 
                                 ኀበ፡ ቤተ፡ መርዓሁ፡ ለወልድኪ ፤  ያንፈርዕፁ፡ ወይትፌሥሑ ፤  ለዓለመ ፤ 
-                                ዓለም ፤  አሜን ፨ ፨ ፨</fo:inline>
+                                ዓለም ፤  አሜን ፨፨፨
+                            </fo:inline>
                      </fo:block>
                   </fo:list-item-body>
                </fo:list-item>
@@ -1380,17 +1393,22 @@
                      <fo:block hyphenate="true" font-family="Ludolfus">II-1) </fo:block>
                   </fo:list-item-label>
                   <fo:list-item-body start-indent="body-start()">
-                     <fo:block hyphenate="true" font-family="Ludolfus">Fols 7ra–7vb: <fo:inline xml:lang="en" hyphenate="true">Second Epistle to the Corinthians, incomplete, CAe 3517.</fo:inline>
+                     <fo:block hyphenate="true" font-family="Ludolfus">Fols 7ra–7vb: <fo:inline xml:lang="en" hyphenate="true">Second Epistle to the Corinthians , incomplete , CAe 3517</fo:inline>
                      </fo:block>
-                     <fo:block start-indent="10mm">Incipit (fol. 7ra): <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">ወእነግረክሙ፡ አኃዊነ፡ ጸጋ፡ እግዚአብሔ ር፡ ዘተውህበ፡ ለቤተ፡ ክርስቲያን፡ ዘመቂዶንያ ፨ 
+                     <fo:block start-indent="10mm">Incipit (fol. 7ra): <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="9.45pt">
+                                ወእነግረክሙ፡ አኃዊነ፡ ጸጋ፡ እግዚአብሔ ር፡ ዘተውህበ፡ ለቤተ፡ ክርስቲያን፡ ዘመቂዶንያ ፨ 
                                 እስመ፡ እምብዙኀ፡ መከራ፡ ሕማሞሙ፡ ፈድፈደ፡ ፍሥሐሆሙ፡ ምስለ፡ ዕመቀ፡ ንዲቶሙ፡ ፈድፈደት፡ ፍሥሐ፡ ብዕሎሙ ፨ 
                                 እስመ<fo:inline>[፡]</fo:inline>
-                           <fo:block/> ለልየ፡ ሰማዕቶሙ፡ ከመ፡ በአምጣነ፡ ኃይሎሙ ፨</fo:inline>
+                           <fo:block/> ለልየ፡ ሰማዕቶሙ፡ ከመ፡ በአምጣነ፡ ኃይሎሙ ፨
+                            </fo:inline>
                      </fo:block>
-                     <fo:block start-indent="10mm">Explicit (fol. 7vb): <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">
+                     <fo:block start-indent="10mm">Explicit (fol. 7vb): <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="9.45pt">
+                                
                                 እስመ፡ ተረፈ፡ ዚአክሙ፡ ውስተ፡ ንትጋ፡ እልክቱ፡ ይከውን ፨  ወተረፈ፡ ዚአሆሙ፡ ውስተ፡ ንትጋ፡ ዚአክሙ፡ ከመ፡ ይኩን፡ ሀልዎትክሙ፡
-                                ዕሩየ፡ በኵሉ ፨  እስመ፡ ከመዝ፡ ይቤ፡ መጽሐፍ፡ ዘቦ፡ ብዙኃ፡ ኢያትረፈ፡ ወዘቦ፡ ውሑድ፡ ኢያሕፀፀ ፨</fo:inline>
-                        <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">
+                                ዕሩየ፡ በኵሉ ፨  እስመ፡ ከመዝ፡ ይቤ፡ መጽሐፍ፡ ዘቦ፡ ብዙኃ፡ ኢያትረፈ፡ ወዘቦ፡ ውሑድ፡ ኢያሕፀፀ ፨
+                            </fo:inline>
+                        <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="9.45pt">
+                                
                                 በረከታ ቲ ሆሙ።  ለሐና፡ ወኢያቄም፡  ዘወለድዋ፡
                                  ለማርያም፡  መራን፡ ከመ፡ ያድኅነነ፡ እመስገርት፡ አርዌ፡ ርጉም፡ ለዓለመ፡ ዓለም፡ አሜን። ሃ ሌ፡ ሉያ፡ 
                                 በብዝሖ፡ ኂሩት፡ ክም፡  ኢያቄም፡ ወ<fo:inline font-family="Ludolfus" font-size="10.5pt"> (fol. 78v) </fo:inline>ሐና፡  ሰውሩነ፡ እምሰይጣን፡ መከራ፡ ለዘቲ፡ መጽሐፍ፡
@@ -1419,10 +1437,9 @@
                                     The scribe was the deacon <fo:inline id="d1e719PRS12944AmhaSe">ʾAmmǝḫā Śǝllāse</fo:inline> from the monastery of <fo:inline id="d1e722LOC4505Manawe">Manāwe</fo:inline>
                                     in <fo:inline id="d1e726LOC5882Tamben">Tamben</fo:inline>.
                                 </fo:inline>
-                           <fo:inline>1975</fo:inline>
                            <!--move to date in description?-->
                         </fo:block>
-                        <fo:block font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">ዝንቱ፡ መጽሐፍ፡ ዘአጽሐፎ፡ ዶክተር፡ <fo:inline id="d1e693PRS5782JuelJen">ቤንት፡ ኢ፡ የውል፡ የንሰን፡</fo:inline>
+                        <fo:block font-family="Ludolfus" letter-spacing="0.5pt" font-size="9.45pt">ዝንቱ፡ መጽሐፍ፡ ዘአጽሐፎ፡ ዶክተር፡ <fo:inline id="d1e693PRS5782JuelJen">ቤንት፡ ኢ፡ የውል፡ የንሰን፡</fo:inline>
                                     ወምስለ፡ ብእሲቱ፡ ወይዘሮ፡ <fo:inline id="d1e697PRS12946MaryamMary">ማርያም፡ ሜሪ፡</fo:inline>
                                     ዝመጽሐፍ፡ ተፈጸመ፡ በወርኃ፡ ታህሣሥ፡ በ፳ወ፭ መዓልት፡  በ፲ወ፱፻፷ወ፯ ዓመተ፡ ምሕረት፡  ወጸሐፊሁ፡ ዲያቆን፡
                                     <fo:inline id="d1e704PRS21944AmhaSe">አምኃ፡ ሥላሴ፡</fo:inline> ገ፡ ክርስቶስ፡ ዘብሔረ፡ <fo:inline id="d1e707LOC4505Manawe">ተምቤን፡ መነዌ፡ ገዳም።</fo:inline>
@@ -1451,8 +1468,8 @@
                                         Madḫāne ʿĀlam, given by <fo:inline id="d1e1378PRS12911KidanaK">Kidāna Krǝstos</fo:inline>,
                                         ending with a condemnation. Among the objects is also a drawing on parchment.</fo:block>
                      <fo:block>
-                        <fo:inline font-family="Ludolfus">
-                           <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">ኍልቈ፡ ንዋየ፡ ቅድሳት፡ ዘመድኃኔ፡ ዓለም፡</fo:inline>
+                        <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="9.45pt">
+                           <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="9.45pt">ኍልቈ፡ ንዋየ፡ ቅድሳት፡ ዘመድኃኔ፡ ዓለም፡</fo:inline>
                            <fo:inline id="d1e1385PRS12911KidanaK">
                               <fo:inline font-style="italic">አባ፡</fo:inline> ኪዳነ፡ ክርስቶስ፡</fo:inline> የሰጡ፡
                                     ፫ መስቀል፡ ፫ ጽና፡ ፩ ናስ፡ የደም፡ ጽዋ፡
@@ -1477,7 +1494,7 @@
                      <fo:block>Fol. 5r: An additional list of objects written in the same hand as additional note 1, separated from
                                         additional note 1 by a fine line.</fo:block>
                      <fo:block>
-                        <fo:inline font-family="Ludolfus">በ፯ ወቄት፡ ከ፫ ድሪም፡ የጕልላት፡ መስቀል፡ የተሰራ፡ ቍጽሩ፡
+                        <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="9.45pt">በ፯ ወቄት፡ ከ፫ ድሪም፡ የጕልላት፡ መስቀል፡ የተሰራ፡ ቍጽሩ፡
                                     ፲፱ ነው፡ ከቃቤት፡ አለ፡</fo:inline>
                      </fo:block>
                   </fo:list-item-body>
@@ -1500,7 +1517,7 @@
                                         and <fo:inline baseline-shift="2pt"
                                    font-size="14pt"
                                    font-family="Scheherazade"
-                                   writing-mode="rl">حَرمة</fo:inline>, and on fol. 96r<fo:inline baseline-shift="2pt"
+                                   writing-mode="rl">حَرمة</fo:inline>, and on fol. 96r <fo:inline baseline-shift="2pt"
                                    font-size="14pt"
                                    font-family="Scheherazade"
                                    writing-mode="rl">بسم الله الرووف الرحيم المجد لله في العلا</fo:inline> .</fo:block>
@@ -1513,7 +1530,7 @@
                   <fo:list-item-body start-indent="body-start()">
                      <fo:block>Fol. 4v: Note crudely written in deep vermilion in the upper margin of the folio.</fo:block>
                      <fo:block>
-                        <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">Incipit:  ተዘከርነ፡ እ ግዚ ኦ፡ በሣህልከ፡ ሕዝብከ፡ ወተሰሀለነ፡ በአድህኖትከ፡ ... </fo:inline>
+                        <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="9.45pt">Incipit:  ተዘከርነ፡ እ ግዚ ኦ፡ በሣህልከ፡ ሕዝብከ፡ ወተሰሀለነ፡ በአድህኖትከ፡ ... </fo:inline>
                      </fo:block>
                   </fo:list-item-body>
                </fo:list-item>
@@ -1522,9 +1539,9 @@
                      <fo:block>5)</fo:block>
                   </fo:list-item-label>
                   <fo:list-item-body start-indent="body-start()">
-                     <fo:block>Fol. 1v: Salām-hymn to St Michael, CAe 6703., written in red.</fo:block>
+                     <fo:block>Fol. 1v: Salām-hymn to St Michael , CAe 6703, written in red.</fo:block>
                      <fo:block>
-                        <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">ሰላም፡ ለአስተርዕዮትከ፡ <fo:inline>ወስተ (!) </fo:inline>፡ ደብረ፡ ማህው፡ ዘዮም፡ ዘምስለ፡ <fo:inline>ቅብ (!) </fo:inline>
+                        <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="9.45pt">ሰላም፡ ለአስተርዕዮትከ፡ <fo:inline>ወስተ (!) </fo:inline>፡ ደብረ፡ ማህው፡ ዘዮም፡ ዘምስለ፡ <fo:inline>ቅብ (!) </fo:inline>
                                         ዘይት<fo:inline>˹፡ ˺</fo:inline>ጥኡም፡ ቃለ አዋዲ፡ ዮሐንስ፡ ዘንብረትከ፡
                                         ገ ዳ ም<fo:inline>&lt;...&gt;</fo:inline>በትንባሌከ፡
                                         ተፈኒዎ<fo:inline>&lt;...&gt;</fo:inline>ዕምሱክ፡ ልኡል፡ አዕያም፡ ሰከ<fo:inline>&lt;...&gt;</fo:inline>ሀጥአትየ፡
@@ -1545,15 +1562,15 @@
                      <fo:block>7)</fo:block>
                   </fo:list-item-label>
                   <fo:list-item-body start-indent="body-start()">
-                     <fo:block>Fol. 2r: ‘’ (መጽሐፈ፡ ኮቦር፡), CAe 6702.</fo:block>
+                     <fo:block>Fol. 2r: ‘’ (<fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="9.45pt">መጽሐፈ፡ ኮቦር፡</fo:inline>), CAe 6702 .</fo:block>
                      <fo:block>
-                        <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">Incipit:  ለእመ፡ ኮነ፡ ኮቦር፡ ዮሐንስ፡ በሰኑይ፡ አልቦ፡ ደዌ፡ ለሰብእ፡ አገሳ፡ የሐልቁ፡ ዝናም፡ የሐፅፅ፡ መዓር፡ ይውኅዝ፡
+                        <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="9.45pt">Incipit:  ለእመ፡ ኮነ፡ ኮቦር፡ ዮሐንስ፡ በሰኑይ፡ አልቦ፡ ደዌ፡ ለሰብእ፡ አገሳ፡ የሐልቁ፡ ዝናም፡ የሐፅፅ፡ መዓር፡ ይውኅዝ፡
                                         ሰገም፡ ይሰምር፡ ሰናይ፡ ይሰምር፡ ሕፃናት፡ ይሙውቱ  ፨ 
                                         በ<fo:inline text-decoration="line-through">ም</fo:inline>ማርቆስ፡ ፈውሰ፡ ኩን፡ በሉ<fo:inline>ቂ (!) </fo:inline>ስ፡
                                         ፈውሰ፡ ኩን፡ በዮሐንስ፡ <fo:inline text-decoration="line-through">ወ</fo:inline>በ፬ወ ን ጌላውያን፡
                                         ኅድግ፡ ይቤሉከ፡ አ<fo:inline>ቡ (!) </fo:inline>፡ ወወልድ<fo:inline>[፡]</fo:inline>መንፈስ፡ ቅዱስ፡
                                         ከመ፡ ይፃእ፡ ሕምዙ፡ ለከይሲ፡ በሐ ይ ለ፡  ... </fo:inline>
-                        <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em"/>
+                        <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="9.45pt"/>
                      </fo:block>
                   </fo:list-item-body>
                </fo:list-item>
@@ -1562,15 +1579,15 @@
                      <fo:block>8)</fo:block>
                   </fo:list-item-label>
                   <fo:list-item-body start-indent="body-start()">
-                     <fo:block>Fols 2r–3r: Anaphora of Our Lady Mary by Cyriacus of Behnesa, CAe 1099.Excerpt from the , written in the main hand.
+                     <fo:block>Fols 2r–3r: Anaphora of Our Lady Mary by Cyriacus of Behnesa , CAe 1099Excerpt from the , written in the main hand.
                                         The note reproduces the same text found on fols 61r–62v and corresponds to
                                         Petrus Ethyops 1548,  172va, last line–172vb, l. 12.
                                         Liturgical directives in abbreviation and elements of the punctuation signs are rubricated.
                                     </fo:block>
                      <fo:block>
-                        <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">Incipit:  የ፡ ትዜንዉ።  ይካ፡  ኦእግዚኦ፡ በከመ፡ አሜሃ፡ ዘንተ፡ ኅብስተ፡ ባርክ። ወፈትት፡
+                        <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="9.45pt">Incipit:  የ፡ ትዜንዉ።  ይካ፡  ኦእግዚኦ፡ በከመ፡ አሜሃ፡ ዘንተ፡ ኅብስተ፡ ባርክ። ወፈትት፡
                                         ወሀብ፡ እግዚኦ፡ በከመ፡ አሜሃ፡ ዘንተ፡ ጽዋዓ፡ ዕቀብ። ወቀድስ፡ ወመጡ። ... </fo:inline>
-                        <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em"/>
+                        <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="9.45pt"/>
                      </fo:block>
                   </fo:list-item-body>
                </fo:list-item>
@@ -1583,7 +1600,7 @@
                                         Note written in black ink at the end of the text. It is barely legible and poorly understandable due to faded ink.
                                     </fo:block>
                      <fo:block>
-                        <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">
+                        <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="9.45pt">
                                         አብ፡ ወወልድ፡ ወመን<fo:inline>[ፈስ፡ ቅዱስ፡]</fo:inline> ኦአረ፡ ረአሲ፡ ኦፈጣ<fo:inline>[ሪ፡]</fo:inline>፡ በስመ፡ <fo:inline>&lt;...&gt;</fo:inline>አረቅ፡
                                         ማዕከሌነ፡ <fo:inline>&lt;...&gt;</fo:inline>ብ<fo:inline>...</fo:inline>ዕ፡
                                         ቡ<fo:inline>&lt;...&gt;</fo:inline>ተት፡
@@ -1599,7 +1616,7 @@
                      <fo:block>Fol. 7r: Note written in pale black ink in the upper inner corner of the folio, stating that this manuscript belonged to
                                         <fo:inline id="d1e1643INS0101MadhaneAlam">Madḫāne ʿĀlam</fo:inline>.</fo:block>
                      <fo:block>
-                        <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">ተአምረ፡ ማርያም፡ ዘቅዱስ፡ <fo:inline id="d1e1648INS0101MadhaneAlam">መድኃኔ፡ ዓለም፡</fo:inline>
+                        <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="9.45pt">ተአምረ፡ ማርያም፡ ዘቅዱስ፡ <fo:inline id="d1e1648INS0101MadhaneAlam">መድኃኔ፡ ዓለም፡</fo:inline>
                         </fo:inline>
                      </fo:block>
                   </fo:list-item-body>
@@ -1620,7 +1637,7 @@
                   <fo:list-item-body start-indent="body-start()">
                      <fo:block>Fol. 1r: Pen trial in black ink.</fo:block>
                      <fo:block>
-                        <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">ፈቲነ፡ ብርዕ</fo:inline>
+                        <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="9.45pt">ፈቲነ፡ ብርዕ</fo:inline>
                      </fo:block>
                   </fo:list-item-body>
                </fo:list-item>
@@ -1629,7 +1646,7 @@
                      <fo:block>2)</fo:block>
                   </fo:list-item-label>
                   <fo:list-item-body start-indent="body-start()">
-                     <fo:block>Fol. 78ra: <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">ማርያም፡</fo:inline>
+                     <fo:block>Fol. 78ra: <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="9.45pt">ማርያም፡</fo:inline>
                                         is added in a later hand in the space left for the rubricated name of Mary.</fo:block>
                   </fo:list-item-body>
                </fo:list-item>
@@ -1670,7 +1687,8 @@
                                       In the areas at the top, the straight lines cross each other to form two 6-pointed stars.
                                       Triple straight lines decorate the turn-ins where they form concentric frames, and the spine where they cross each other diagonally.
                                       Double circles decorate the edges of the boards.
-                                    <fo:inline id="d1e1750">Slit-braid</fo:inline> endbands are present.
+                                    
+                                      <fo:inline id="d1e1750">Slit-braid</fo:inline> endbands are present.
                                     
                                   Chainstitch sewing on four sewing stations (two pairs); periodic fold pattern. Two S-plied threads are used.
                                   The sewing starts from the first quire where, for each pair of sewing stations, there is one length of thread in the centre-fold,
@@ -1893,18 +1911,18 @@
                    page-break-after="avoid">Miniatures</fo:block>
          <fo:block provisional-label-separation="1em"
                    provisional-distance-between-starts="2em">
-            <fo:inline>(1) Fols 3v–4r: <fo:inline>The Trinity on the verso is framed
+            <fo:inline>(1) Fols 3v–4r: <fo:inline> The Trinity on the verso is framed
                       by an octagon and surrounded by the <fo:inline id="d1e1213">Tetramorph</fo:inline> arranged in the
                       Angel, Eagle, Ox and Lion order. On the recto, the Twenty-Four Elders from the Book of Revelation,
                       bearing <fo:inline id="d1e1216">censers</fo:inline> and <fo:inline id="d1e1219">crosses</fo:inline>, turn their gaze towards the opposite page.
-                          <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">ዳግማዊ፡ ንጉሥነ፡ <fo:inline id="d1e1224PRS5617IyasuII">ኢያሱ፡ ብርሃን፡ ሰገድ።</fo:inline>
+                          <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="9.45pt">ዳግማዊ፡ ንጉሥነ፡ <fo:inline id="d1e1224PRS5617IyasuII">ኢያሱ፡ ብርሃን፡ ሰገድ።</fo:inline>
                   </fo:inline>
-                  <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">ዘከመ ፥  ነግሠ ፥ 
+                  <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="9.45pt">ዘከመ ፥  ነግሠ ፥ 
                               ንጉሥ፡ ኢያሱ፡ <fo:inline>ብርነገሥት (!) </fo:inline>፥  ወነበረ፡ በመንበረ፡ አቡሁ ፥ 
                               ወኮነ፡ ኁልቁ ፥  ምስለ ፥  ነገሥታተ፡ ኢትዮጵያ ፨ 
                               በ ፲፯፻፵፬ቱ  ልደተ፡ እግዚእነ ፥ 
                               ኢየሱስ፡ አሜን ፨</fo:inline>
-                  <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">አመ፡ ፋሲለደስ፡ አዋዲ ፥  በአመ፡ ንግሥቱ፡
+                  <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="9.45pt">አመ፡ ፋሲለደስ፡ አዋዲ ፥  በአመ፡ ንግሥቱ፡
                               ለንጉሥ፡ ኢያሱ፡  ፪ ፨</fo:inline>
                </fo:inline>
             </fo:inline>
@@ -1915,24 +1933,24 @@ on to a cluster of blades. His namesake, <fo:inline id="d1e1286">
                      <fo:inline id="d1e1287PRS1246AbibBu">Bulā</fo:inline>
                   </fo:inline>, is in proskynesis
 beneath him.
-<fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">
+<fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="9.45pt">
                      <fo:inline id="d1e1290PRS1246AbibBu">
                         <fo:inline font-style="italic">አቡነ፡</fo:inline>አቢብ፡</fo:inline>
                   </fo:inline>
-                  <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">ዘከመ፡ ተማኅፀነ፡ <fo:inline id="d1e1297PRS13031WaldaA">ወልደ፡ አቢብ፡</fo:inline>
+                  <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="9.45pt">ዘከመ፡ ተማኅፀነ፡ <fo:inline id="d1e1297PRS13031WaldaA">ወልደ፡ አቢብ፡</fo:inline>
                   </fo:inline>
                </fo:inline>
             </fo:inline>
             <fo:inline>(3) Fol. 6v: <fo:inline>The Crucifixion with <fo:inline id="d1e1307PRS6819Mary">Mary</fo:inline> and <fo:inline id="d1e1310PRS5695John">John</fo:inline>
                                     weeping at the sides of the cross.
-                                    <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">ስእለ፡ ስቅለት፡</fo:inline>
-                                    On the cross: <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">
+                                    <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="9.45pt">ስእለ፡ ስቅለት፡</fo:inline>
+                                    On the cross: <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="9.45pt">
                      <fo:inline id="d1e1317PRS5684JesusCh">ኢያሱስ፡</fo:inline> ናዝራዊ፡ ንጉ</fo:inline>
-                                    On the cross: <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">
+                                    On the cross: <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="9.45pt">
                      <fo:inline id="d1e1322PRS5684JesusCh">ኢያሱስ፡</fo:inline> ናዝራዊ፡ ንጉሠ፡ ኢይሁድ</fo:inline>
-                                    Above <fo:inline id="d1e1327PRS5695John">John</fo:inline> and the cross: <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">ብካየ፡ <fo:inline id="d1e1332PRS5695John">ዮሐንስ</fo:inline>
+                                    Above <fo:inline id="d1e1327PRS5695John">John</fo:inline> and the cross: <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="9.45pt">ብካየ፡ <fo:inline id="d1e1332PRS5695John">ዮሐንስ</fo:inline>
                   </fo:inline>
-                                    Above <fo:inline id="d1e1335PRS6819Mary">Mary</fo:inline>: <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">ብካየ፡ <fo:inline id="d1e1340PRS6819Mary">ማርያም</fo:inline>
+                                    Above <fo:inline id="d1e1335PRS6819Mary">Mary</fo:inline>: <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="9.45pt">ብካየ፡ <fo:inline id="d1e1340PRS6819Mary">ማርያም</fo:inline>
                   </fo:inline>
                </fo:inline>
             </fo:inline>
@@ -1996,11 +2014,12 @@ beneath him.
                       space-after="3mm"
                       page-break-inside="avoid"
                       page-break-after="avoid">History</fo:block>
-            <fo:block> The
+            <fo:block>
+                             The
                             date of production, taking into account the handwriting and the frame on fol. 4r,
                             is probably a period between the mid-seventeenth to mid-eighteenth century. The name of <fo:inline id="d1e1812PRS12973Rehr">Rǝḫruḫ Krǝstos</fo:inline> is mentioned in the
                             supplication formulas throughout the manuscript following the phrase
-                            <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="0.9em">ገበርከ፡</fo:inline> ‘your servant’. This person
+                            <fo:inline font-family="Ludolfus" letter-spacing="0.5pt" font-size="9.45pt">ገበርከ፡</fo:inline> ‘your servant’. This person
                             was either the patron, the owner, the donor or the scribe of the
                             manuscript. </fo:block>
             <fo:block>Bought by <fo:inline id="d1e1821PRS5782JuelJen">Bent Juel-Jensen</fo:inline> at auction on 26 November 1985, according to a sale receipt.
